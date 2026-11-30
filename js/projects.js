@@ -691,9 +691,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     year: "",
     studioClient: "CLAP ! DESIGN ARQUITECTURA",
     projectManagement: "SICOA",
-    coverImage: "assets/proyectos/43_REFORMA EDIFICIO CHAMARTÍN/53_PORTADA.png",
+    coverImage: "assets/proyectos/REFORMA EDIFICIO CHAMARTÍN/00_PORTADA.jpg",
+    photosFolder: "assets/proyectos/REFORMA EDIFICIO CHAMARTÍN",
     description: "",
-    gallery: [
+    ongoingGallery: [
+      "assets/proyectos/43_REFORMA EDIFICIO CHAMARTÍN/53_PORTADA.png",
       "assets/proyectos/43_REFORMA EDIFICIO CHAMARTÍN/53_01.jpeg",
       "assets/proyectos/43_REFORMA EDIFICIO CHAMARTÍN/53_02.jpeg",
       "assets/proyectos/43_REFORMA EDIFICIO CHAMARTÍN/53_03.jpeg",
@@ -996,6 +998,20 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/ANXOITA/WhatsApp Image 2026-11-27 at 10.50.24.jpeg"
     ]
   },
+  {
+    slug: "reforma-vivienda-aravaca",
+    name: "REFORMA VIVIENDA ARAVACA",
+    category: "REFORMAS",
+    photosFolder: "assets/proyectos/ARAVACA",
+    pendingPhotos: true
+  },
+  {
+    slug: "reforma-oficinas-sw",
+    name: "REFORMA OFICINAS SW",
+    category: "OFICINAS",
+    photosFolder: "assets/proyectos/SW",
+    pendingPhotos: true
+  },
 ];
 
 // Orden de aparición en el home y en la galería general.
@@ -1069,7 +1085,9 @@ function projectCategories(project) {
 }
 
 function projectDetailUrl(project, showOngoingPhotos) {
-  const context = showOngoingPhotos && project.ongoingPhotos ? "&fotos=obra-en-ejecucion" : "";
+  const context = showOngoingPhotos && (project.ongoingPhotos || project.ongoingGallery)
+    ? "&fotos=obra-en-ejecucion"
+    : "";
   return siteUrl(`proyectos/detalle.html?slug=${project.slug}${context}`);
 }
 
@@ -1270,6 +1288,9 @@ function renderProjectsGallery() {
     const categories = projectCategories(project);
     if (showOngoingPhotos) return categories.includes(ONGOING_CATEGORY);
     if (categories.includes(ONGOING_CATEGORY)) {
+      if (project.ongoingGallery && categories.includes("REFORMAS")) {
+        return activeFilter === "TODOS" || activeFilter === "REFORMAS";
+      }
       return Boolean(project.ongoingPhotos && categories.includes("OBRA NUEVA") &&
         (activeFilter === "TODOS" || activeFilter === "OBRA NUEVA"));
     }
@@ -1281,7 +1302,7 @@ function renderProjectsGallery() {
     : '<p class="projects-empty" role="status">No hay proyectos disponibles en esta categoría.</p>';
 
   filtered.forEach(async (project, index) => {
-    if (!project.photosFolder) return;
+    if (!project.photosFolder || project.ongoingGallery) return;
     const image = gridCont.children[index].querySelector("img, [data-project-photo]");
     const files = await loadProjectPhotos(project);
     const cover = await findProjectCover(project, files);
@@ -1342,22 +1363,27 @@ async function renderProjectDetail() {
     return;
   }
 
-  const showOngoingPhotos = Boolean(project.ongoingPhotos && params.get("fotos") === "obra-en-ejecucion");
+  const showOngoingPhotos = Boolean(
+    (project.ongoingPhotos || project.ongoingGallery) && params.get("fotos") === "obra-en-ejecucion"
+  );
   let cover = project.coverImage;
   let gallery = project.gallery ?? [];
 
-  if (showOngoingPhotos) {
+  if (showOngoingPhotos && project.ongoingGallery) {
+    gallery = project.ongoingGallery;
+  } else if (showOngoingPhotos) {
     [cover, ...gallery] = await loadOngoingProjectImages(project);
   } else if (project.photosFolder) {
     const files = await loadProjectPhotos(project);
-    const namedCover = await findProjectCover(project, files);
+    if (project.ongoingGallery) cover = null;
+    const namedCover = project.ongoingGallery ? null : await findProjectCover(project, files);
     if (namedCover && siteUrl(namedCover) !== siteUrl(cover)) {
       if (cover) gallery = [cover, ...gallery];
       cover = namedCover;
     }
     const seen = new Set([cover, ...gallery].filter(Boolean).map(path => siteUrl(path)));
     const additionalPaths = files
-      .filter(name => !isProjectCover(name))
+      .filter(name => project.ongoingGallery || !isProjectCover(name))
       .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
       .map(name => `${project.photosFolder}/${encodeURIComponent(name)}`);
     const newPaths = [...new Set(additionalPaths)].filter(path => !seen.has(siteUrl(path)));
@@ -1403,6 +1429,7 @@ async function renderProjectDetail() {
     </div>
 
     ${showOngoingPhotos && !currentProjectImages.length ? '<p class="text-sm text-neutral-500">Todavía no hay fotografías de la obra en ejecución.</p>' : ''}
+    ${!showOngoingPhotos && project.ongoingGallery && !currentProjectImages.length ? '<p class="text-sm text-neutral-500">Todavía no hay fotografías de la reforma.</p>' : ''}
     <div class="project-gallery-grid">
       ${currentProjectImages.map((src, index) => `
         <button
