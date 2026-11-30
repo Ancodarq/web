@@ -972,8 +972,12 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     slug: "reforma-vivienda-centro",
     name: "REFORMA VIVIENDA CENTRO",
     category: "OBRAS EN EJECUCIÓN",
-    photosFolder: "assets/proyectos/REFORMA VIVIENDA CENTRO",
-    pendingPhotos: true
+    coverImage: "assets/proyectos/REFORMA VIVIENDA CENTRO/WhatsApp Image 2026-11-30 at 10.06.51.jpeg",
+    gallery: [
+      "assets/proyectos/REFORMA VIVIENDA CENTRO/WhatsApp Image 2026-11-30 at 10.06.59.jpeg",
+      "assets/proyectos/REFORMA VIVIENDA CENTRO/WhatsApp Image 2026-11-30 at 10.07.09.jpeg",
+      "assets/proyectos/REFORMA VIVIENDA CENTRO/WhatsApp Image 2026-11-30 at 10.07.16.jpeg"
+    ]
   },
   {
     slug: "reforma-vivienda-chamartin-02",
@@ -981,6 +985,16 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "OBRAS EN EJECUCIÓN",
     photosFolder: "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 02",
     pendingPhotos: true
+  },
+  {
+    slug: "restaurante-anxoita",
+    name: "RESTAURANTE ANXOITA",
+    category: "OBRAS EN EJECUCIÓN",
+    coverImage: "assets/proyectos/ANXOITA/WhatsApp Image 2026-11-27 at 10.49.04.jpeg",
+    gallery: [
+      "assets/proyectos/ANXOITA/WhatsApp Image 2026-11-27 at 10.49.44.jpeg",
+      "assets/proyectos/ANXOITA/WhatsApp Image 2026-11-27 at 10.50.24.jpeg"
+    ]
   },
 ];
 
