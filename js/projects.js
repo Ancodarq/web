@@ -992,6 +992,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     slug: "restaurante-anxoita",
     name: "RESTAURANTE ANXOITA",
     category: "OBRAS EN EJECUCIÓN",
+    hideFromOngoingList: true,
     coverImage: "assets/proyectos/ANXOITA/WhatsApp Image 2026-11-27 at 10.49.04.jpeg",
     gallery: [
       "assets/proyectos/ANXOITA/WhatsApp Image 2026-11-27 at 10.49.44.jpeg",
@@ -1286,7 +1287,7 @@ function renderProjectsGallery() {
   const showOngoingPhotos = activeFilter === ONGOING_CATEGORY;
   const filtered = ORDERED_PROJECTS_DATA.filter(project => {
     const categories = projectCategories(project);
-    if (showOngoingPhotos) return categories.includes(ONGOING_CATEGORY);
+    if (showOngoingPhotos) return categories.includes(ONGOING_CATEGORY) && !project.hideFromOngoingList;
     if (categories.includes(ONGOING_CATEGORY)) {
       if (project.ongoingGallery && categories.includes("REFORMAS")) {
         return activeFilter === "TODOS" || activeFilter === "REFORMAS";
