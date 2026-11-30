@@ -1017,13 +1017,23 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     slug: "reforma-oficinas-sw",
     name: "REFORMA OFICINAS SW",
     category: "OFICINAS",
-    photosFolder: "assets/proyectos/SW",
-    pendingPhotos: true
+    location: "Madrid",
+    studioClient: "Zinc Arquitectos",
+    coverImage: "assets/proyectos/SW/oficinas-stoneweg-07-zinc-arquitectos-1.webp",
+    gallery: [
+      "assets/proyectos/SW/oficinas-stoneweg-01-zinc-arquitectos-1.webp",
+      "assets/proyectos/SW/oficinas-stoneweg-04-zinc-arquitectos-1.webp",
+      "assets/proyectos/SW/oficinas-stoneweg-05-zinc-arquitectos-1.webp",
+      "assets/proyectos/SW/oficinas-stoneweg-06-zinc-arquitectos-1.webp",
+      "assets/proyectos/SW/oficinas-stoneweg-08-zinc-arquitectos-1.webp",
+      "assets/proyectos/SW/oficinas-stoneweg-09-zinc-arquitectos-1.webp"
+    ]
   },
   {
     slug: "vivienda-unifamiliar-pozuelo",
     name: "VIVIENDA UNIFAMILIAR POZUELO",
     category: "OBRA NUEVA",
+    location: "Pozuelo de Alarcón, Madrid",
     coverImage: "assets/proyectos/VIVIENDA UNIFAMILIAR POZUELO/00_PORTADA.JPG",
     gallery: [
       "assets/proyectos/VIVIENDA UNIFAMILIAR POZUELO/IMG_0058.JPG",
@@ -1042,15 +1052,52 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     slug: "quirofanos-leon",
     name: "QUIRÓFANOS LEÓN",
     category: "OBRAS EN EJECUCIÓN",
-    photosFolder: "assets/proyectos/Quirofanos leon",
-    pendingPhotos: true
+    location: "León",
+    coverImage: "assets/proyectos/Quirofanos leon/WhatsApp Image 2026-11-27 at 09.52.26 (1).jpeg",
+    gallery: [
+      "assets/proyectos/Quirofanos leon/WhatsApp Image 2026-11-27 at 09.52.27 (1).jpeg",
+      "assets/proyectos/Quirofanos leon/WhatsApp Image 2026-11-27 at 09.52.27.jpeg"
+    ]
   },
   {
     slug: "reforma-liceo",
-    name: "REFORMA LICEO",
+    name: "REFORMA LICEO EUROPEO LA MORALEJA",
     category: "OBRAS EN EJECUCIÓN",
-    photosFolder: "assets/proyectos/REFOMA LICEO",
-    pendingPhotos: true
+    location: "La Moraleja, Madrid",
+    coverImage: "assets/proyectos/REFOMA LICEO/WhatsApp Image 2026-11-27 at 09.52.28 (2).jpeg",
+    gallery: [
+      "assets/proyectos/REFOMA LICEO/WhatsApp Image 2026-11-27 at 09.52.28.jpeg"
+    ]
+  },
+  {
+    slug: "iglesia-san-marcos",
+    name: "IGLESIA SAN MARCOS",
+    category: "OBRAS VARIAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 1 - ANCODARQ.jpg",
+    gallery: [
+      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 2 - ANCODARQ.JPG",
+      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 3 - ANCODARQ.JPG",
+      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 4 - ANCODARQ.JPG",
+      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 5 - ANCODARQ.JPG",
+      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 6 - ANCODARQ.jpg",
+      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 7 - ANCODARQ.jpg"
+    ]
+  },
+  {
+    slug: "biblioteca-publica-del-estado",
+    name: "BIBLIOTECA PÚBLICA DEL ESTADO",
+    category: "OBRAS VARIAS",
+    location: "Logroño, La Rioja",
+    coverImage: "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 1 - ANCODARQ.JPG",
+    gallery: [
+      "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 2 - ANCODARQ.JPG",
+      "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 3 - ANCODARQ.JPG",
+      "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 4 - ANCODARQ.JPG",
+      "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 5 - ANCODARQ.JPG",
+      "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 6 - ANCODARQ.JPG",
+      "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 7 - ANCODARQ.JPG"
+    ]
   },
 ];
 
