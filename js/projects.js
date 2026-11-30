@@ -220,7 +220,10 @@ const PROJECTS_DATA = [
       "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_00PORTADA.webp",
       "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_10.webp",
       "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_11.webp",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_12.webp"
+      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_12.webp",
+      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/DSC_2160.jpg",
+      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/DSC_2176.jpg",
+      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/DSC_2201.jpg"
     ]
   },
 
@@ -553,7 +556,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/43_02.webp",
       "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/43_03.webp",
       "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/43_04.webp",
-      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/43_05.webp"
+      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/43_05.webp",
+      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/SOTO MORALEJA - 1 - ANCODARQ.JPG",
+      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/SOTO MORALEJA - 4 - ANCODARQ.JPG",
+      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/SOTO MORALEJA - 5 - ANCODARQ.JPG",
+      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/SOTO MORALEJA - 7 - ANCODARQ.jpg"
     ]
   },
   {
@@ -1013,6 +1020,38 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     photosFolder: "assets/proyectos/SW",
     pendingPhotos: true
   },
+  {
+    slug: "vivienda-unifamiliar-pozuelo",
+    name: "VIVIENDA UNIFAMILIAR POZUELO",
+    category: "OBRA NUEVA",
+    coverImage: "assets/proyectos/VIVIENDA UNIFAMILIAR POZUELO/00_PORTADA.JPG",
+    gallery: [
+      "assets/proyectos/VIVIENDA UNIFAMILIAR POZUELO/IMG_0058.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR POZUELO/IMG_0074.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR POZUELO/IMG_0079.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR POZUELO/IMG_0082.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR POZUELO/IMG_0095.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR POZUELO/IMG_0103.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR POZUELO/IMG_0107.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR POZUELO/IMG_0115.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR POZUELO/IMG_0116.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR POZUELO/IMG_0119.JPG"
+    ]
+  },
+  {
+    slug: "quirofanos-leon",
+    name: "QUIRÓFANOS LEÓN",
+    category: "OBRAS EN EJECUCIÓN",
+    photosFolder: "assets/proyectos/Quirofanos leon",
+    pendingPhotos: true
+  },
+  {
+    slug: "reforma-liceo",
+    name: "REFORMA LICEO",
+    category: "OBRAS EN EJECUCIÓN",
+    photosFolder: "assets/proyectos/REFOMA LICEO",
+    pendingPhotos: true
+  },
 ];
 
 // Orden de aparición en el home y en la galería general.
@@ -1403,7 +1442,6 @@ async function renderProjectDetail() {
     ["architects", "ARQUITECTOS", project.architects?.filter(name => name.trim()).join(" y ")],
     ["studioClient", "ESTUDIO", project.studioClient],
     ["projectManagement", "PROJECT MANAGEMENT", project.projectManagement],
-    ["year", "AÑO", project.year],
     ["surface", "SUPERFICIE", project.surface],
     ["typology", "TIPOLOGÍA", project.typology],
     ["interventionType", "TIPO DE INTERVENCIÓN", project.interventionType],
