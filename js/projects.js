@@ -234,7 +234,7 @@ const PROJECTS_DATA = [
     description: "Aeropuerto Madrid",
     studioClient: "Estudio Belén Ferrándiz",
     gallery: [
-      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_01.webp",
+      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_01-recepcion.png",
       "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_02.webp",
       "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_03.webp",
       "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_04.webp",
@@ -274,14 +274,14 @@ const PROJECTS_DATA = [
     category: "OFICINAS",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_00PORTADA.jpg",
+    coverImage: "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_03.webp",
     description: "Madrid",
     studioClient: "",
     hideStudio: true,
     gallery: [
+      "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_00PORTADA.jpg",
       "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_01.jpg",
       "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_02.webp",
-      "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_03.webp",
       "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_04.webp",
       "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_05.webp",
       "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_06.webp",
@@ -875,8 +875,9 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     slug: "rehabilitacion-residencia-chamartin",
     name: "REHABILITACIÓN RESIDENCIA CHAMARTÍN",
     categories: [],
-    coverImage: "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_8909-2.JPG",
+    coverImage: "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_9018-2.JPG",
     gallery: [
+      "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_8909-2.JPG",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_8913.JPG",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_8925-2.JPG",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_8929-2.JPG",
@@ -887,7 +888,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_8977-2.JPG",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_8978-2.JPG",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_9009-2.JPG",
-      "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_9018-2.JPG",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_9027.JPG"
     ]
   },
@@ -1176,10 +1176,11 @@ function renderProjectsGallery() {
   });
 
   const showOngoingPhotos = activeFilter === ONGOING_CATEGORY;
-  const filtered =
-    activeFilter === "TODOS"
-      ? ORDERED_PROJECTS_DATA
-      : ORDERED_PROJECTS_DATA.filter(p => projectCategories(p).includes(activeFilter));
+  const filtered = ORDERED_PROJECTS_DATA.filter(project => {
+    const categories = projectCategories(project);
+    if (categories.includes(ONGOING_CATEGORY)) return showOngoingPhotos;
+    return activeFilter === "TODOS" || categories.includes(activeFilter);
+  });
 
   gridCont.innerHTML = filtered.length
     ? filtered.map(p => projectCard(p, showOngoingPhotos)).join("")
