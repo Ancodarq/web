@@ -96,7 +96,7 @@ const PROJECTS_DATA = [
 
   {
     slug: "vivienda-salamanca",
-    name: "REFORMA VIVIENDA SALAMANCA",
+    name: "CASA REMONTA",
     category: "REFORMAS",
     location: "Madrid",
     year: "",
@@ -1098,6 +1098,19 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 6 - ANCODARQ.JPG",
       "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 7 - ANCODARQ.JPG"
     ]
+  },
+  {
+    slug: "rehabilitacion-edificio-de-viviendas-chamberi",
+    name: "REHABILITACIÓN EDIFICIO DE VIVIENDAS CHAMBERÍ",
+    category: "OBRAS EN EJECUCIÓN",
+    photosFolder: "assets/proyectos/47_REHABILITACIÓN EDIFICIO DE VIVIENDAS CHAMBERÍ",
+    pendingPhotos: true
+  },
+  {
+    slug: "restaurante-anxoita-claudio-coello",
+    name: "RESTAURANTE ANXOITA CLAUDIO COELLO",
+    photosFolder: "assets/proyectos/46_RESTAURANTE ANXOITA CLAUDIO COELLO",
+    pendingPhotos: true
   },
 ];
 
