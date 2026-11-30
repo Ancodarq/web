@@ -922,6 +922,66 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 7 - ANCODARQ.jpg"
     ]
   },
+  {
+    slug: "reforma-edificio-salamanca",
+    name: "REFORMA EDIFICIO SALAMANCA",
+    category: "REFORMAS",
+    coverImage: "assets/proyectos/REFORMA EDIFICIO SALAMANCA/00_PORTADA.JPG",
+    gallery: [
+      "assets/proyectos/REFORMA EDIFICIO SALAMANCA/20190329_152449.jpg",
+      "assets/proyectos/REFORMA EDIFICIO SALAMANCA/20190405_083941.jpg",
+      "assets/proyectos/REFORMA EDIFICIO SALAMANCA/20190405_083959.jpg",
+      "assets/proyectos/REFORMA EDIFICIO SALAMANCA/20190426_140438.jpg",
+      "assets/proyectos/REFORMA EDIFICIO SALAMANCA/20190427_100944.jpg",
+      "assets/proyectos/REFORMA EDIFICIO SALAMANCA/20190427_101004.jpg",
+      "assets/proyectos/REFORMA EDIFICIO SALAMANCA/IMG_0512.JPG",
+      "assets/proyectos/REFORMA EDIFICIO SALAMANCA/IMG_0518.JPG",
+      "assets/proyectos/REFORMA EDIFICIO SALAMANCA/IMG_0523.JPG",
+      "assets/proyectos/REFORMA EDIFICIO SALAMANCA/IMG_0524.JPG"
+    ]
+  },
+  {
+    slug: "reforma-vivienda-santa-maria-cadiz",
+    name: "REFORMA VIVIENDA SANTA MARÍA CADIZ",
+    category: "REFORMAS",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/DWCX8512_corregida.jpg",
+    gallery: [
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/IMG_3921_sin_cable.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/IMG_3926_corregida.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/IMG_3938_corregida.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/IMG_3942.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/IMG_3967.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/PUERTO_SANTA_MARIA_-_1_-_ANCODARQ_corregida.jpg"
+    ]
+  },
+  {
+    slug: "restaurante-castellana",
+    name: "RESTAURANTE CASTELLANA",
+    category: "COMERCIAL",
+    photosFolder: "assets/proyectos/RESTAURANTE CASTELLANA",
+    pendingPhotos: true
+  },
+  {
+    slug: "teatro-bellas-artes",
+    name: "TEATRO BELLAS ARTES",
+    category: "COMERCIAL",
+    photosFolder: "assets/proyectos/TEATRO BELLAS ARTES",
+    pendingPhotos: true
+  },
+  {
+    slug: "reforma-vivienda-centro",
+    name: "REFORMA VIVIENDA CENTRO",
+    category: "OBRAS EN EJECUCIÓN",
+    photosFolder: "assets/proyectos/REFORMA VIVIENDA CENTRO",
+    pendingPhotos: true
+  },
+  {
+    slug: "reforma-vivienda-chamartin-02",
+    name: "REFORMA VIVIENDA CHAMARTÍN 02",
+    category: "OBRAS EN EJECUCIÓN",
+    photosFolder: "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 02",
+    pendingPhotos: true
+  },
 ];
 
 // Orden de aparición en el home y en la galería general.
@@ -981,7 +1041,7 @@ const ORDERED_PROJECTS_DATA = [
     PROJECTS_DATA.filter(project => project.slug === slug)
   ),
   ...PROJECTS_DATA.filter(project => !PROJECT_DISPLAY_ORDER.includes(project.slug))
-];
+].filter(project => !project.pendingPhotos);
 
 
 // ======================================================
@@ -1014,6 +1074,15 @@ async function checkOngoingPhoto(project, filename) {
   }
 
   return decodeProjectPhoto(`${project.ongoingPhotos}/${encodeURIComponent(filename)}`);
+}
+
+async function loadOngoingProjectImages(project) {
+  const photos = await loadOngoingPhotos(project);
+  const gallery = Array.isArray(photos.galeria) ? photos.galeria : [];
+  const images = await Promise.all(
+    [...new Set([photos.portada, ...gallery])].map(filename => checkOngoingPhoto(project, filename))
+  );
+  return images.filter(Boolean);
 }
 
 async function loadProjectPhotos(project) {
@@ -1067,11 +1136,18 @@ function projectCardImage(project, cover) {
   `;
 }
 
+function usesOngoingCardCover(project, showOngoingPhotos) {
+  return showOngoingPhotos && project.ongoingPhotos && !projectCategories(project).includes("OBRA NUEVA");
+}
+
 function projectCard(project, showOngoingPhotos = false) {
-  const cover = project.uncroppedCardImage ?? project.coverImage;
+  const cover = usesOngoingCardCover(project, showOngoingPhotos)
+    ? null
+    : project.uncroppedCardImage ?? project.coverImage;
   return `
     <a
       href="${projectDetailUrl(project, showOngoingPhotos)}"
+      data-project-slug="${project.slug}"
       class="project-link group block"
     >
 <div class="relative w-full aspect-[16/10] bg-neutral-100 overflow-hidden">
@@ -1178,7 +1254,11 @@ function renderProjectsGallery() {
   const showOngoingPhotos = activeFilter === ONGOING_CATEGORY;
   const filtered = ORDERED_PROJECTS_DATA.filter(project => {
     const categories = projectCategories(project);
-    if (categories.includes(ONGOING_CATEGORY)) return showOngoingPhotos;
+    if (showOngoingPhotos) return categories.includes(ONGOING_CATEGORY);
+    if (categories.includes(ONGOING_CATEGORY)) {
+      return Boolean(project.ongoingPhotos && categories.includes("OBRA NUEVA") &&
+        (activeFilter === "TODOS" || activeFilter === "OBRA NUEVA"));
+    }
     return activeFilter === "TODOS" || categories.includes(activeFilter);
   });
 
@@ -1199,11 +1279,10 @@ function renderProjectsGallery() {
 
   if (showOngoingPhotos) {
     filtered.forEach(async (project, index) => {
-      if (!project.ongoingPhotos) return;
-      const image = gridCont.children[index].querySelector("img");
-      const photos = await loadOngoingPhotos(project);
-      const cover = await checkOngoingPhoto(project, photos.portada);
-      if (cover && image.isConnected) image.src = siteUrl(cover);
+      if (!usesOngoingCardCover(project, showOngoingPhotos)) return;
+      const placeholder = gridCont.children[index].querySelector("[data-project-photo]");
+      const [cover] = await loadOngoingProjectImages(project);
+      if (cover && placeholder?.isConnected) placeholder.outerHTML = projectCardImage(project, cover);
     });
   }
 }
@@ -1241,7 +1320,7 @@ async function renderProjectDetail() {
   const params = new URLSearchParams(window.location.search);
   const slug = params.get("slug");
 
-  const project = PROJECTS_DATA.find(p => p.slug === slug);
+  const project = ORDERED_PROJECTS_DATA.find(p => p.slug === slug);
 
   if (!project) {
     container.innerHTML =
@@ -1253,7 +1332,9 @@ async function renderProjectDetail() {
   let cover = project.coverImage;
   let gallery = project.gallery ?? [];
 
-  if (project.photosFolder) {
+  if (showOngoingPhotos) {
+    [cover, ...gallery] = await loadOngoingProjectImages(project);
+  } else if (project.photosFolder) {
     const files = await loadProjectPhotos(project);
     const namedCover = await findProjectCover(project, files);
     if (namedCover && siteUrl(namedCover) !== siteUrl(cover)) {
@@ -1268,15 +1349,6 @@ async function renderProjectDetail() {
     const newPaths = [...new Set(additionalPaths)].filter(path => !seen.has(siteUrl(path)));
     const newPhotos = await Promise.all(newPaths.map(decodeProjectPhoto));
     gallery = [...gallery, ...newPhotos.filter(Boolean)];
-  } else if (showOngoingPhotos) {
-    const photos = await loadOngoingPhotos(project);
-    const filenames = Array.isArray(photos.galeria) ? photos.galeria : [];
-    const [ongoingCover, ...ongoingGallery] = await Promise.all(
-      [photos.portada, ...new Set(filenames)].map(filename => checkOngoingPhoto(project, filename))
-    );
-    cover = ongoingCover ?? cover;
-    const availableGallery = ongoingGallery.filter(path => path && path !== cover);
-    if (availableGallery.length) gallery = availableGallery;
   }
 
   currentProjectImages = cover ? [cover, ...gallery] : gallery;
@@ -1284,7 +1356,6 @@ async function renderProjectDetail() {
 
   // hiddenFields se configura en cada proyecto con las claves de los campos que se quieran ocultar.
   const hiddenFields = new Set(project.hiddenFields ?? []);
-  const categories = projectCategories(project).filter(Boolean);
   const fields = [
     ["location", "LOCALIZACIÓN", project.location],
     ["architect", "ARQUITECTO", project.architect],
@@ -1293,7 +1364,6 @@ async function renderProjectDetail() {
     ["projectManagement", "PROJECT MANAGEMENT", project.projectManagement],
     ["year", "AÑO", project.year],
     ["surface", "SUPERFICIE", project.surface],
-    ["categories", categories.length > 1 ? "CATEGORÍAS" : "CATEGORÍA", categories.join(", ")],
     ["typology", "TIPOLOGÍA", project.typology],
     ["interventionType", "TIPO DE INTERVENCIÓN", project.interventionType],
     ["scope", "ALCANCE DE LOS TRABAJOS", project.scope]
@@ -1318,6 +1388,7 @@ async function renderProjectDetail() {
       ${description ? `<div class="project-additional-details text-neutral-400"><p>${description}</p></div>` : ""}
     </div>
 
+    ${showOngoingPhotos && !currentProjectImages.length ? '<p class="text-sm text-neutral-500">Todavía no hay fotografías de la obra en ejecución.</p>' : ''}
     <div class="project-gallery-grid">
       ${currentProjectImages.map((src, index) => `
         <button

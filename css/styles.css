@@ -870,15 +870,15 @@ body .corporate-page .projects-heading .corporate-title {
 }
 
 /* Priorizar las fachadas frente al cielo o el pavimento del original. */
-#proyectos-gallery-grid .project-link[href$="slug=vivienda-unifamiliar-la-finca"] img {
+#proyectos-gallery-grid .project-link[data-project-slug="vivienda-unifamiliar-la-finca"] img {
   object-position: center 75%;
 }
 
-#proyectos-gallery-grid .project-link[href$="slug=vivienda-unifamiliar-somosaguas"] img {
+#proyectos-gallery-grid .project-link[data-project-slug="vivienda-unifamiliar-somosaguas"] img {
   object-position: center 60%;
 }
 
-#proyectos-gallery-grid .project-link[href$="slug=edificio-prefabricado-construccion-metalica-oficinas-laboratorios"] img {
+#proyectos-gallery-grid .project-link[data-project-slug="edificio-prefabricado-construccion-metalica-oficinas-laboratorios"] img {
   object-position: center top;
 }
 
