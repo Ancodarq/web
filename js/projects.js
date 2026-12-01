@@ -379,6 +379,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     name: "VIVIENDA UNIFAMILIAR SOMOSAGUAS",
     categories: ["OBRA NUEVA", "OBRAS EN EJECUCIÓN"],
     ongoingPhotos: "assets/proyectos/06_VIVIENDA UNIFAMILIAR SOMOSAGUAS/obra-en-ejecucion",
+    useOngoingCover: true,
     location: "Madrid",
     year: "",
     coverImage: "assets/proyectos/06_VIVIENDA UNIFAMILIAR SOMOSAGUAS/08_00PORTADA.webp",
@@ -843,7 +844,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
   },
   {
     slug: "reforma-piso-recoletos",
-    name: "REFORMA PISO RECOLETOS",
+    name: "REFORMA VIVIENDA CENTRO",
     category: "REFORMAS",
     location: "Madrid",
     architect: "IATA",
@@ -950,6 +951,22 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     ]
   },
   {
+    slug: "reforma-oficinas-sw",
+    name: "REFORMA OFICINAS SW",
+    category: "OFICINAS",
+    location: "Madrid",
+    studioClient: "Zinc Arquitectos",
+    coverImage: "assets/proyectos/SW/oficinas-stoneweg-07-zinc-arquitectos-1.webp",
+    gallery: [
+      "assets/proyectos/SW/oficinas-stoneweg-01-zinc-arquitectos-1.webp",
+      "assets/proyectos/SW/oficinas-stoneweg-04-zinc-arquitectos-1.webp",
+      "assets/proyectos/SW/oficinas-stoneweg-05-zinc-arquitectos-1.webp",
+      "assets/proyectos/SW/oficinas-stoneweg-06-zinc-arquitectos-1.webp",
+      "assets/proyectos/SW/oficinas-stoneweg-08-zinc-arquitectos-1.webp",
+      "assets/proyectos/SW/oficinas-stoneweg-09-zinc-arquitectos-1.webp"
+    ]
+  },
+  {
     slug: "reforma-vivienda-santa-maria-cadiz",
     name: "REFORMA VIVIENDA SANTA MARÍA CADIZ",
     category: "REFORMAS",
@@ -1012,22 +1029,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "REFORMAS",
     photosFolder: "assets/proyectos/ARAVACA",
     pendingPhotos: true
-  },
-  {
-    slug: "reforma-oficinas-sw",
-    name: "REFORMA OFICINAS SW",
-    category: "OFICINAS",
-    location: "Madrid",
-    studioClient: "Zinc Arquitectos",
-    coverImage: "assets/proyectos/SW/oficinas-stoneweg-07-zinc-arquitectos-1.webp",
-    gallery: [
-      "assets/proyectos/SW/oficinas-stoneweg-01-zinc-arquitectos-1.webp",
-      "assets/proyectos/SW/oficinas-stoneweg-04-zinc-arquitectos-1.webp",
-      "assets/proyectos/SW/oficinas-stoneweg-05-zinc-arquitectos-1.webp",
-      "assets/proyectos/SW/oficinas-stoneweg-06-zinc-arquitectos-1.webp",
-      "assets/proyectos/SW/oficinas-stoneweg-08-zinc-arquitectos-1.webp",
-      "assets/proyectos/SW/oficinas-stoneweg-09-zinc-arquitectos-1.webp"
-    ]
   },
   {
     slug: "vivienda-unifamiliar-pozuelo",
@@ -1144,25 +1145,26 @@ const PROJECT_DISPLAY_ORDER = [
   "terraza-isla-del-sur",
   "vivienda-unifamiliar-puerta-del-hierro",
   "obras-varias-mercado-maravillas",
-  "reforma-vivienda-unifamiliar-montealina",
+  "reforma-piso-recoletos",
   "oficinas-oesia-zaragoza",
   "teatro-la-latina",
   "reforma-vivienda-el-viso",
   "centro-medico-clinique-la-prairie",
+  "reforma-edificio-chamartin",
   "reforma-piso-salamanca-02",
   "academia-policia",
   "reforma-vivienda-chamartin",
+  "rehabilitacion-residencia-chamartin",
   "animalario-algete",
   "reforma-piso-chamartin-02",
   "rehabilitacion-fachadas-castellana-42",
+  "reforma-vivienda-unifamiliar-montealina",
   "demolicion-torrelaguna",
-  "reforma-piso-recoletos",
+  "vivienda-unifamiliar-pozuelo",
   "gourmet-la-pedrera",
-  "rehabilitacion-residencia-chamartin",
   "museo-america",
   "museo-cerralbo",
   "reforma-vivienda-pio-xii",
-  "reforma-edificio-chamartin",
   "reforma-edificio-chamberi"
 ];
 
@@ -1269,7 +1271,7 @@ function projectCardImage(project, cover) {
 }
 
 function usesOngoingCardCover(project, showOngoingPhotos) {
-  return showOngoingPhotos && project.ongoingPhotos && !projectCategories(project).includes("OBRA NUEVA");
+  return showOngoingPhotos && project.ongoingPhotos && (project.useOngoingCover || !projectCategories(project).includes("OBRA NUEVA"));
 }
 
 function projectCard(project, showOngoingPhotos = false) {
