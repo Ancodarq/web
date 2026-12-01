@@ -103,6 +103,7 @@ const PROJECTS_DATA = [
     coverImage: "assets/proyectos/04_REFORMA VIVIENDA SALAMANCA/09_07.webp",
     description: "",
     studioClient: "Brage Tuñón Arquitectos",
+    interiorDesigner: "SO Arquitectura",
     gallery: [
       "assets/proyectos/04_REFORMA VIVIENDA SALAMANCA/09_01.webp",
       "assets/proyectos/04_REFORMA VIVIENDA SALAMANCA/09_02.webp",
@@ -968,8 +969,10 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
   },
   {
     slug: "reforma-vivienda-santa-maria-cadiz",
-    name: "REFORMA VIVIENDA SANTA MARÍA CADIZ",
+    name: "REFORMA VIVIENDA SANTA MARÍA",
     category: "REFORMAS",
+    location: "Cádiz",
+    studioClient: "Estudio Belén Ferrándiz",
     coverImage: "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/DWCX8512_corregida.jpg",
     gallery: [
       "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/IMG_3921_sin_cable.jpg",
@@ -996,7 +999,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
   },
   {
     slug: "reforma-vivienda-centro",
-    name: "REFORMA VIVIENDA CENTRO",
+    name: "REFORMA VIVIENDA CENTRO 02",
     category: "OBRAS EN EJECUCIÓN",
     coverImage: "assets/proyectos/REFORMA VIVIENDA CENTRO/WhatsApp Image 2026-11-30 at 10.06.51.jpeg",
     gallery: [
@@ -1502,14 +1505,13 @@ async function renderProjectDetail() {
     ["location", "LOCALIZACIÓN", project.location],
     ["architect", "ARQUITECTO", project.architect],
     ["architects", "ARQUITECTOS", project.architects?.filter(name => name.trim()).join(" y ")],
-    ["studioClient", "ESTUDIO", project.studioClient],
+    ["studioClient", "ESTUDIO", project.studioClient?.replace(/^\s*estudio\s+/i, "")],
+    ["interiorDesigner", "INTERIORISTA", project.interiorDesigner],
     ["projectManagement", "PROJECT MANAGEMENT", project.projectManagement],
-    ["surface", "SUPERFICIE", project.surface],
     ["typology", "TIPOLOGÍA", project.typology],
     ["interventionType", "TIPO DE INTERVENCIÓN", project.interventionType],
     ["scope", "ALCANCE DE LOS TRABAJOS", project.scope]
   ].filter(([key, , value]) => !hiddenFields.has(key) && value != null && String(value).trim());
-  const description = hiddenFields.has("description") ? "" : project.description?.trim();
 
   container.innerHTML = `
     <div class="mb-8 md:mb-10">
@@ -1526,7 +1528,6 @@ async function renderProjectDetail() {
           `).join("")}
         </div>
       ` : ""}
-      ${description ? `<div class="project-additional-details text-neutral-400"><p>${description}</p></div>` : ""}
     </div>
 
     ${showOngoingPhotos && !currentProjectImages.length ? '<p class="text-sm text-neutral-500">Todavía no hay fotografías de la obra en ejecución.</p>' : ''}
