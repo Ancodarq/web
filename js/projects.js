@@ -987,8 +987,14 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     slug: "restaurante-castellana",
     name: "RESTAURANTE CASTELLANA",
     category: "COMERCIAL",
-    photosFolder: "assets/proyectos/RESTAURANTE CASTELLANA",
-    pendingPhotos: true
+    coverImage: "assets/proyectos/RESTAURANTE CASTELLANA/RENDER 01.webp",
+    gallery: [
+      "assets/proyectos/RESTAURANTE CASTELLANA/RENDER 02.webp",
+      "assets/proyectos/RESTAURANTE CASTELLANA/RENDER 03.webp",
+      "assets/proyectos/RESTAURANTE CASTELLANA/RENDER 04.webp",
+      "assets/proyectos/RESTAURANTE CASTELLANA/RENDER 05.webp",
+      "assets/proyectos/RESTAURANTE CASTELLANA/RENDER 06.webp"
+    ]
   },
   {
     slug: "teatro-bellas-artes",
