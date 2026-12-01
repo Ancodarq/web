@@ -131,12 +131,12 @@ function renderFooter() {
   if (!container) return;
 
   container.innerHTML = `
-    <footer class="site-footer w-full bg-white border-t border-neutral-100 pt-9 pb-4 font-prompt">
+    <footer class="site-footer w-full bg-white border-t border-neutral-100 font-prompt">
 
       <div class="site-container">
 
         <!-- BLOQUE PRINCIPAL -->
-        <div class="grid grid-cols-1 md:grid-cols-[1fr_1fr_1fr] items-start gap-10 mb-8 md:mb-9">
+        <div class="site-footer-main grid grid-cols-1 md:grid-cols-[1fr_1fr_1fr] items-start">
 
           <!-- LOGOS RECTANGULARES -->
           <div class="flex flex-col gap-6 w-full max-w-[235px]">
@@ -170,15 +170,15 @@ function renderFooter() {
           <!-- CONTACTO -->
           <div class="flex flex-col md:items-end text-left md:text-right font-light text-[11px] tracking-[0.18em] leading-relaxed text-neutral-800 pt-1">
 
-            <div>C. TEIDE, 4</div>
+            <div>CALLE TEIDE 4, NÚCLEO 2, PB. OFICINAS 1 Y 2</div>
 
             <div>
-              SAN SEBASTIÁN DE LOS REYES — 28703 MADRID
+              SAN SEBASTIÁN DE LOS REYES - 28703 MADRID
             </div>
 
             <a
               href="mailto:ancodarq@ancodarq.com"
-              class="mt-3 text-neutral-900 font-normal hover:text-neutral-500 transition-colors"
+              class="site-footer-email text-neutral-900 font-normal hover:text-neutral-500 transition-colors"
             >
               ANCODARQ@ANCODARQ.COM
             </a>
@@ -203,7 +203,7 @@ function renderFooter() {
 
 
             <!-- REDES SOCIALES -->
-            <div class="mt-4 flex items-center gap-5">
+            <div class="site-footer-socials flex items-center gap-5">
 
               <!-- LinkedIn ANCODARQ -->
               <a
@@ -216,8 +216,8 @@ function renderFooter() {
               >
 
                 <svg
-                  class="w-[18px] h-[18px] fill-current"
-                  viewBox="0 0 24 24"
+                  class="fill-current"
+                  viewBox="3 3 18 18"
                   aria-hidden="true"
                 >
                   <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.96 11.24V10.13H10.17V18.5H12.96V13.57C12.96 12.8 13.58 12.17 14.35 12.17A1.4 1.4 0 0 1 15.75 13.57V18.5H18.5M6.46 8.76A1.45 1.45 0 1 0 6.46 5.86A1.45 1.45 0 0 0 6.46 8.76M7.85 18.5V10.13H5.07V18.5H7.85Z"/>
@@ -237,8 +237,8 @@ function renderFooter() {
               >
 
                 <svg
-                  class="w-[18px] h-[18px] fill-current"
-                  viewBox="0 0 24 24"
+                  class="fill-current"
+                  viewBox="2 2 20 20"
                   aria-hidden="true"
                 >
                   <path d="M7 2C4.24 2 2 4.24 2 7V17C2 19.76 4.24 22 7 22H17C19.76 22 22 19.76 22 17V7C22 4.24 19.76 2 17 2H7M7 4H17C18.66 4 20 5.34 20 7V17C20 18.66 18.66 20 17 20H7C5.34 20 4 18.66 4 17V7C4 5.34 5.34 4 7 4M17.5 5.5A1.25 1.25 0 1 0 17.5 8A1.25 1.25 0 0 0 17.5 5.5M12 7A5 5 0 1 0 12 17A5 5 0 0 0 12 7M12 9A3 3 0 1 1 12 15A3 3 0 0 1 12 9Z"/>
@@ -254,7 +254,7 @@ function renderFooter() {
 
 
         <!-- LÍNEA INFERIOR -->
-        <div class="w-full flex flex-col md:flex-row justify-between items-center mt-4 text-[9px] font-light tracking-[0.12em] text-neutral-400">
+        <div class="w-full flex flex-col md:flex-row justify-between items-center text-[9px] font-light tracking-[0.12em] text-neutral-400">
 
           <div class="whitespace-nowrap">
             © ANCODARQ

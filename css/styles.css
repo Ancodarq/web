@@ -134,6 +134,31 @@ html {
   margin-inline: auto;
 }
 
+.site-footer {
+  padding-block: 24px 12px;
+}
+
+.site-footer-main {
+  gap: 20px 40px;
+  margin-bottom: 20px;
+}
+
+.site-footer-email {
+  margin-top: 8px;
+}
+
+.site-footer-socials {
+  margin-top: 10px;
+}
+
+.site-footer-socials svg {
+  display: block;
+  width: 26px;
+  height: 26px;
+  padding: 2.75px;
+  box-sizing: border-box;
+}
+
 /* Un margen adicional sutil, limitado a la fotografía de portada. */
 .home-page .home-hero > .site-container {
   position: relative;
@@ -287,13 +312,9 @@ main h1, main h2, .project-adjacent-nav a {
     aspect-ratio: 16 / 10;
   }
 
-  .site-footer {
-    padding-top: 40px;
-  }
-
-  .site-footer > .site-container > div:first-child {
-    margin-bottom: 40px;
-    gap: 32px;
+  .site-footer-main {
+    column-gap: 32px;
+    margin-bottom: 24px;
   }
 
   form input:not([type="checkbox"]), form textarea {
