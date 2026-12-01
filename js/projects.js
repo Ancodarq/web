@@ -1122,6 +1122,20 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     photosFolder: "assets/proyectos/46_RESTAURANTE ANXOITA CLAUDIO COELLO",
     pendingPhotos: true
   },
+  {
+    slug: "plaza-calle-orense",
+    name: "PLAZA CALLE ORENSE",
+    categories: ["OBRA PÚBLICA", "OBRAS VARIAS"],
+    coverImage: "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 1 - ANCODARQ.JPG",
+    gallery: [
+      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 2 - ANCODARQ.JPG",
+      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 3 - ANCODARQ.JPG",
+      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 4 - ANCODARQ.JPG",
+      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 5 - ANCODARQ.JPG",
+      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 6 - ANCODARQ.JPG",
+      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 7 - ANCODARQ.JPG"
+    ]
+  },
 ];
 
 // Orden de aparición en el home y en la galería general.
