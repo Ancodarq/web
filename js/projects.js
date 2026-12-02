@@ -100,20 +100,20 @@ const PROJECTS_DATA = [
     category: "REFORMAS",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/04_REFORMA VIVIENDA SALAMANCA/09_07.webp",
+    coverImage: "assets/proyectos/04_CASA REMONTA/09_07.webp",
     description: "",
     studioClient: "Brage Tuñón Arquitectos",
     interiorDesigner: "SO Arquitectura",
     gallery: [
-      "assets/proyectos/04_REFORMA VIVIENDA SALAMANCA/09_01.webp",
-      "assets/proyectos/04_REFORMA VIVIENDA SALAMANCA/09_02.webp",
-      "assets/proyectos/04_REFORMA VIVIENDA SALAMANCA/09_03.webp",
-      "assets/proyectos/04_REFORMA VIVIENDA SALAMANCA/09_04.webp",
-      "assets/proyectos/04_REFORMA VIVIENDA SALAMANCA/09_05.webp",
-      "assets/proyectos/04_REFORMA VIVIENDA SALAMANCA/09_06.webp",
-      "assets/proyectos/04_REFORMA VIVIENDA SALAMANCA/09_00 PORTADA.webp",
-      "assets/proyectos/04_REFORMA VIVIENDA SALAMANCA/09_08.webp",
-      "assets/proyectos/04_REFORMA VIVIENDA SALAMANCA/09_09.webp"
+      "assets/proyectos/04_CASA REMONTA/09_01.webp",
+      "assets/proyectos/04_CASA REMONTA/09_02.webp",
+      "assets/proyectos/04_CASA REMONTA/09_03.webp",
+      "assets/proyectos/04_CASA REMONTA/09_04.webp",
+      "assets/proyectos/04_CASA REMONTA/09_05.webp",
+      "assets/proyectos/04_CASA REMONTA/09_06.webp",
+      "assets/proyectos/04_CASA REMONTA/09_00 PORTADA.webp",
+      "assets/proyectos/04_CASA REMONTA/09_08.webp",
+      "assets/proyectos/04_CASA REMONTA/09_09.webp"
     ]
   },
 
@@ -509,7 +509,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
 
   {
     slug: "reforma-piso-salamanca",
-    name: "REFORMA VIVIENDA SALAMANCA",
+    name: "REFORMA VIVIENDA SALAMANCA 01",
     category: "REFORMAS",
     location: "Madrid",
     year: "",
@@ -689,7 +689,10 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     gallery: [
       "assets/proyectos/35_REFORMA VIVIENDA CHAMARTÍN/interior-madera-suelo-espiga.png",
       "assets/proyectos/35_REFORMA VIVIENDA CHAMARTÍN/sala-ventanal-madera.png",
-      "assets/proyectos/35_REFORMA VIVIENDA CHAMARTÍN/pasillo-madera-vidrio.png"
+      "assets/proyectos/35_REFORMA VIVIENDA CHAMARTÍN/pasillo-madera-vidrio.png",
+      "assets/proyectos/35_REFORMA VIVIENDA CHAMARTÍN/IMG_1076.JPG",
+      "assets/proyectos/35_REFORMA VIVIENDA CHAMARTÍN/IMG_1077.JPG",
+      "assets/proyectos/35_REFORMA VIVIENDA CHAMARTÍN/IMG_1078.JPG"
     ]
   },
   {
@@ -1135,6 +1138,359 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 6 - ANCODARQ.JPG",
       "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 7 - ANCODARQ.JPG"
     ]
+  },
+  {
+    slug: "guadalquivir",
+    name: "GUADALQUIVIR",
+    category: "OBRAS EN EJECUCIÓN",
+    location: "Madrid",
+    coverImage: "assets/proyectos/(EN EJECUCIÓN) GUADALQUIVIR/IMG_20251022_121950.jpg",
+    gallery: [
+      "assets/proyectos/(EN EJECUCIÓN) GUADALQUIVIR/IMG_20250903_091659.jpg",
+      "assets/proyectos/(EN EJECUCIÓN) GUADALQUIVIR/IMG_20251001_151812.jpg",
+      "assets/proyectos/(EN EJECUCIÓN) GUADALQUIVIR/IMG_20251021_122813.jpg"
+    ]
+  },
+  {
+    slug: "archivo-historico-nacional",
+    name: "ARCHIVO HISTÓRICO NACIONAL",
+    category: "OBRAS VARIAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_1184.JPG",
+    gallery: [
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/DSCN2503.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/DSCN2546.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0106.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0108.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0297.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0302.JPG"
+    ]
+  },
+  {
+    slug: "archivo-historico-de-segovia",
+    name: "ARCHIVO HISTÓRICO DE SEGOVIA",
+    category: "OBRAS VARIAS",
+    location: "Segovia",
+    coverImage: "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/IMG_5115.JPG",
+    gallery: [
+      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2798.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2834.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2850.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2878.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2924.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2936.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2958.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2970.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2981.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2995.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN3115.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/IMG_6257.JPG"
+    ]
+  },
+  {
+    slug: "colegio-la-presentacion",
+    name: "COLEGIO LA PRESENTACIÓN",
+    category: "OBRAS VARIAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/COLEGIO LA PRESENTACIÓN/IMG_6607.JPG",
+    gallery: [
+      "assets/proyectos/COLEGIO LA PRESENTACIÓN/IMG_6620.JPG",
+      "assets/proyectos/COLEGIO LA PRESENTACIÓN/IMG_6622.JPG",
+      "assets/proyectos/COLEGIO LA PRESENTACIÓN/IMG_6816.JPG",
+      "assets/proyectos/COLEGIO LA PRESENTACIÓN/IMG_6818.JPG",
+      "assets/proyectos/COLEGIO LA PRESENTACIÓN/IMG_6820.JPG",
+      "assets/proyectos/COLEGIO LA PRESENTACIÓN/IMG_6839.JPG"
+    ]
+  },
+  {
+    slug: "oficinas-chamberi",
+    name: "OFICINAS CHAMBERÍ",
+    category: "OFICINAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4703.JPG",
+    gallery: [
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133235.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133245.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133308.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133438.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133458.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133502.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133526.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133550.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133636.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133746.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133758.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133811.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133819.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230113_101545.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230113_101601.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230113_101616.jpg",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4702.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4704.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4705.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4706.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4707.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4708.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4709.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4710.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4711.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4712.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4713.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4714.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4715.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4716.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4717.JPG"
+    ]
+  },
+  {
+    slug: "oficinas-teatro-la-latina",
+    name: "OFICINAS TEATRO LA LATINA",
+    category: "OFICINAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/OFICINAS TEATRO LA LATINA/IMG_0331.JPG",
+    gallery: [
+      "assets/proyectos/OFICINAS TEATRO LA LATINA/IMG_0304.JPG",
+      "assets/proyectos/OFICINAS TEATRO LA LATINA/IMG_0317.JPG",
+      "assets/proyectos/OFICINAS TEATRO LA LATINA/IMG_0333.JPG",
+      "assets/proyectos/OFICINAS TEATRO LA LATINA/IMG_0334.JPG"
+    ]
+  },
+  {
+    slug: "rehabilitacion-estructural-edificio-piamonte",
+    name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE",
+    category: "OBRAS VARIAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/PIAMONTE 18/IMG_2380.JPG",
+    gallery: [
+      "assets/proyectos/PIAMONTE 18/IMG_0950.JPG",
+      "assets/proyectos/PIAMONTE 18/IMG_1843.JPG",
+      "assets/proyectos/PIAMONTE 18/IMG_1884.JPG",
+      "assets/proyectos/PIAMONTE 18/IMG_1885.JPG",
+      "assets/proyectos/PIAMONTE 18/IMG_2001.JPG",
+      "assets/proyectos/PIAMONTE 18/IMG_2034.JPG",
+      "assets/proyectos/PIAMONTE 18/IMG_2118.JPG",
+      "assets/proyectos/PIAMONTE 18/IMG_2122.JPG",
+      "assets/proyectos/PIAMONTE 18/IMG_2163.JPG",
+      "assets/proyectos/PIAMONTE 18/IMG_2276.JPG",
+      "assets/proyectos/PIAMONTE 18/IMG_2312.JPG",
+      "assets/proyectos/PIAMONTE 18/IMG_2365.JPG"
+    ]
+  },
+  {
+    slug: "reforma-vivienda-salamanca-03",
+    name: "REFORMA VIVIENDA SALAMANCA 03",
+    category: "REFORMAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221102091202.jpg",
+    gallery: [
+      "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221026090222.jpg",
+      "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221026090417.jpg",
+      "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221026090642.jpg",
+      "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221026090711.jpg",
+      "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221026091003.jpg",
+      "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221028190959.jpg",
+      "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221102091113.jpg"
+    ]
+  },
+  {
+    slug: "reforma-vivienda-chamartin-03",
+    name: "REFORMA VIVIENDA CHAMARTÍN 03",
+    category: "REFORMAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 03/IMG_9024.JPG",
+    gallery: [
+      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 03/IMG_9019.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 03/IMG_9021.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 03/IMG_9025.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 03/IMG_9029.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 03/IMG_9035.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 03/IMG_9039.JPG"
+    ]
+  },
+  {
+    slug: "reforma-vivienda-chamberi",
+    name: "REFORMA VIVIENDA CHAMBERÍ",
+    category: "REFORMAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7750.JPG",
+    gallery: [
+      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_1282.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7727.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7732.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7735.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7744.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7753.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7757.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7758.JPG"
+    ]
+  },
+  {
+    slug: "reforma-vivienda-salamanca-04",
+    name: "REFORMA VIVIENDA SALAMANCA 04",
+    category: "REFORMAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.43_f737a768.jpg",
+    gallery: [
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.43_a022f048.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.44_67634f61.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.44_88ba2323.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.44_b2748138.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.44_b8c9e650.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.45_49176b1c.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.45_4aa93447.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.46_088a0e2c.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.46_4714f9ba.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.46_621970b9.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.46_e7a5f31f.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.47_08271631.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.47_592365ef.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.47_79a5208b.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.47_f262e1b6.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.48_6895b1f6.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.48_6f2dfc99.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.48_7c2c7b2e.jpg"
+    ]
+  },
+  {
+    slug: "restaurante-makkila",
+    name: "RESTAURANTE MAKKILA",
+    category: "COMERCIAL",
+    location: "Madrid",
+    coverImage: "assets/proyectos/RESTAURANTE MAKKILA/IMG_7497.jpg",
+    gallery: [
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7491.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7493.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7494.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7498.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7502.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7503.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7506.jpg"
+    ]
+  },
+  {
+    slug: "rehabilitacion-estructural-edificio-san-bernardino",
+    name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO",
+    category: "OBRAS VARIAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/SAN BERNARDINO/IMG_4642.JPG",
+    gallery: [
+      "assets/proyectos/SAN BERNARDINO/IMG_3974.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_3975.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_3982.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_3985.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_3992.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4015.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4025.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4027.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4192.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4195.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4197.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4258.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4334.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4341.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4371.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4522.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4545.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4552.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4601.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4604.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4644.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4651.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4704.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4705.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4707.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4720.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4723.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4724.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4941.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4945.JPG",
+      "assets/proyectos/SAN BERNARDINO/IMG_4946.JPG"
+    ]
+  },
+  {
+    slug: "viviendas-en-altura-valmojado",
+    name: "VIVIENDAS EN ALTURA VALMOJADO",
+    category: "OBRA NUEVA",
+    location: "Toledo",
+    coverImage: "assets/proyectos/VALMOJADO/00_portada.jpg",
+    gallery: [
+      "assets/proyectos/VALMOJADO/IMG_7452.jpg",
+      "assets/proyectos/VALMOJADO/IMG_7505.jpg",
+      "assets/proyectos/VALMOJADO/PICT9980.JPG",
+      "assets/proyectos/VALMOJADO/PICT9997.JPG",
+      "assets/proyectos/VALMOJADO/PICT9999.JPG",
+      "assets/proyectos/VALMOJADO/valmojado 013.jpg",
+      "assets/proyectos/VALMOJADO/valmojado 021.jpg",
+      "assets/proyectos/VALMOJADO/valmojado 065.jpg",
+      "assets/proyectos/VALMOJADO/valmojado 076.jpg"
+    ]
+  },
+  {
+    slug: "reforma-vivienda-salamanca-05",
+    name: "REFORMA VIVIENDA SALAMANCA 05",
+    category: "REFORMAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9014.JPG",
+    gallery: [
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9004.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9008.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9010.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9011.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9016.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9017.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9018.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9019.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9020.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9021.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9022.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9027.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9028.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9034.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9035.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9036.JPG",
+      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9039.JPG"
+    ]
+  },
+  {
+    slug: "vivienda-unifamiliar-parla",
+    name: "VIVIENDA UNIFAMILIAR PARLA",
+    category: "OBRA NUEVA",
+    location: "Parla, Madrid",
+    coverImage: "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1983.JPG",
+    gallery: [
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1984.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1986.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1989.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1990.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1992.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1994.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1999.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_2004.JPG"
+    ]
+  },
+  {
+    slug: "ejecucion-cuatro-viviendas-en-aravaca",
+    name: "EJECUCIÓN CUATRO VIVIENDAS EN ARAVACA",
+    category: "OBRAS EN EJECUCIÓN",
+    location: "Aravaca, Madrid",
+    photosFolder: "assets/proyectos/(EN EJECUCIÓN) WALMAN",
+    pendingPhotos: true
+  },
+  {
+    slug: "reforma-vivienda-el-viso-02",
+    name: "REFORMA VIVIENDA EL VISO 02",
+    category: "REFORMAS",
+    location: "Madrid",
+    photosFolder: "assets/proyectos/REFORMA VIVIENDA EL VISO 02",
+    pendingPhotos: true
+  },
+  {
+    slug: "reforma-vivienda-unifamiliar-chamartin",
+    name: "REFORMA VIVIENDA UNIFAMILIAR CHAMARTÍN",
+    category: "REFORMAS",
+    location: "Madrid",
+    photosFolder: "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR CHAMARTÍN",
+    pendingPhotos: true
   },
 ];
 
