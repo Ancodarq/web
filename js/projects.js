@@ -1157,7 +1157,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
   {
     slug: "reforma-vivienda-chamartin-04",
     name: "REFORMA VIVIENDA CHAMARTÍN",
-    category: "REFORMAS",
+    category: "OBRAS EN EJECUCIÓN",
     location: "Madrid",
     coverImage: "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.17.jpeg",
     gallery: [
@@ -1281,19 +1281,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "REFORMAS",
     location: "Madrid",
     pendingPhotos: true
-  },
-  {
-    slug: "montaje-especial",
-    name: "MONTAJE ESPECIAL",
-    category: "OBRAS VARIAS",
-    coverImage: "assets/proyectos/MONTAJE ESPECIAL/pag76_img03.jpg",
-    gallery: [
-      "assets/proyectos/MONTAJE ESPECIAL/pag76_img01.jpg",
-      "assets/proyectos/MONTAJE ESPECIAL/pag76_img02.jpg",
-      "assets/proyectos/MONTAJE ESPECIAL/pag76_img04.jpg",
-      "assets/proyectos/MONTAJE ESPECIAL/pag76_img05.jpg",
-      "assets/proyectos/MONTAJE ESPECIAL/pag76_img06.jpg"
-    ]
   },
   {
     slug: "academia-policia",
