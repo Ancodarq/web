@@ -191,9 +191,7 @@ const PROJECTS_DATA = [
       "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_01.webp",
       "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_02.webp",
       "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_03.webp",
-      "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_04.webp",
       "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_05.webp",
-      "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_06.webp",
       "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_07.webp",
       "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_08.webp",
       "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_09.webp"
@@ -578,7 +576,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/REHABILITACIÓN MERCADO MARAVILLAS/44_02.jpg",
       "assets/proyectos/REHABILITACIÓN MERCADO MARAVILLAS/44_03.jpg",
       "assets/proyectos/REHABILITACIÓN MERCADO MARAVILLAS/44_04.jpg",
-      "assets/proyectos/REHABILITACIÓN MERCADO MARAVILLAS/44_05.jpg",
       "assets/proyectos/REHABILITACIÓN MERCADO MARAVILLAS/44_06.jpg",
       "assets/proyectos/REHABILITACIÓN MERCADO MARAVILLAS/44_07.jpg"
     ]
@@ -628,21 +625,18 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     categories: ["OBRAS EN EJECUCIÓN", "REFORMAS"],
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_PORTADA.jpg",
+    coverImage: "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/4200_PORTADA.jpg",
     description: "",
     gallery: [
       "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_01.jpg",
       "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_02.jpg",
       "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_03.jpg",
-      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_04.jpg",
       "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_05.jpg",
       "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_06.jpg",
       "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_07.jpg",
-      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_08.jpg",
       "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_09.jpg",
       "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_10.webp",
       "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_11.webp",
-      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_13.webp",
       "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_14.webp",
       "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_15.webp"
     ]
@@ -684,7 +678,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "REFORMAS",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/WhatsApp Image 2026-10-13 at 18.12.52 (5).webp",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/WhatsApp Image 2026-10-13 at 18.12.51.webp",
     description: "",
     gallery: [
       "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/interior-madera-suelo-espiga.png",
@@ -746,7 +740,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     hideStudio: true,
     gallery: [
       "assets/proyectos/ACADEMIA POLICÍA/55_02.jpg",
-      "assets/proyectos/ACADEMIA POLICÍA/55_03.jpg",
       "assets/proyectos/ACADEMIA POLICÍA/55_04.jpg",
       "assets/proyectos/ACADEMIA POLICÍA/55_05.jpg",
       "assets/proyectos/ACADEMIA POLICÍA/55_06.jpg",
@@ -767,7 +760,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/ANIMALARIO ALGETE/56_03.jpg",
       "assets/proyectos/ANIMALARIO ALGETE/56_04.jpg",
       "assets/proyectos/ANIMALARIO ALGETE/56_05.jpg",
-      "assets/proyectos/ANIMALARIO ALGETE/56_06.jpg",
       "assets/proyectos/ANIMALARIO ALGETE/56_07.jpg"
     ]
   },
@@ -800,7 +792,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     uncroppedCardImage: "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_07.jpg",
     description: "Rehabilitación y consolidación de fachadas en edificio de oficinas comprendiendo la eliminación de los aplacados en mal estado y la totalidad de los anclajes de las fachadas con nuevos anclajes mecánicos de acero inoxidable y placa de reparto.",
     gallery: [
-      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_02.jpg",
       "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_03.jpg",
       "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_04.jpg",
       "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_05.jpg",
@@ -862,8 +853,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/GOURMET LA PEDRERA/GOURMET LA PEDRERA - 3 - ANCODARQ.jpg",
       "assets/proyectos/GOURMET LA PEDRERA/GOURMET LA PEDRERA - 4 - ANCODARQ.png",
       "assets/proyectos/GOURMET LA PEDRERA/GOURMET LA PEDRERA - 5 - ANCODARQ.png",
-      "assets/proyectos/GOURMET LA PEDRERA/GOURMET LA PEDRERA - 6 - ANCODARQ.JPG",
-      "assets/proyectos/GOURMET LA PEDRERA/GOURMET LA PEDRERA - 7 - ANCODARQ.JPG"
+      "assets/proyectos/GOURMET LA PEDRERA/GOURMET LA PEDRERA - 6 - ANCODARQ.JPG"
     ]
   },
   {
@@ -881,7 +871,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_8967-2.JPG",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_8974-2.JPG",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_8977-2.JPG",
-      "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_8978-2.JPG",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_9009-2.JPG",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_9027.JPG"
     ]
@@ -896,7 +885,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     gallery: [
       "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 2 - ANCODARQ.jpg",
       "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 3 - ANCODARQ.JPG",
-      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 4 - ANCODARQ.jpg",
       "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 5 - ANCODARQ.JPG",
       "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 6 - ANCODARQ.JPG",
       "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 7 - ANCODARQ.JPG"
@@ -926,12 +914,10 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/REFORMA EDIFICIO SALAMANCA/20190329_152449.jpg",
       "assets/proyectos/REFORMA EDIFICIO SALAMANCA/20190405_083941.jpg",
       "assets/proyectos/REFORMA EDIFICIO SALAMANCA/20190405_083959.jpg",
-      "assets/proyectos/REFORMA EDIFICIO SALAMANCA/20190426_140438.jpg",
       "assets/proyectos/REFORMA EDIFICIO SALAMANCA/20190427_100944.jpg",
       "assets/proyectos/REFORMA EDIFICIO SALAMANCA/20190427_101004.jpg",
       "assets/proyectos/REFORMA EDIFICIO SALAMANCA/IMG_0512.JPG",
       "assets/proyectos/REFORMA EDIFICIO SALAMANCA/IMG_0518.JPG",
-      "assets/proyectos/REFORMA EDIFICIO SALAMANCA/IMG_0523.JPG",
       "assets/proyectos/REFORMA EDIFICIO SALAMANCA/IMG_0524.JPG"
     ]
   },
@@ -971,13 +957,22 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     slug: "restaurante-castellana",
     name: "RESTAURANTE-ESPECTACULO CASTELLANA",
     category: "COMERCIAL",
-    coverImage: "assets/proyectos/RESTAURANTE CASTELLANA/RENDER 01.webp",
+    coverImage: "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_03.jpeg",
     gallery: [
-      "assets/proyectos/RESTAURANTE CASTELLANA/RENDER 02.webp",
-      "assets/proyectos/RESTAURANTE CASTELLANA/RENDER 03.webp",
-      "assets/proyectos/RESTAURANTE CASTELLANA/RENDER 04.webp",
-      "assets/proyectos/RESTAURANTE CASTELLANA/RENDER 05.webp",
-      "assets/proyectos/RESTAURANTE CASTELLANA/RENDER 06.webp"
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_04.jpeg",
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_06.jpeg",
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_07.jpeg",
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_08.jpeg",
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_09.jpeg",
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_10.jpeg",
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_13.jpeg",
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_15.jpeg",
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_16.jpeg",
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_17.jpeg",
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_20.jpeg",
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_21.jpeg",
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_24.jpeg",
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_25.jpeg"
     ]
   },
   {
@@ -1063,8 +1058,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 3 - ANCODARQ.JPG",
       "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 4 - ANCODARQ.JPG",
       "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 5 - ANCODARQ.JPG",
-      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 6 - ANCODARQ.jpg",
-      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 7 - ANCODARQ.jpg"
+      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 6 - ANCODARQ.jpg"
     ]
   },
   {
@@ -1075,12 +1069,8 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     coverImage: "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/00_PORTADA.jpg",
     gallery: [
       "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/01.jpg",
-      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/IMG_7505.jpg",
-      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/PICT9980.JPG",
-      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/PICT9997.JPG",
       "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/PICT9999.JPG",
       "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/valmojado 013.jpg",
-      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/valmojado 021.jpg",
       "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/valmojado 065.jpg",
       "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/valmojado 076.jpg"
     ]
@@ -1096,8 +1086,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 3 - ANCODARQ.JPG",
       "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 4 - ANCODARQ.JPG",
       "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 5 - ANCODARQ.JPG",
-      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 6 - ANCODARQ.JPG",
-      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 7 - ANCODARQ.JPG"
+      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 6 - ANCODARQ.JPG"
     ]
   },
   {
@@ -1110,7 +1099,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4702.JPG",
       "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4706.JPG",
       "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4707.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4709.JPG",
       "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4712.JPG",
       "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4713.JPG",
       "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4714.JPG"
@@ -1128,8 +1116,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/RESTAURANTE MAKKILA/IMG_7494.jpg",
       "assets/proyectos/RESTAURANTE MAKKILA/IMG_7498.jpg",
       "assets/proyectos/RESTAURANTE MAKKILA/IMG_7502.jpg",
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7503.jpg",
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7506.jpg"
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7503.jpg"
     ]
   },
   {
@@ -1143,16 +1130,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9008.JPG",
       "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9011.JPG",
       "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9016.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9017.JPG",
       "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9018.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9019.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9021.JPG",
       "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9022.JPG",
       "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9027.JPG",
       "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9028.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9034.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9036.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9039.JPG"
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9036.JPG"
     ]
   },
   {
@@ -1163,7 +1145,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     coverImage: "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_1184.JPG",
     gallery: [
       "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/DSCN2503.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/DSCN2546.JPG",
       "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0106.JPG",
       "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0108.JPG",
       "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0297.JPG",
@@ -1186,9 +1167,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 2 - ANCODARQ.JPG",
       "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 3 - ANCODARQ.JPG",
       "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 4 - ANCODARQ.JPG",
-      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 5 - ANCODARQ.JPG",
-      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 6 - ANCODARQ.JPG",
-      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 7 - ANCODARQ.JPG"
+      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 5 - ANCODARQ.JPG"
     ]
   },
   {
@@ -1225,20 +1204,14 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     name: "ARCHIVO HISTÓRICO DE SEGOVIA",
     category: "OBRAS VARIAS",
     location: "Segovia",
-    coverImage: "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/IMG_5115.JPG",
+    coverImage: "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/00_PORTADA.JPG",
     gallery: [
       "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2798.JPG",
       "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2834.JPG",
       "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2850.JPG",
       "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2878.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2924.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2936.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2958.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2970.JPG",
       "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2981.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2995.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN3115.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/IMG_6257.JPG"
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2995.JPG"
     ]
   },
   {
@@ -1259,20 +1232,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE",
     category: "OBRAS VARIAS",
     location: "Madrid",
-    coverImage: "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2380.JPG",
+    coverImage: "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/00_PORTADA.JPG",
     gallery: [
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_0950.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_1843.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_1884.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_1885.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2001.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2034.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2118.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2122.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2163.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2276.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2312.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2365.JPG"
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/01.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/02.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/03.JPG"
     ]
   },
   {
