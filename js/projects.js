@@ -5,19 +5,19 @@ const PROJECTS_DATA = [
     categories: ["COMERCIAL"],
     location: "Madrid",
     year: "2025",
-    coverImage: "assets/proyectos/05_SALA VIP TEATRO NUEVO APOLO/28_00 PORTADA.webp",
+    coverImage: "assets/proyectos/SALA VIP TEATRO NUEVO APOLO/28_00 PORTADA.webp",
     description: "",
     studioClient: "Estudio Lola Rúa",
     gallery: [
-      "assets/proyectos/05_SALA VIP TEATRO NUEVO APOLO/28_01.webp",
-      "assets/proyectos/05_SALA VIP TEATRO NUEVO APOLO/28_02.webp",
-      "assets/proyectos/05_SALA VIP TEATRO NUEVO APOLO/28_03.webp",
-      "assets/proyectos/05_SALA VIP TEATRO NUEVO APOLO/28_04.webp",
-      "assets/proyectos/05_SALA VIP TEATRO NUEVO APOLO/28_05.webp",
-      "assets/proyectos/05_SALA VIP TEATRO NUEVO APOLO/28_06.webp",
-      "assets/proyectos/05_SALA VIP TEATRO NUEVO APOLO/28_07.webp",
-      "assets/proyectos/05_SALA VIP TEATRO NUEVO APOLO/28_08.webp",
-      "assets/proyectos/05_SALA VIP TEATRO NUEVO APOLO/28_09.webp"
+      "assets/proyectos/SALA VIP TEATRO NUEVO APOLO/28_01.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO APOLO/28_02.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO APOLO/28_03.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO APOLO/28_04.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO APOLO/28_05.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO APOLO/28_06.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO APOLO/28_07.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO APOLO/28_08.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO APOLO/28_09.webp"
     ]
   },
 
@@ -27,18 +27,18 @@ const PROJECTS_DATA = [
     categories: ["COMERCIAL"],
     location: "Madrid",
     year: "2025",
-    coverImage: "assets/proyectos/16_SALA VIP TEATRO NUEVO ALCALÁ/29_00 PORTADA.webp",
+    coverImage: "assets/proyectos/SALA VIP TEATRO NUEVO ALCALÁ/29_00 PORTADA.webp",
     description: "",
     studioClient: "Estudio Lola Rúa",
     gallery: [
-      "assets/proyectos/16_SALA VIP TEATRO NUEVO ALCALÁ/29_01.webp",
-      "assets/proyectos/16_SALA VIP TEATRO NUEVO ALCALÁ/29_02.webp",
-      "assets/proyectos/16_SALA VIP TEATRO NUEVO ALCALÁ/29_03.webp",
-      "assets/proyectos/16_SALA VIP TEATRO NUEVO ALCALÁ/29_04.webp",
-      "assets/proyectos/16_SALA VIP TEATRO NUEVO ALCALÁ/29_05.webp",
-      "assets/proyectos/16_SALA VIP TEATRO NUEVO ALCALÁ/29_06.webp",
-      "assets/proyectos/16_SALA VIP TEATRO NUEVO ALCALÁ/29_07.webp",
-      "assets/proyectos/16_SALA VIP TEATRO NUEVO ALCALÁ/29_08.webp"
+      "assets/proyectos/SALA VIP TEATRO NUEVO ALCALÁ/29_01.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO ALCALÁ/29_02.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO ALCALÁ/29_03.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO ALCALÁ/29_04.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO ALCALÁ/29_05.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO ALCALÁ/29_06.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO ALCALÁ/29_07.webp",
+      "assets/proyectos/SALA VIP TEATRO NUEVO ALCALÁ/29_08.webp"
     ]
   },
 
@@ -48,13 +48,13 @@ const PROJECTS_DATA = [
     category: "OBRA NUEVA",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/15_VIVIENDA UNIFAMILIAR COTOS DE MONTERREY/03_00 PORTADA.webp",
+    coverImage: "assets/proyectos/VIVIENDA UNIFAMILIAR COTOS DE MONTERREY/03_00 PORTADA.webp",
     description: "",
     studioClient: "Estudio F102",
     gallery: [
-      "assets/proyectos/15_VIVIENDA UNIFAMILIAR COTOS DE MONTERREY/03_01.webp",
-      "assets/proyectos/15_VIVIENDA UNIFAMILIAR COTOS DE MONTERREY/03_02.webp",
-      "assets/proyectos/15_VIVIENDA UNIFAMILIAR COTOS DE MONTERREY/03_03.webp"
+      "assets/proyectos/VIVIENDA UNIFAMILIAR COTOS DE MONTERREY/03_01.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR COTOS DE MONTERREY/03_02.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR COTOS DE MONTERREY/03_03.webp"
     ]
   },
 
@@ -64,18 +64,18 @@ const PROJECTS_DATA = [
     category: "OBRA NUEVA",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/12_VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_00 PORTADA.webp",
+    coverImage: "assets/proyectos/VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_00 PORTADA.webp",
     description: "",
     hideStudio: true,
     gallery: [
-      "assets/proyectos/12_VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_01.webp",
-      "assets/proyectos/12_VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_03.webp",
-      "assets/proyectos/12_VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_04.webp",
-      "assets/proyectos/12_VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_05.webp",
-      "assets/proyectos/12_VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_06.jpg",
-      "assets/proyectos/12_VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_07.jpg",
-      "assets/proyectos/12_VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_08.jpg",
-      "assets/proyectos/12_VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_09.jpg"
+      "assets/proyectos/VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_01.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_03.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_04.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_05.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_06.jpg",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_07.jpg",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_08.jpg",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR LOS ÁLAMOS DE BULARAS/02_09.jpg"
     ]
   },
 
@@ -83,14 +83,14 @@ const PROJECTS_DATA = [
     slug: "vivienda-unifamiliar-la-finca",
     name: "VIVIENDA UNIFAMILIAR LA FINCA",
     categories: ["OBRA NUEVA", "OBRAS EN EJECUCIÓN"],
-    ongoingPhotos: "assets/proyectos/10_VIVIENDA UNIFAMILIAR LA FINCA/obra-en-ejecucion",
+    ongoingPhotos: "assets/proyectos/VIVIENDA UNIFAMILIAR LA FINCA/obra-en-ejecucion",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/10_VIVIENDA UNIFAMILIAR LA FINCA/07_00 PORTADA.webp",
+    coverImage: "assets/proyectos/VIVIENDA UNIFAMILIAR LA FINCA/obra-terminada/07_00 PORTADA.webp",
     description: "",
     studioClient: "Estudio Otto Medem",
     gallery: [
-      "assets/proyectos/10_VIVIENDA UNIFAMILIAR LA FINCA/07_01.webp"
+      "assets/proyectos/VIVIENDA UNIFAMILIAR LA FINCA/obra-terminada/07_01.webp"
     ]
   },
 
@@ -100,20 +100,20 @@ const PROJECTS_DATA = [
     category: "REFORMAS",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/04_CASA REMONTA/09_07.webp",
+    coverImage: "assets/proyectos/CASA REMONTA/09_07.webp",
     description: "",
     studioClient: "Brage Tuñón Arquitectos",
     interiorDesigner: "SO Arquitectura",
     gallery: [
-      "assets/proyectos/04_CASA REMONTA/09_01.webp",
-      "assets/proyectos/04_CASA REMONTA/09_02.webp",
-      "assets/proyectos/04_CASA REMONTA/09_03.webp",
-      "assets/proyectos/04_CASA REMONTA/09_04.webp",
-      "assets/proyectos/04_CASA REMONTA/09_05.webp",
-      "assets/proyectos/04_CASA REMONTA/09_06.webp",
-      "assets/proyectos/04_CASA REMONTA/09_00 PORTADA.webp",
-      "assets/proyectos/04_CASA REMONTA/09_08.webp",
-      "assets/proyectos/04_CASA REMONTA/09_09.webp"
+      "assets/proyectos/CASA REMONTA/09_01.webp",
+      "assets/proyectos/CASA REMONTA/09_02.webp",
+      "assets/proyectos/CASA REMONTA/09_03.webp",
+      "assets/proyectos/CASA REMONTA/09_04.webp",
+      "assets/proyectos/CASA REMONTA/09_05.webp",
+      "assets/proyectos/CASA REMONTA/09_06.webp",
+      "assets/proyectos/CASA REMONTA/09_00 PORTADA.webp",
+      "assets/proyectos/CASA REMONTA/09_08.webp",
+      "assets/proyectos/CASA REMONTA/09_09.webp"
     ]
   },
 
@@ -123,16 +123,16 @@ const PROJECTS_DATA = [
     categories: ["COMERCIAL"],
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/18_REHABILITACIÓN HOSPITAL OFTALMOLÓGICO/16_00PORTADA.webp",
+    coverImage: "assets/proyectos/REHABILITACIÓN HOSPITAL OFTALMOLÓGICO/16_00PORTADA.webp",
     description: "",
     hideStudio: true,
     gallery: [
-      "assets/proyectos/18_REHABILITACIÓN HOSPITAL OFTALMOLÓGICO/16_01.webp",
-      "assets/proyectos/18_REHABILITACIÓN HOSPITAL OFTALMOLÓGICO/16_02.webp",
-      "assets/proyectos/18_REHABILITACIÓN HOSPITAL OFTALMOLÓGICO/16_03.webp",
-      "assets/proyectos/18_REHABILITACIÓN HOSPITAL OFTALMOLÓGICO/16_04.webp",
-      "assets/proyectos/18_REHABILITACIÓN HOSPITAL OFTALMOLÓGICO/16_05.webp",
-      "assets/proyectos/18_REHABILITACIÓN HOSPITAL OFTALMOLÓGICO/16_06.webp"
+      "assets/proyectos/REHABILITACIÓN HOSPITAL OFTALMOLÓGICO/16_01.webp",
+      "assets/proyectos/REHABILITACIÓN HOSPITAL OFTALMOLÓGICO/16_02.webp",
+      "assets/proyectos/REHABILITACIÓN HOSPITAL OFTALMOLÓGICO/16_03.webp",
+      "assets/proyectos/REHABILITACIÓN HOSPITAL OFTALMOLÓGICO/16_04.webp",
+      "assets/proyectos/REHABILITACIÓN HOSPITAL OFTALMOLÓGICO/16_05.webp",
+      "assets/proyectos/REHABILITACIÓN HOSPITAL OFTALMOLÓGICO/16_06.webp"
     ]
   },
 
@@ -143,15 +143,15 @@ const PROJECTS_DATA = [
     location: "Madrid",
     year: "",
     architect: "Ana Gayoso Fernández",
-    coverImage: "assets/proyectos/30_TEATRO LA LATINA/20_00PORTADA.webp",
+    coverImage: "assets/proyectos/TEATRO LA LATINA/20_00PORTADA.webp",
     description: "Rehabilitación integral de la sala, patio de butacas, primer y segundo anfiteatro, accesos, distribuidores y aseos de público. Renovación de las instalaciones eléctricas y de climatización de los espacios públicos del edificio, adecuándolas a la normativa vigente. Instalación de ascensor para la supresión de barreras arquitectónicas.",
     hideStudio: true,
     gallery: [
-      "assets/proyectos/30_TEATRO LA LATINA/20_01.webp",
-      "assets/proyectos/30_TEATRO LA LATINA/20_02.webp",
-      "assets/proyectos/30_TEATRO LA LATINA/20_03.webp",
-      "assets/proyectos/30_TEATRO LA LATINA/20_04.webp",
-      "assets/proyectos/30_TEATRO LA LATINA/20_05.webp"
+      "assets/proyectos/TEATRO LA LATINA/20_01.webp",
+      "assets/proyectos/TEATRO LA LATINA/20_02.webp",
+      "assets/proyectos/TEATRO LA LATINA/20_03.webp",
+      "assets/proyectos/TEATRO LA LATINA/20_04.webp",
+      "assets/proyectos/TEATRO LA LATINA/20_05.webp"
     ]
   },
 
@@ -161,19 +161,19 @@ const PROJECTS_DATA = [
     categories: ["COMERCIAL"],
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/22_REHABILITACIÓN TEATRO NUEVO APOLO/19_00PORTADA.webp",
+    coverImage: "assets/proyectos/REHABILITACIÓN TEATRO NUEVO APOLO/19_00PORTADA.webp",
     description: "",
     gallery: [
-      "assets/proyectos/22_REHABILITACIÓN TEATRO NUEVO APOLO/19_01.webp",
-      "assets/proyectos/22_REHABILITACIÓN TEATRO NUEVO APOLO/19_02.webp",
-      "assets/proyectos/22_REHABILITACIÓN TEATRO NUEVO APOLO/19_03.webp",
-      "assets/proyectos/22_REHABILITACIÓN TEATRO NUEVO APOLO/19_04.webp",
-      "assets/proyectos/22_REHABILITACIÓN TEATRO NUEVO APOLO/19_05.webp",
-      "assets/proyectos/22_REHABILITACIÓN TEATRO NUEVO APOLO/19_06.webp",
-      "assets/proyectos/22_REHABILITACIÓN TEATRO NUEVO APOLO/19_07.webp",
-      "assets/proyectos/22_REHABILITACIÓN TEATRO NUEVO APOLO/19_08.webp",
-      "assets/proyectos/22_REHABILITACIÓN TEATRO NUEVO APOLO/19_09.webp",
-      "assets/proyectos/22_REHABILITACIÓN TEATRO NUEVO APOLO/19_20.webp"
+      "assets/proyectos/REHABILITACIÓN TEATRO NUEVO APOLO/19_01.webp",
+      "assets/proyectos/REHABILITACIÓN TEATRO NUEVO APOLO/19_02.webp",
+      "assets/proyectos/REHABILITACIÓN TEATRO NUEVO APOLO/19_03.webp",
+      "assets/proyectos/REHABILITACIÓN TEATRO NUEVO APOLO/19_04.webp",
+      "assets/proyectos/REHABILITACIÓN TEATRO NUEVO APOLO/19_05.webp",
+      "assets/proyectos/REHABILITACIÓN TEATRO NUEVO APOLO/19_06.webp",
+      "assets/proyectos/REHABILITACIÓN TEATRO NUEVO APOLO/19_07.webp",
+      "assets/proyectos/REHABILITACIÓN TEATRO NUEVO APOLO/19_08.webp",
+      "assets/proyectos/REHABILITACIÓN TEATRO NUEVO APOLO/19_09.webp",
+      "assets/proyectos/REHABILITACIÓN TEATRO NUEVO APOLO/19_20.webp"
     ]
   },
 
@@ -184,19 +184,19 @@ const PROJECTS_DATA = [
     location: "Madrid",
     year: "",
     architects: ["gon-architects"],
-    coverImage: "assets/proyectos/32_CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_00PORTADA.webp",
+    coverImage: "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_00PORTADA.webp",
     description: "Rehabilitación integral de local comercial de 400 m², distribuido en dos plantas, para la implantación de la primera sede de tratamientos médicos y estéticos de Clinique La Prairie en España. Ejecución de salas de tratamiento, consultas médicas, espacios administrativos, aseos y zonas comunes.",
     surface: "400 m²",
     gallery: [
-      "assets/proyectos/32_CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_01.webp",
-      "assets/proyectos/32_CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_02.webp",
-      "assets/proyectos/32_CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_03.webp",
-      "assets/proyectos/32_CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_04.webp",
-      "assets/proyectos/32_CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_05.webp",
-      "assets/proyectos/32_CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_06.webp",
-      "assets/proyectos/32_CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_07.webp",
-      "assets/proyectos/32_CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_08.webp",
-      "assets/proyectos/32_CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_09.webp"
+      "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_01.webp",
+      "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_02.webp",
+      "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_03.webp",
+      "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_04.webp",
+      "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_05.webp",
+      "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_06.webp",
+      "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_07.webp",
+      "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_08.webp",
+      "assets/proyectos/CENTRO MÉDICO CLINIQUE LA PRAIRIE/22_09.webp"
     ]
   },
 
@@ -206,25 +206,25 @@ const PROJECTS_DATA = [
     category: "COMERCIAL",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_09.webp",
+    coverImage: "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/23_09.webp",
     description: "",
     studioClient: "MIL STUDIO",
     gallery: [
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_01.webp",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_02.webp",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_03.webp",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_04.webp",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_05.webp",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_06.webp",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_07.webp",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_08.webp",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_00PORTADA.webp",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_10.webp",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_11.webp",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/23_12.webp",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/DSC_2160.jpg",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/DSC_2176.jpg",
-      "assets/proyectos/07_RESTAURANTE - ESPECTÁCULO GRACE/DSC_2201.jpg"
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/23_01.webp",
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/23_02.webp",
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/23_03.webp",
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/23_04.webp",
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/23_05.webp",
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/23_06.webp",
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/23_07.webp",
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/23_08.webp",
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/23_00PORTADA.webp",
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/23_10.webp",
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/23_11.webp",
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/23_12.webp",
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/DSC_2160.jpg",
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/DSC_2176.jpg",
+      "assets/proyectos/RESTAURANTE - ESPECTÁCULO GRACE/DSC_2201.jpg"
     ]
   },
 
@@ -234,23 +234,23 @@ const PROJECTS_DATA = [
     categories: ["OFICINAS"],
     location: "Aeropuerto Madrid",
     year: "",
-    coverImage: "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_00PORTADA.webp",
+    coverImage: "assets/proyectos/OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_00PORTADA.webp",
     description: "Aeropuerto Madrid",
     studioClient: "Estudio Belén Ferrándiz",
     gallery: [
-      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_01-recepcion.png",
-      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_02.webp",
-      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_03.webp",
-      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_04.webp",
-      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_05.webp",
-      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_06.webp",
-      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_07.webp",
-      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_08.webp",
-      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_09.webp",
-      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_10.webp",
-      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_11.webp",
-      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_12.webp",
-      "assets/proyectos/03_OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_13.webp"
+      "assets/proyectos/OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_01-recepcion.png",
+      "assets/proyectos/OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_02.webp",
+      "assets/proyectos/OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_03.webp",
+      "assets/proyectos/OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_04.webp",
+      "assets/proyectos/OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_05.webp",
+      "assets/proyectos/OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_06.webp",
+      "assets/proyectos/OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_07.webp",
+      "assets/proyectos/OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_08.webp",
+      "assets/proyectos/OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_09.webp",
+      "assets/proyectos/OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_10.webp",
+      "assets/proyectos/OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_11.webp",
+      "assets/proyectos/OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_12.webp",
+      "assets/proyectos/OFICINAS Y CENTRO DE CONTROL AÉREO MADRID-BARAJAS/30_13.webp"
     ]
   },
 
@@ -260,15 +260,15 @@ const PROJECTS_DATA = [
     category: "OFICINAS",
     location: "Sevilla",
     year: "",
-    coverImage: "assets/proyectos/21_OFICINAS OESÍA SEVILLA/33_01.jpg",
+    coverImage: "assets/proyectos/OFICINAS OESÍA SEVILLA/33_01.jpg",
     description: "",
     gallery: [
-      "assets/proyectos/21_OFICINAS OESÍA SEVILLA/33_02.jpg",
-      "assets/proyectos/21_OFICINAS OESÍA SEVILLA/33_03.jpg",
-      "assets/proyectos/21_OFICINAS OESÍA SEVILLA/33_04.jpg",
-      "assets/proyectos/21_OFICINAS OESÍA SEVILLA/33_05.jpg",
-      "assets/proyectos/21_OFICINAS OESÍA SEVILLA/33_06.jpg",
-      "assets/proyectos/21_OFICINAS OESÍA SEVILLA/33_07.jpg"
+      "assets/proyectos/OFICINAS OESÍA SEVILLA/33_02.jpg",
+      "assets/proyectos/OFICINAS OESÍA SEVILLA/33_03.jpg",
+      "assets/proyectos/OFICINAS OESÍA SEVILLA/33_04.jpg",
+      "assets/proyectos/OFICINAS OESÍA SEVILLA/33_05.jpg",
+      "assets/proyectos/OFICINAS OESÍA SEVILLA/33_06.jpg",
+      "assets/proyectos/OFICINAS OESÍA SEVILLA/33_07.jpg"
     ]
   },
 
@@ -278,20 +278,20 @@ const PROJECTS_DATA = [
     category: "OFICINAS",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_03.webp",
+    coverImage: "assets/proyectos/OFICINAS TORRE OMBÚ/32_03.webp",
     description: "Madrid",
     studioClient: "",
     hideStudio: true,
     gallery: [
-      "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_00PORTADA.jpg",
-      "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_01.jpg",
-      "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_02.webp",
-      "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_04.webp",
-      "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_05.webp",
-      "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_06.webp",
-      "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_07.webp",
-      "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_08.webp",
-      "assets/proyectos/11_OFICINAS TORRE OMBÚ/32_09.webp"
+      "assets/proyectos/OFICINAS TORRE OMBÚ/32_00PORTADA.jpg",
+      "assets/proyectos/OFICINAS TORRE OMBÚ/32_01.jpg",
+      "assets/proyectos/OFICINAS TORRE OMBÚ/32_02.webp",
+      "assets/proyectos/OFICINAS TORRE OMBÚ/32_04.webp",
+      "assets/proyectos/OFICINAS TORRE OMBÚ/32_05.webp",
+      "assets/proyectos/OFICINAS TORRE OMBÚ/32_06.webp",
+      "assets/proyectos/OFICINAS TORRE OMBÚ/32_07.webp",
+      "assets/proyectos/OFICINAS TORRE OMBÚ/32_08.webp",
+      "assets/proyectos/OFICINAS TORRE OMBÚ/32_09.webp"
     ]
   },
 
@@ -301,16 +301,16 @@ const PROJECTS_DATA = [
     category: "OFICINAS",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/14_OFICINAS MANOTERAS/37_00 PORTADA.webp",
+    coverImage: "assets/proyectos/OFICINAS MANOTERAS/37_00 PORTADA.webp",
     description: "Manoteras, Madrid",
     studioClient: "",
     hideStudio: true,
     gallery: [
-      "assets/proyectos/14_OFICINAS MANOTERAS/37_01.webp",
-      "assets/proyectos/14_OFICINAS MANOTERAS/37_02.webp",
-      "assets/proyectos/14_OFICINAS MANOTERAS/37_03.webp",
-      "assets/proyectos/14_OFICINAS MANOTERAS/37_04.webp",
-      "assets/proyectos/14_OFICINAS MANOTERAS/37_05.webp"
+      "assets/proyectos/OFICINAS MANOTERAS/37_01.webp",
+      "assets/proyectos/OFICINAS MANOTERAS/37_02.webp",
+      "assets/proyectos/OFICINAS MANOTERAS/37_03.webp",
+      "assets/proyectos/OFICINAS MANOTERAS/37_04.webp",
+      "assets/proyectos/OFICINAS MANOTERAS/37_05.webp"
     ]
   },
 
@@ -320,13 +320,13 @@ const PROJECTS_DATA = [
     category: "OFICINAS",
     location: "Valdepeñas, Ciudad Real",
     year: "",
-    coverImage: "assets/proyectos/13_EDIFICIO DE OFICINAS Y LABORATORIOS CIUDAD REAL/34_00 PORTADA.webp",
+    coverImage: "assets/proyectos/EDIFICIO DE OFICINAS Y LABORATORIOS CIUDAD REAL/34_00 PORTADA.webp",
     description: "Valdepeñas, Ciudad Real",
     studioClient: "",
     hideStudio: true,
     gallery: [
-      "assets/proyectos/13_EDIFICIO DE OFICINAS Y LABORATORIOS CIUDAD REAL/34_01.webp",
-      "assets/proyectos/13_EDIFICIO DE OFICINAS Y LABORATORIOS CIUDAD REAL/34_02.webp"
+      "assets/proyectos/EDIFICIO DE OFICINAS Y LABORATORIOS CIUDAD REAL/34_01.webp",
+      "assets/proyectos/EDIFICIO DE OFICINAS Y LABORATORIOS CIUDAD REAL/34_02.webp"
     ]
   },
 
@@ -334,17 +334,17 @@ const PROJECTS_DATA = [
   slug: "vivienda-unifamiliar-villaviciosa-de-odon",
 name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     categories: ["OBRA NUEVA", "OBRAS EN EJECUCIÓN"],
-    ongoingPhotos: "assets/proyectos/17_VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN/obra-en-ejecucion",
+    ongoingPhotos: "assets/proyectos/VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN/obra-en-ejecucion",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/17_VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN/38_00PORTADA.webp",
+    coverImage: "assets/proyectos/VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN/obra-terminada/38_00PORTADA.webp",
     description: "",
     studioClient: "Estudio Utrilla",
     gallery: [
-      "assets/proyectos/17_VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN/38_01.webp",
-      "assets/proyectos/17_VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN/38_02.webp",
-      "assets/proyectos/17_VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN/38_03.webp",
-      "assets/proyectos/17_VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN/38_04.webp"
+      "assets/proyectos/VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN/obra-terminada/38_01.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN/obra-terminada/38_02.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN/obra-terminada/38_03.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN/obra-terminada/38_04.webp"
     ]
   },
 
@@ -354,24 +354,24 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "OBRA NUEVA",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_00PORTADA.webp",
+    coverImage: "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_00PORTADA.webp",
     description: "",
     studioClient: "Estudio Otto Medem",
     gallery: [
-      "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_01.webp",
-      "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_02.webp",
-      "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_03.webp",
-      "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_04.webp",
-      "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_05.webp",
-      "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_06.webp",
-      "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_07.webp",
-      "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_08.webp",
-      "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_09.webp",
-      "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_10.webp",
-      "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_11.webp",
-      "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_12.webp",
-      "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_15.webp",
-      "assets/proyectos/01_VIVIENDA UNIFAMILIAR PRADO LARGO/01_16.webp"
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_01.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_02.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_03.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_04.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_05.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_06.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_07.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_08.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_09.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_10.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_11.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_12.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_15.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PRADO LARGO/01_16.webp"
     ]
   },
 
@@ -379,16 +379,16 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     slug: "vivienda-unifamiliar-somosaguas",
     name: "VIVIENDA UNIFAMILIAR SOMOSAGUAS",
     categories: ["OBRA NUEVA", "OBRAS EN EJECUCIÓN"],
-    ongoingPhotos: "assets/proyectos/06_VIVIENDA UNIFAMILIAR SOMOSAGUAS/obra-en-ejecucion",
+    ongoingPhotos: "assets/proyectos/VIVIENDA UNIFAMILIAR SOMOSAGUAS/obra-en-ejecucion",
     useOngoingCover: true,
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/06_VIVIENDA UNIFAMILIAR SOMOSAGUAS/08_00PORTADA.webp",
+    coverImage: "assets/proyectos/VIVIENDA UNIFAMILIAR SOMOSAGUAS/obra-terminada/08_00PORTADA.webp",
     description: "",
     studioClient: "Estudio Otto Medem",
     gallery: [
-      "assets/proyectos/06_VIVIENDA UNIFAMILIAR SOMOSAGUAS/08_01.webp",
-      "assets/proyectos/06_VIVIENDA UNIFAMILIAR SOMOSAGUAS/08_02.webp"
+      "assets/proyectos/VIVIENDA UNIFAMILIAR SOMOSAGUAS/obra-terminada/08_01.webp",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR SOMOSAGUAS/obra-terminada/08_02.webp"
     ]
   },
 
@@ -398,17 +398,17 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "COMERCIAL",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/02_RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_03.webp",
+    coverImage: "assets/proyectos/RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_03.webp",
     description: "",
     studioClient: "Estudio Room 1804",
     gallery: [
-      "assets/proyectos/02_RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_01.webp",
-      "assets/proyectos/02_RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_02.webp",
-      "assets/proyectos/02_RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_00PORTADA.webp",
-      "assets/proyectos/02_RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_04.webp",
-      "assets/proyectos/02_RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_05.webp",
-      "assets/proyectos/02_RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_06.webp",
-      "assets/proyectos/02_RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_07.webp"
+      "assets/proyectos/RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_01.webp",
+      "assets/proyectos/RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_02.webp",
+      "assets/proyectos/RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_00PORTADA.webp",
+      "assets/proyectos/RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_04.webp",
+      "assets/proyectos/RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_05.webp",
+      "assets/proyectos/RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_06.webp",
+      "assets/proyectos/RESTAURANTE – ESPECTÁCULO SKYBAR BERNABÉU/24_07.webp"
     ]
   },
 
@@ -418,16 +418,16 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "COMERCIAL",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/24_RESTAURANTE VINITUS GRAN VÍA/25_00PORTADA.webp",
+    coverImage: "assets/proyectos/RESTAURANTE VINITUS GRAN VÍA/25_00PORTADA.webp",
     description: "",
     studioClient: "ArqSocis",
     gallery: [
-      "assets/proyectos/24_RESTAURANTE VINITUS GRAN VÍA/25_01.webp",
-      "assets/proyectos/24_RESTAURANTE VINITUS GRAN VÍA/25_02.webp",
-      "assets/proyectos/24_RESTAURANTE VINITUS GRAN VÍA/25_03.webp",
-      "assets/proyectos/24_RESTAURANTE VINITUS GRAN VÍA/25_04.webp",
-      "assets/proyectos/24_RESTAURANTE VINITUS GRAN VÍA/25_05.webp",
-      "assets/proyectos/24_RESTAURANTE VINITUS GRAN VÍA/25_06.webp"
+      "assets/proyectos/RESTAURANTE VINITUS GRAN VÍA/25_01.webp",
+      "assets/proyectos/RESTAURANTE VINITUS GRAN VÍA/25_02.webp",
+      "assets/proyectos/RESTAURANTE VINITUS GRAN VÍA/25_03.webp",
+      "assets/proyectos/RESTAURANTE VINITUS GRAN VÍA/25_04.webp",
+      "assets/proyectos/RESTAURANTE VINITUS GRAN VÍA/25_05.webp",
+      "assets/proyectos/RESTAURANTE VINITUS GRAN VÍA/25_06.webp"
     ]
   },
 
@@ -437,21 +437,21 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "COMERCIAL",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/20_RESTAURANTE MANERO/27_00PORTADA.webp",
+    coverImage: "assets/proyectos/RESTAURANTE MANERO/27_00PORTADA.webp",
     description: "",
     studioClient: "Lázaro Rosa Violán",
     gallery: [
-      "assets/proyectos/20_RESTAURANTE MANERO/27_01.webp",
-      "assets/proyectos/20_RESTAURANTE MANERO/27_02.webp",
-      "assets/proyectos/20_RESTAURANTE MANERO/27_03.webp",
-      "assets/proyectos/20_RESTAURANTE MANERO/27_04.webp",
-      "assets/proyectos/20_RESTAURANTE MANERO/27_05.webp",
-      "assets/proyectos/20_RESTAURANTE MANERO/27_06.webp",
-      "assets/proyectos/20_RESTAURANTE MANERO/27_08.webp",
-      "assets/proyectos/20_RESTAURANTE MANERO/27_09.webp",
-      "assets/proyectos/20_RESTAURANTE MANERO/27_10.webp",
-      "assets/proyectos/20_RESTAURANTE MANERO/27_11.webp",
-      "assets/proyectos/20_RESTAURANTE MANERO/27_12.webp"
+      "assets/proyectos/RESTAURANTE MANERO/27_01.webp",
+      "assets/proyectos/RESTAURANTE MANERO/27_02.webp",
+      "assets/proyectos/RESTAURANTE MANERO/27_03.webp",
+      "assets/proyectos/RESTAURANTE MANERO/27_04.webp",
+      "assets/proyectos/RESTAURANTE MANERO/27_05.webp",
+      "assets/proyectos/RESTAURANTE MANERO/27_06.webp",
+      "assets/proyectos/RESTAURANTE MANERO/27_08.webp",
+      "assets/proyectos/RESTAURANTE MANERO/27_09.webp",
+      "assets/proyectos/RESTAURANTE MANERO/27_10.webp",
+      "assets/proyectos/RESTAURANTE MANERO/27_11.webp",
+      "assets/proyectos/RESTAURANTE MANERO/27_12.webp"
     ]
   },
 
@@ -461,18 +461,18 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "COMERCIAL",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/09_RESTAURANTE VINITUS ALCALÁ/39_00PORTADA.webp",
+    coverImage: "assets/proyectos/RESTAURANTE VINITUS ALCALÁ/39_00PORTADA.webp",
     description: "",
     studioClient: "ArqSocis",
     gallery: [
-      "assets/proyectos/09_RESTAURANTE VINITUS ALCALÁ/39_01.webp",
-      "assets/proyectos/09_RESTAURANTE VINITUS ALCALÁ/39_02.webp",
-      "assets/proyectos/09_RESTAURANTE VINITUS ALCALÁ/39_03.webp",
-      "assets/proyectos/09_RESTAURANTE VINITUS ALCALÁ/39_04.webp",
-      "assets/proyectos/09_RESTAURANTE VINITUS ALCALÁ/39_05.webp",
-      "assets/proyectos/09_RESTAURANTE VINITUS ALCALÁ/39_06.webp",
-      "assets/proyectos/09_RESTAURANTE VINITUS ALCALÁ/39_07.webp",
-      "assets/proyectos/09_RESTAURANTE VINITUS ALCALÁ/39_08.webp"
+      "assets/proyectos/RESTAURANTE VINITUS ALCALÁ/39_01.webp",
+      "assets/proyectos/RESTAURANTE VINITUS ALCALÁ/39_02.webp",
+      "assets/proyectos/RESTAURANTE VINITUS ALCALÁ/39_03.webp",
+      "assets/proyectos/RESTAURANTE VINITUS ALCALÁ/39_04.webp",
+      "assets/proyectos/RESTAURANTE VINITUS ALCALÁ/39_05.webp",
+      "assets/proyectos/RESTAURANTE VINITUS ALCALÁ/39_06.webp",
+      "assets/proyectos/RESTAURANTE VINITUS ALCALÁ/39_07.webp",
+      "assets/proyectos/RESTAURANTE VINITUS ALCALÁ/39_08.webp"
     ]
   },
 
@@ -482,28 +482,28 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "REFORMAS",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_02.webp",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA RETIRO/41_02.webp",
     description: "",
     gallery: [
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_01.webp",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_0PORTADA.webp",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_03.webp",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_04.webp",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_05.webp",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_06.webp",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_07.webp",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_08.webp",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_09.webp",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_10.webp",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_11.webp",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_12.webp",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_13.webp",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_14.webp",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_15.jpg",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_16.jpg",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_17.jpg",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_18.jpg",
-      "assets/proyectos/08_REFORMA VIVIENDA RETIRO/41_19.jpg"
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_01.webp",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_0PORTADA.webp",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_03.webp",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_04.webp",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_05.webp",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_06.webp",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_07.webp",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_08.webp",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_09.webp",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_10.webp",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_11.webp",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_12.webp",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_13.webp",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_14.webp",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_15.jpg",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_16.jpg",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_17.jpg",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_18.jpg",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO/41_19.jpg"
     ]
   },
 
@@ -513,16 +513,16 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "REFORMAS",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/23_REFORMA VIVIENDA SALAMANCA/41_0 PORTADA.webp",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA SALAMANCA 01/41_0 PORTADA.webp",
     description: "",
     studioClient: "",
     gallery: [
-      "assets/proyectos/23_REFORMA VIVIENDA SALAMANCA/41_01.webp",
-      "assets/proyectos/23_REFORMA VIVIENDA SALAMANCA/41_02.webp",
-      "assets/proyectos/23_REFORMA VIVIENDA SALAMANCA/41_03.webp",
-      "assets/proyectos/23_REFORMA VIVIENDA SALAMANCA/41_04.webp",
-      "assets/proyectos/23_REFORMA VIVIENDA SALAMANCA/41_05.webp",
-      "assets/proyectos/23_REFORMA VIVIENDA SALAMANCA/41_06.webp"
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 01/41_01.webp",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 01/41_02.webp",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 01/41_03.webp",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 01/41_04.webp",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 01/41_05.webp",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 01/41_06.webp"
     ]
   },
 
@@ -532,16 +532,16 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "COMERCIAL",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/25_RESTAURANTE ISLA DEL SUR/36_0 PORTADA.webp",
+    coverImage: "assets/proyectos/RESTAURANTE ISLA DEL SUR/36_0 PORTADA.webp",
     description: "",
     studioClient: "Coll i Fulcarà Arquitectes",
     gallery: [
-      "assets/proyectos/25_RESTAURANTE ISLA DEL SUR/36_01.webp",
-      "assets/proyectos/25_RESTAURANTE ISLA DEL SUR/36_02.webp",
-      "assets/proyectos/25_RESTAURANTE ISLA DEL SUR/36_03.webp",
-      "assets/proyectos/25_RESTAURANTE ISLA DEL SUR/36_04.webp",
-      "assets/proyectos/25_RESTAURANTE ISLA DEL SUR/36_05.webp",
-      "assets/proyectos/25_RESTAURANTE ISLA DEL SUR/36_06.webp"
+      "assets/proyectos/RESTAURANTE ISLA DEL SUR/36_01.webp",
+      "assets/proyectos/RESTAURANTE ISLA DEL SUR/36_02.webp",
+      "assets/proyectos/RESTAURANTE ISLA DEL SUR/36_03.webp",
+      "assets/proyectos/RESTAURANTE ISLA DEL SUR/36_04.webp",
+      "assets/proyectos/RESTAURANTE ISLA DEL SUR/36_05.webp",
+      "assets/proyectos/RESTAURANTE ISLA DEL SUR/36_06.webp"
     ]
   },
   {
@@ -550,19 +550,19 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "REFORMAS",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/43_0PORTADA.webp",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA SOTO DE LA MORALEJA/43_0PORTADA.webp",
     description: "",
     studioClient: "Estudio Belén Ferrándiz",
     gallery: [
-      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/43_01.webp",
-      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/43_02.webp",
-      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/43_03.webp",
-      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/43_04.webp",
-      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/43_05.webp",
-      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/SOTO MORALEJA - 1 - ANCODARQ.JPG",
-      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/SOTO MORALEJA - 4 - ANCODARQ.JPG",
-      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/SOTO MORALEJA - 5 - ANCODARQ.JPG",
-      "assets/proyectos/19_REFORMA VIVIENDA SOTO DE LA MORALEJA/SOTO MORALEJA - 7 - ANCODARQ.jpg"
+      "assets/proyectos/REFORMA VIVIENDA SOTO DE LA MORALEJA/43_01.webp",
+      "assets/proyectos/REFORMA VIVIENDA SOTO DE LA MORALEJA/43_02.webp",
+      "assets/proyectos/REFORMA VIVIENDA SOTO DE LA MORALEJA/43_03.webp",
+      "assets/proyectos/REFORMA VIVIENDA SOTO DE LA MORALEJA/43_04.webp",
+      "assets/proyectos/REFORMA VIVIENDA SOTO DE LA MORALEJA/43_05.webp",
+      "assets/proyectos/REFORMA VIVIENDA SOTO DE LA MORALEJA/SOTO MORALEJA - 1 - ANCODARQ.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SOTO DE LA MORALEJA/SOTO MORALEJA - 4 - ANCODARQ.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SOTO DE LA MORALEJA/SOTO MORALEJA - 5 - ANCODARQ.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SOTO DE LA MORALEJA/SOTO MORALEJA - 7 - ANCODARQ.jpg"
     ]
   },
   {
@@ -571,16 +571,16 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     categories: ["COMERCIAL"],
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/27_REHABILITACIÓN MERCADO MARAVILLAS/44_0PORTADA.png",
+    coverImage: "assets/proyectos/REHABILITACIÓN MERCADO MARAVILLAS/44_0PORTADA.png",
     description: "",
     studioClient: "",
     gallery: [
-      "assets/proyectos/27_REHABILITACIÓN MERCADO MARAVILLAS/44_02.jpg",
-      "assets/proyectos/27_REHABILITACIÓN MERCADO MARAVILLAS/44_03.jpg",
-      "assets/proyectos/27_REHABILITACIÓN MERCADO MARAVILLAS/44_04.jpg",
-      "assets/proyectos/27_REHABILITACIÓN MERCADO MARAVILLAS/44_05.jpg",
-      "assets/proyectos/27_REHABILITACIÓN MERCADO MARAVILLAS/44_06.jpg",
-      "assets/proyectos/27_REHABILITACIÓN MERCADO MARAVILLAS/44_07.jpg"
+      "assets/proyectos/REHABILITACIÓN MERCADO MARAVILLAS/44_02.jpg",
+      "assets/proyectos/REHABILITACIÓN MERCADO MARAVILLAS/44_03.jpg",
+      "assets/proyectos/REHABILITACIÓN MERCADO MARAVILLAS/44_04.jpg",
+      "assets/proyectos/REHABILITACIÓN MERCADO MARAVILLAS/44_05.jpg",
+      "assets/proyectos/REHABILITACIÓN MERCADO MARAVILLAS/44_06.jpg",
+      "assets/proyectos/REHABILITACIÓN MERCADO MARAVILLAS/44_07.jpg"
     ]
   },
   {
@@ -589,16 +589,16 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "OFICINAS",
     location: "Zaragoza",
     year: "",
-    coverImage: "assets/proyectos/29_OFICINAS OESÍA ZARAGOZA/45_0 PORTADA.png",
+    coverImage: "assets/proyectos/OFICINAS EDIFICIO ARAGONIA/45_0 PORTADA.png",
     description: "",
     hideStudio: true,
     gallery: [
-      "assets/proyectos/29_OFICINAS OESÍA ZARAGOZA/45_01.webp",
-      "assets/proyectos/29_OFICINAS OESÍA ZARAGOZA/45_02.webp",
-      "assets/proyectos/29_OFICINAS OESÍA ZARAGOZA/45_03.webp",
-      "assets/proyectos/29_OFICINAS OESÍA ZARAGOZA/45_04.webp",
-      "assets/proyectos/29_OFICINAS OESÍA ZARAGOZA/45_05.webp",
-      "assets/proyectos/29_OFICINAS OESÍA ZARAGOZA/45_06.webp"
+      "assets/proyectos/OFICINAS EDIFICIO ARAGONIA/45_01.webp",
+      "assets/proyectos/OFICINAS EDIFICIO ARAGONIA/45_02.webp",
+      "assets/proyectos/OFICINAS EDIFICIO ARAGONIA/45_03.webp",
+      "assets/proyectos/OFICINAS EDIFICIO ARAGONIA/45_04.webp",
+      "assets/proyectos/OFICINAS EDIFICIO ARAGONIA/45_05.webp",
+      "assets/proyectos/OFICINAS EDIFICIO ARAGONIA/45_06.webp"
     ]
   },
   {
@@ -607,19 +607,19 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "REFORMAS",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/26_REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_02.webp",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_02.webp",
     description: "",
     gallery: [
-      "assets/proyectos/26_REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_01.webp",
-      "assets/proyectos/26_REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_PORTADA.webp",
-      "assets/proyectos/26_REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_03.webp",
-      "assets/proyectos/26_REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_04.webp",
-      "assets/proyectos/26_REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_05.webp",
-      "assets/proyectos/26_REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_06.webp",
-      "assets/proyectos/26_REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_07.webp",
-      "assets/proyectos/26_REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_08.webp",
-      "assets/proyectos/26_REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_09.webp",
-      "assets/proyectos/26_REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_10.webp"
+      "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_01.webp",
+      "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_PORTADA.webp",
+      "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_03.webp",
+      "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_04.webp",
+      "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_05.webp",
+      "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_06.webp",
+      "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_07.webp",
+      "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_08.webp",
+      "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_09.webp",
+      "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR PUERTA DE HIERRO/00_10.webp"
     ]
   },
   {
@@ -628,23 +628,23 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     categories: ["OBRAS EN EJECUCIÓN", "REFORMAS"],
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_PORTADA.jpg",
+    coverImage: "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_PORTADA.jpg",
     description: "",
     gallery: [
-      "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_01.jpg",
-      "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_02.jpg",
-      "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_03.jpg",
-      "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_04.jpg",
-      "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_05.jpg",
-      "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_06.jpg",
-      "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_07.jpg",
-      "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_08.jpg",
-      "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_09.jpg",
-      "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_10.webp",
-      "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_11.webp",
-      "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_13.webp",
-      "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_14.webp",
-      "assets/proyectos/42_REFORMA VIVIENDA PÍO XII/42_15.webp"
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_01.jpg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_02.jpg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_03.jpg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_04.jpg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_05.jpg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_06.jpg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_07.jpg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_08.jpg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_09.jpg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_10.webp",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_11.webp",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_13.webp",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_14.webp",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA PÍO XII/42_15.webp"
     ]
   },
   {
@@ -653,13 +653,13 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "REFORMAS",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/31_REFORMA VIVIENDA EL VISO/00_PORTADA_corregida.png",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA EL VISO/00_PORTADA_corregida.png",
     description: "",
     gallery: [
-      "assets/proyectos/31_REFORMA VIVIENDA EL VISO/00_01_corregida.png",
-      "assets/proyectos/31_REFORMA VIVIENDA EL VISO/cocina-blanca-negra.png",
-      "assets/proyectos/31_REFORMA VIVIENDA EL VISO/interior-papel-botanico.png",
-      "assets/proyectos/31_REFORMA VIVIENDA EL VISO/bano-espejo-iluminado.png"
+      "assets/proyectos/REFORMA VIVIENDA EL VISO/00_01_corregida.png",
+      "assets/proyectos/REFORMA VIVIENDA EL VISO/cocina-blanca-negra.png",
+      "assets/proyectos/REFORMA VIVIENDA EL VISO/interior-papel-botanico.png",
+      "assets/proyectos/REFORMA VIVIENDA EL VISO/bano-espejo-iluminado.png"
     ]
   },
   {
@@ -669,13 +669,13 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Madrid",
     year: "",
     studioClient: "APADIA",
-    coverImage: "assets/proyectos/28_REFORMA VIVIENDA UNIFAMILIAR MONTEALINA/WhatsApp Image 2026-11-12 at 15.08.52.webp",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR MONTEALINA/WhatsApp Image 2026-11-12 at 15.08.52.webp",
     description: "",
     gallery: [
-      "assets/proyectos/28_REFORMA VIVIENDA UNIFAMILIAR MONTEALINA/WhatsApp Image 2026-11-12 at 15.08.53.webp",
-      "assets/proyectos/28_REFORMA VIVIENDA UNIFAMILIAR MONTEALINA/cocina-nicho-cafe.png",
-      "assets/proyectos/28_REFORMA VIVIENDA UNIFAMILIAR MONTEALINA/cocina-isla-madera.png",
-      "assets/proyectos/28_REFORMA VIVIENDA UNIFAMILIAR MONTEALINA/bano-azulejos-terracota.png"
+      "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR MONTEALINA/WhatsApp Image 2026-11-12 at 15.08.53.webp",
+      "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR MONTEALINA/cocina-nicho-cafe.png",
+      "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR MONTEALINA/cocina-isla-madera.png",
+      "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR MONTEALINA/bano-azulejos-terracota.png"
     ]
   },
   {
@@ -684,15 +684,15 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "REFORMAS",
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/35_REFORMA VIVIENDA CHAMARTÍN/WhatsApp Image 2026-10-13 at 18.12.52 (5).webp",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/WhatsApp Image 2026-10-13 at 18.12.52 (5).webp",
     description: "",
     gallery: [
-      "assets/proyectos/35_REFORMA VIVIENDA CHAMARTÍN/interior-madera-suelo-espiga.png",
-      "assets/proyectos/35_REFORMA VIVIENDA CHAMARTÍN/sala-ventanal-madera.png",
-      "assets/proyectos/35_REFORMA VIVIENDA CHAMARTÍN/pasillo-madera-vidrio.png",
-      "assets/proyectos/35_REFORMA VIVIENDA CHAMARTÍN/IMG_1076.JPG",
-      "assets/proyectos/35_REFORMA VIVIENDA CHAMARTÍN/IMG_1077.JPG",
-      "assets/proyectos/35_REFORMA VIVIENDA CHAMARTÍN/IMG_1078.JPG"
+      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/interior-madera-suelo-espiga.png",
+      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/sala-ventanal-madera.png",
+      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/pasillo-madera-vidrio.png",
+      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/IMG_1076.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/IMG_1077.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/IMG_1078.JPG"
     ]
   },
   {
@@ -703,17 +703,17 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     year: "",
     studioClient: "CLAP ! DESIGN ARQUITECTURA",
     projectManagement: "SICOA",
-    coverImage: "assets/proyectos/REFORMA EDIFICIO CHAMARTÍN/00_PORTADA.jpg",
-    photosFolder: "assets/proyectos/REFORMA EDIFICIO CHAMARTÍN",
+    coverImage: "assets/proyectos/REFORMA EDIFICIO CHAMARTÍN/obra-terminada/00_PORTADA.jpg",
+    photosFolder: "assets/proyectos/REFORMA EDIFICIO CHAMARTÍN/obra-terminada",
     description: "",
     ongoingGallery: [
-      "assets/proyectos/43_REFORMA EDIFICIO CHAMARTÍN/53_PORTADA.png",
-      "assets/proyectos/43_REFORMA EDIFICIO CHAMARTÍN/53_01.jpeg",
-      "assets/proyectos/43_REFORMA EDIFICIO CHAMARTÍN/53_02.jpeg",
-      "assets/proyectos/43_REFORMA EDIFICIO CHAMARTÍN/53_03.jpeg",
-      "assets/proyectos/43_REFORMA EDIFICIO CHAMARTÍN/53_04.jpeg",
-      "assets/proyectos/43_REFORMA EDIFICIO CHAMARTÍN/53_05.jpeg",
-      "assets/proyectos/43_REFORMA EDIFICIO CHAMARTÍN/53_06.jpeg"
+      "assets/proyectos/REFORMA EDIFICIO CHAMARTÍN/obra-en-ejecucion/53_PORTADA.png",
+      "assets/proyectos/REFORMA EDIFICIO CHAMARTÍN/obra-en-ejecucion/53_01.jpeg",
+      "assets/proyectos/REFORMA EDIFICIO CHAMARTÍN/obra-en-ejecucion/53_02.jpeg",
+      "assets/proyectos/REFORMA EDIFICIO CHAMARTÍN/obra-en-ejecucion/53_03.jpeg",
+      "assets/proyectos/REFORMA EDIFICIO CHAMARTÍN/obra-en-ejecucion/53_04.jpeg",
+      "assets/proyectos/REFORMA EDIFICIO CHAMARTÍN/obra-en-ejecucion/53_05.jpeg",
+      "assets/proyectos/REFORMA EDIFICIO CHAMARTÍN/obra-en-ejecucion/53_06.jpeg"
     ]
   },
   {
@@ -723,16 +723,16 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Madrid",
     year: "",
     studioClient: "CLAP ! DESIGN ARQUITECTURA",
-    coverImage: "assets/proyectos/44_REFORMA EDIFICIO CHAMBERÍ/54_PORTADA.jpeg",
+    coverImage: "assets/proyectos/(EN EJECUCIÓN) REFORMA EDIFICIO CHAMBERÍ/54_PORTADA.jpeg",
     description: "",
     gallery: [
-      "assets/proyectos/44_REFORMA EDIFICIO CHAMBERÍ/54_01.jpeg",
-      "assets/proyectos/44_REFORMA EDIFICIO CHAMBERÍ/54_02.jpeg",
-      "assets/proyectos/44_REFORMA EDIFICIO CHAMBERÍ/54_03.jpeg",
-      "assets/proyectos/44_REFORMA EDIFICIO CHAMBERÍ/54_04.jpeg",
-      "assets/proyectos/44_REFORMA EDIFICIO CHAMBERÍ/54_05.jpeg",
-      "assets/proyectos/44_REFORMA EDIFICIO CHAMBERÍ/54_06.jpeg",
-      "assets/proyectos/44_REFORMA EDIFICIO CHAMBERÍ/54_07.jpeg"
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA EDIFICIO CHAMBERÍ/54_01.jpeg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA EDIFICIO CHAMBERÍ/54_02.jpeg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA EDIFICIO CHAMBERÍ/54_03.jpeg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA EDIFICIO CHAMBERÍ/54_04.jpeg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA EDIFICIO CHAMBERÍ/54_05.jpeg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA EDIFICIO CHAMBERÍ/54_06.jpeg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA EDIFICIO CHAMBERÍ/54_07.jpeg"
     ]
   },
   {
@@ -741,16 +741,16 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     categories: ["OBRA PÚBLICA", "OBRAS VARIAS"],
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/34_ACADEMIA POLICÍA/55_01.jpg",
+    coverImage: "assets/proyectos/ACADEMIA POLICÍA/55_01.jpg",
     description: "Rehabilitación integral de naves destinadas a talleres y ejecución de trabajos de urbanización del entorno de la Academia de Policía de Madrid.",
     hideStudio: true,
     gallery: [
-      "assets/proyectos/34_ACADEMIA POLICÍA/55_02.jpg",
-      "assets/proyectos/34_ACADEMIA POLICÍA/55_03.jpg",
-      "assets/proyectos/34_ACADEMIA POLICÍA/55_04.jpg",
-      "assets/proyectos/34_ACADEMIA POLICÍA/55_05.jpg",
-      "assets/proyectos/34_ACADEMIA POLICÍA/55_06.jpg",
-      "assets/proyectos/34_ACADEMIA POLICÍA/55_07.jpg"
+      "assets/proyectos/ACADEMIA POLICÍA/55_02.jpg",
+      "assets/proyectos/ACADEMIA POLICÍA/55_03.jpg",
+      "assets/proyectos/ACADEMIA POLICÍA/55_04.jpg",
+      "assets/proyectos/ACADEMIA POLICÍA/55_05.jpg",
+      "assets/proyectos/ACADEMIA POLICÍA/55_06.jpg",
+      "assets/proyectos/ACADEMIA POLICÍA/55_07.jpg"
     ]
   },
   {
@@ -760,15 +760,15 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Algete, Madrid",
     year: "",
     architect: "José Luis Moreno",
-    coverImage: "assets/proyectos/36_ANIMALARIO ALGETE/56_01.jpg",
+    coverImage: "assets/proyectos/ANIMALARIO ALGETE/56_01.jpg",
     description: "Ejecución de una edificación de nueva planta destinada a animalario y laboratorio de control de sanidad animal.",
     gallery: [
-      "assets/proyectos/36_ANIMALARIO ALGETE/56_02.jpg",
-      "assets/proyectos/36_ANIMALARIO ALGETE/56_03.jpg",
-      "assets/proyectos/36_ANIMALARIO ALGETE/56_04.jpg",
-      "assets/proyectos/36_ANIMALARIO ALGETE/56_05.jpg",
-      "assets/proyectos/36_ANIMALARIO ALGETE/56_06.jpg",
-      "assets/proyectos/36_ANIMALARIO ALGETE/56_07.jpg"
+      "assets/proyectos/ANIMALARIO ALGETE/56_02.jpg",
+      "assets/proyectos/ANIMALARIO ALGETE/56_03.jpg",
+      "assets/proyectos/ANIMALARIO ALGETE/56_04.jpg",
+      "assets/proyectos/ANIMALARIO ALGETE/56_05.jpg",
+      "assets/proyectos/ANIMALARIO ALGETE/56_06.jpg",
+      "assets/proyectos/ANIMALARIO ALGETE/56_07.jpg"
     ]
   },
   {
@@ -778,16 +778,16 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Madrid",
     year: "",
     architect: "Begoña Espinosa",
-    coverImage: "assets/proyectos/33_JORGE JUAN/57_01.jpg",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/57_01.jpg",
     description: "Rehabilitación integral de vivienda de aproximadamente 140 m². Proyecto llave en mano que incluye el diseño de espacios interiores y el proyecto de decoración.",
     surface: "Aproximadamente 140 m²",
     gallery: [
-      "assets/proyectos/33_JORGE JUAN/57_02.jpg",
-      "assets/proyectos/33_JORGE JUAN/57_03.jpg",
-      "assets/proyectos/33_JORGE JUAN/57_04.jpg",
-      "assets/proyectos/33_JORGE JUAN/57_05.jpg",
-      "assets/proyectos/33_JORGE JUAN/57_06.jpg",
-      "assets/proyectos/33_JORGE JUAN/57_07.jpg"
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/57_02.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/57_03.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/57_04.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/57_05.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/57_06.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/57_07.jpg"
     ]
   },
   {
@@ -797,15 +797,15 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Torrelaguna, Madrid",
     year: "",
     architect: "Gracia Marianini",
-    coverImage: "assets/proyectos/39_DEMOLICIÓN TORRELAGUNA/58_01.jpg",
+    coverImage: "assets/proyectos/DEMOLICIÓN TORRELAGUNA/58_01.jpg",
     description: "Demolición integral de edificio cultural mediante trabajos de demolición selectiva y recuperación de teja curva envejecida. Posterior compactación del terreno.",
     gallery: [
-      "assets/proyectos/39_DEMOLICIÓN TORRELAGUNA/58_02.jpg",
-      "assets/proyectos/39_DEMOLICIÓN TORRELAGUNA/58_03.jpg",
-      "assets/proyectos/39_DEMOLICIÓN TORRELAGUNA/58_04.jpg",
-      "assets/proyectos/39_DEMOLICIÓN TORRELAGUNA/58_05.jpg",
-      "assets/proyectos/39_DEMOLICIÓN TORRELAGUNA/58_06.jpg",
-      "assets/proyectos/39_DEMOLICIÓN TORRELAGUNA/58_07.jpg"
+      "assets/proyectos/DEMOLICIÓN TORRELAGUNA/58_02.jpg",
+      "assets/proyectos/DEMOLICIÓN TORRELAGUNA/58_03.jpg",
+      "assets/proyectos/DEMOLICIÓN TORRELAGUNA/58_04.jpg",
+      "assets/proyectos/DEMOLICIÓN TORRELAGUNA/58_05.jpg",
+      "assets/proyectos/DEMOLICIÓN TORRELAGUNA/58_06.jpg",
+      "assets/proyectos/DEMOLICIÓN TORRELAGUNA/58_07.jpg"
     ]
   },
   {
@@ -814,16 +814,16 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     categories: ["REHABILITACIÓN EDIFICIOS", "OBRAS VARIAS"],
     location: "Madrid",
     year: "",
-    coverImage: "assets/proyectos/38_REHABILITACIÓN FACHADAS CASTELLANA 42/59_01.jpg",
-    uncroppedCardImage: "assets/proyectos/38_REHABILITACIÓN FACHADAS CASTELLANA 42/59_07.jpg",
+    coverImage: "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_01.jpg",
+    uncroppedCardImage: "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_07.jpg",
     description: "Rehabilitación y consolidación de fachadas en edificio de oficinas comprendiendo la eliminación de los aplacados en mal estado y la totalidad de los anclajes de las fachadas con nuevos anclajes mecánicos de acero inoxidable y placa de reparto.",
     gallery: [
-      "assets/proyectos/38_REHABILITACIÓN FACHADAS CASTELLANA 42/59_02.jpg",
-      "assets/proyectos/38_REHABILITACIÓN FACHADAS CASTELLANA 42/59_03.jpg",
-      "assets/proyectos/38_REHABILITACIÓN FACHADAS CASTELLANA 42/59_04.jpg",
-      "assets/proyectos/38_REHABILITACIÓN FACHADAS CASTELLANA 42/59_05.jpg",
-      "assets/proyectos/38_REHABILITACIÓN FACHADAS CASTELLANA 42/59_06.jpg",
-      "assets/proyectos/38_REHABILITACIÓN FACHADAS CASTELLANA 42/59_07.jpg"
+      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_02.jpg",
+      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_03.jpg",
+      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_04.jpg",
+      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_05.jpg",
+      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_06.jpg",
+      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_07.jpg"
     ]
   },
   {
@@ -833,17 +833,17 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Madrid",
     year: "",
     architects: ["Begoña Espinosa", "Belén Ferrandiz"],
-    coverImage: "assets/proyectos/37_PRÍNCIPE DE VERGARA/60_01.jpg",
-    uncroppedCardImage: "assets/proyectos/37_PRÍNCIPE DE VERGARA/60_02.jpg",
+    coverImage: "assets/proyectos/REFORMA CHAMARTÍN 02/60_01.jpg",
+    uncroppedCardImage: "assets/proyectos/REFORMA CHAMARTÍN 02/60_02.jpg",
     description: "Rehabilitación integral de vivienda de aproximadamente 120 m². Proyecto llave en mano que incluye el diseño de espacios interiores y el proyecto de decoración.",
     surface: "Aproximadamente 120 m²",
     gallery: [
-      "assets/proyectos/37_PRÍNCIPE DE VERGARA/60_02.jpg",
-      "assets/proyectos/37_PRÍNCIPE DE VERGARA/60_03.jpg",
-      "assets/proyectos/37_PRÍNCIPE DE VERGARA/60_04.jpg",
-      "assets/proyectos/37_PRÍNCIPE DE VERGARA/60_05.jpg",
-      "assets/proyectos/37_PRÍNCIPE DE VERGARA/60_06.jpg",
-      "assets/proyectos/37_PRÍNCIPE DE VERGARA/60_07.jpg"
+      "assets/proyectos/REFORMA CHAMARTÍN 02/60_02.jpg",
+      "assets/proyectos/REFORMA CHAMARTÍN 02/60_03.jpg",
+      "assets/proyectos/REFORMA CHAMARTÍN 02/60_04.jpg",
+      "assets/proyectos/REFORMA CHAMARTÍN 02/60_05.jpg",
+      "assets/proyectos/REFORMA CHAMARTÍN 02/60_06.jpg",
+      "assets/proyectos/REFORMA CHAMARTÍN 02/60_07.jpg"
     ]
   },
   {
@@ -853,18 +853,17 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Madrid",
     architect: "IATA",
     description: "",
-    photosFolder: "assets/proyectos/40_REFORMA PISO RECOLETOS",
-    coverImage: "assets/proyectos/40_REFORMA PISO RECOLETOS/DSC_2550.jpg",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA CENTRO/43_PORTADA.jpg",
     gallery: [
-      "assets/proyectos/40_REFORMA PISO RECOLETOS/DSC_2571.jpg",
-      "assets/proyectos/40_REFORMA PISO RECOLETOS/DSC_2579.jpg",
-      "assets/proyectos/40_REFORMA PISO RECOLETOS/DSC_2597.jpg",
-      "assets/proyectos/43_REFORMA PISO RECOLETOS/43_01.jpg",
-      "assets/proyectos/43_REFORMA PISO RECOLETOS/43_05.jpg",
-      "assets/proyectos/43_REFORMA PISO RECOLETOS/43_06.jpg",
-      "assets/proyectos/43_REFORMA PISO RECOLETOS/43_07.jpg",
-      "assets/proyectos/43_REFORMA PISO RECOLETOS/43_08.jpg",
-      "assets/proyectos/43_REFORMA PISO RECOLETOS/43_09.jpg"
+      "assets/proyectos/REFORMA VIVIENDA CENTRO/43_02.jpg",
+      "assets/proyectos/REFORMA VIVIENDA CENTRO/43_03.jpg",
+      "assets/proyectos/REFORMA VIVIENDA CENTRO/43_04.jpg",
+      "assets/proyectos/REFORMA VIVIENDA CENTRO/43_01.jpg",
+      "assets/proyectos/REFORMA VIVIENDA CENTRO/43_05.jpg",
+      "assets/proyectos/REFORMA VIVIENDA CENTRO/43_06.jpg",
+      "assets/proyectos/REFORMA VIVIENDA CENTRO/43_07.jpg",
+      "assets/proyectos/REFORMA VIVIENDA CENTRO/43_08.jpg",
+      "assets/proyectos/REFORMA VIVIENDA CENTRO/43_09.jpg"
     ]
   },
   {
@@ -874,15 +873,15 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     location: "Barcelona",
     architect: "API Consulting",
     description: "Rehabilitación integral de un local comercial de aproximadamente 300 m², incluyendo trabajos de climatización aérea, adecuación de accesos y ejecución de estructuras decorativas de madera.",
-    photosFolder: "assets/proyectos/41_GOURMET LA PEDRERA",
-    coverImage: "assets/proyectos/41_GOURMET LA PEDRERA/GOURMET LA PEDRERA - 1 - ANCODARQ.png",
+    photosFolder: "assets/proyectos/GOURMET LA PEDRERA",
+    coverImage: "assets/proyectos/GOURMET LA PEDRERA/GOURMET LA PEDRERA - 1 - ANCODARQ.png",
     gallery: [
-      "assets/proyectos/41_GOURMET LA PEDRERA/GOURMET LA PEDRERA - 2 - ANCODARQ.png",
-      "assets/proyectos/41_GOURMET LA PEDRERA/GOURMET LA PEDRERA - 3 - ANCODARQ.jpg",
-      "assets/proyectos/41_GOURMET LA PEDRERA/GOURMET LA PEDRERA - 4 - ANCODARQ.png",
-      "assets/proyectos/41_GOURMET LA PEDRERA/GOURMET LA PEDRERA - 5 - ANCODARQ.png",
-      "assets/proyectos/41_GOURMET LA PEDRERA/GOURMET LA PEDRERA - 6 - ANCODARQ.JPG",
-      "assets/proyectos/41_GOURMET LA PEDRERA/GOURMET LA PEDRERA - 7 - ANCODARQ.JPG"
+      "assets/proyectos/GOURMET LA PEDRERA/GOURMET LA PEDRERA - 2 - ANCODARQ.png",
+      "assets/proyectos/GOURMET LA PEDRERA/GOURMET LA PEDRERA - 3 - ANCODARQ.jpg",
+      "assets/proyectos/GOURMET LA PEDRERA/GOURMET LA PEDRERA - 4 - ANCODARQ.png",
+      "assets/proyectos/GOURMET LA PEDRERA/GOURMET LA PEDRERA - 5 - ANCODARQ.png",
+      "assets/proyectos/GOURMET LA PEDRERA/GOURMET LA PEDRERA - 6 - ANCODARQ.JPG",
+      "assets/proyectos/GOURMET LA PEDRERA/GOURMET LA PEDRERA - 7 - ANCODARQ.JPG"
     ]
   },
   {
@@ -960,14 +959,14 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "OFICINAS",
     location: "Madrid",
     studioClient: "Zinc Arquitectos",
-    coverImage: "assets/proyectos/SW/oficinas-stoneweg-07-zinc-arquitectos-1.webp",
+    coverImage: "assets/proyectos/REFORMA OFICINAS SW/oficinas-stoneweg-07-zinc-arquitectos-1.webp",
     gallery: [
-      "assets/proyectos/SW/oficinas-stoneweg-01-zinc-arquitectos-1.webp",
-      "assets/proyectos/SW/oficinas-stoneweg-04-zinc-arquitectos-1.webp",
-      "assets/proyectos/SW/oficinas-stoneweg-05-zinc-arquitectos-1.webp",
-      "assets/proyectos/SW/oficinas-stoneweg-06-zinc-arquitectos-1.webp",
-      "assets/proyectos/SW/oficinas-stoneweg-08-zinc-arquitectos-1.webp",
-      "assets/proyectos/SW/oficinas-stoneweg-09-zinc-arquitectos-1.webp"
+      "assets/proyectos/REFORMA OFICINAS SW/oficinas-stoneweg-01-zinc-arquitectos-1.webp",
+      "assets/proyectos/REFORMA OFICINAS SW/oficinas-stoneweg-04-zinc-arquitectos-1.webp",
+      "assets/proyectos/REFORMA OFICINAS SW/oficinas-stoneweg-05-zinc-arquitectos-1.webp",
+      "assets/proyectos/REFORMA OFICINAS SW/oficinas-stoneweg-06-zinc-arquitectos-1.webp",
+      "assets/proyectos/REFORMA OFICINAS SW/oficinas-stoneweg-08-zinc-arquitectos-1.webp",
+      "assets/proyectos/REFORMA OFICINAS SW/oficinas-stoneweg-09-zinc-arquitectos-1.webp"
     ]
   },
   {
@@ -976,14 +975,14 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "REFORMAS",
     location: "Cádiz",
     studioClient: "Estudio Belén Ferrándiz",
-    coverImage: "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/DWCX8512_corregida.jpg",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/DWCX8512_corregida.jpg",
     gallery: [
-      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/IMG_3921_sin_cable.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/IMG_3926_corregida.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/IMG_3938_corregida.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/IMG_3942.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/IMG_3967.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA CADIZ/PUERTO_SANTA_MARIA_-_1_-_ANCODARQ_corregida.jpg"
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3921_sin_cable.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3926_corregida.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3938_corregida.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3942.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3967.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/PUERTO_SANTA_MARIA_-_1_-_ANCODARQ_corregida.jpg"
     ]
   },
   {
@@ -1010,18 +1009,18 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     slug: "reforma-vivienda-centro",
     name: "REFORMA VIVIENDA CENTRO 02",
     category: "OBRAS EN EJECUCIÓN",
-    coverImage: "assets/proyectos/REFORMA VIVIENDA CENTRO/WhatsApp Image 2026-11-30 at 10.06.51.jpeg",
+    coverImage: "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA CENTRO 02/WhatsApp Image 2026-11-30 at 10.06.51.jpeg",
     gallery: [
-      "assets/proyectos/REFORMA VIVIENDA CENTRO/WhatsApp Image 2026-11-30 at 10.06.59.jpeg",
-      "assets/proyectos/REFORMA VIVIENDA CENTRO/WhatsApp Image 2026-11-30 at 10.07.09.jpeg",
-      "assets/proyectos/REFORMA VIVIENDA CENTRO/WhatsApp Image 2026-11-30 at 10.07.16.jpeg"
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA CENTRO 02/WhatsApp Image 2026-11-30 at 10.06.59.jpeg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA CENTRO 02/WhatsApp Image 2026-11-30 at 10.07.09.jpeg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA CENTRO 02/WhatsApp Image 2026-11-30 at 10.07.16.jpeg"
     ]
   },
   {
     slug: "reforma-vivienda-chamartin-02",
     name: "REFORMA VIVIENDA CHAMARTÍN 02",
     category: "OBRAS EN EJECUCIÓN",
-    photosFolder: "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 02",
+    photosFolder: "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA CHAMARTÍN 02",
     pendingPhotos: true
   },
   {
@@ -1029,17 +1028,17 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     name: "RESTAURANTE ANXOITA",
     category: "OBRAS EN EJECUCIÓN",
     hideFromOngoingList: true,
-    coverImage: "assets/proyectos/ANXOITA/WhatsApp Image 2026-11-27 at 10.49.04.jpeg",
+    coverImage: "assets/proyectos/(EN EJECUCIÓN) RESTAURANTE ANXOITA/WhatsApp Image 2026-11-27 at 10.49.04.jpeg",
     gallery: [
-      "assets/proyectos/ANXOITA/WhatsApp Image 2026-11-27 at 10.49.44.jpeg",
-      "assets/proyectos/ANXOITA/WhatsApp Image 2026-11-27 at 10.50.24.jpeg"
+      "assets/proyectos/(EN EJECUCIÓN) RESTAURANTE ANXOITA/WhatsApp Image 2026-11-27 at 10.49.44.jpeg",
+      "assets/proyectos/(EN EJECUCIÓN) RESTAURANTE ANXOITA/WhatsApp Image 2026-11-27 at 10.50.24.jpeg"
     ]
   },
   {
     slug: "reforma-vivienda-aravaca",
     name: "REFORMA VIVIENDA ARAVACA",
     category: "REFORMAS",
-    photosFolder: "assets/proyectos/ARAVACA",
+    photosFolder: "assets/proyectos/REFORMA VIVIENDA ARAVACA",
     pendingPhotos: true
   },
   {
@@ -1066,10 +1065,10 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     name: "QUIRÓFANOS LEÓN",
     category: "OBRAS EN EJECUCIÓN",
     location: "León",
-    coverImage: "assets/proyectos/Quirofanos leon/WhatsApp Image 2026-11-27 at 09.52.26 (1).jpeg",
+    coverImage: "assets/proyectos/(EN EJECUCIÓN) QUIRÓFANOS LEÓN/WhatsApp Image 2026-11-27 at 09.52.26 (1).jpeg",
     gallery: [
-      "assets/proyectos/Quirofanos leon/WhatsApp Image 2026-11-27 at 09.52.27 (1).jpeg",
-      "assets/proyectos/Quirofanos leon/WhatsApp Image 2026-11-27 at 09.52.27.jpeg"
+      "assets/proyectos/(EN EJECUCIÓN) QUIRÓFANOS LEÓN/WhatsApp Image 2026-11-27 at 09.52.27 (1).jpeg",
+      "assets/proyectos/(EN EJECUCIÓN) QUIRÓFANOS LEÓN/WhatsApp Image 2026-11-27 at 09.52.27.jpeg"
     ]
   },
   {
@@ -1077,9 +1076,9 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     name: "REFORMA LICEO EUROPEO LA MORALEJA",
     category: "OBRAS EN EJECUCIÓN",
     location: "La Moraleja, Madrid",
-    coverImage: "assets/proyectos/REFOMA LICEO/WhatsApp Image 2026-11-27 at 09.52.28 (2).jpeg",
+    coverImage: "assets/proyectos/(EN EJECUCIÓN) REFORMA LICEO EUROPEO LA MORALEJA/WhatsApp Image 2026-11-27 at 09.52.28 (2).jpeg",
     gallery: [
-      "assets/proyectos/REFOMA LICEO/WhatsApp Image 2026-11-27 at 09.52.28.jpeg"
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA LICEO EUROPEO LA MORALEJA/WhatsApp Image 2026-11-27 at 09.52.28.jpeg"
     ]
   },
   {
@@ -1098,31 +1097,119 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     ]
   },
   {
+    slug: "viviendas-en-altura-valmojado",
+    name: "VIVIENDAS EN ALTURA VALMOJADO",
+    category: "OBRA NUEVA",
+    location: "Toledo",
+    coverImage: "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/00_PORTADA.jpg",
+    gallery: [
+      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/01.jpg",
+      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/IMG_7505.jpg",
+      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/PICT9980.JPG",
+      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/PICT9997.JPG",
+      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/PICT9999.JPG",
+      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/valmojado 013.jpg",
+      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/valmojado 021.jpg",
+      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/valmojado 065.jpg",
+      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/valmojado 076.jpg"
+    ]
+  },
+  {
     slug: "biblioteca-publica-del-estado",
     name: "BIBLIOTECA PÚBLICA DEL ESTADO",
     category: "OBRAS VARIAS",
     location: "Logroño, La Rioja",
-    coverImage: "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 1 - ANCODARQ.JPG",
+    coverImage: "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 1 - ANCODARQ.JPG",
     gallery: [
-      "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 2 - ANCODARQ.JPG",
-      "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 3 - ANCODARQ.JPG",
-      "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 4 - ANCODARQ.JPG",
-      "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 5 - ANCODARQ.JPG",
-      "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 6 - ANCODARQ.JPG",
-      "assets/proyectos/BIBLIOTECA/BIBLIOTECA PÚBLICA ESTADO - 7 - ANCODARQ.JPG"
+      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 2 - ANCODARQ.JPG",
+      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 3 - ANCODARQ.JPG",
+      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 4 - ANCODARQ.JPG",
+      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 5 - ANCODARQ.JPG",
+      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 6 - ANCODARQ.JPG",
+      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 7 - ANCODARQ.JPG"
+    ]
+  },
+  {
+    slug: "oficinas-chamberi",
+    name: "OFICINAS CHAMBERÍ",
+    category: "OFICINAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/OFICINAS CHAMBERÍ/00_PORTADA.png",
+    gallery: [
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4702.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4706.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4707.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4709.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4712.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4713.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4714.JPG"
+    ]
+  },
+  {
+    slug: "restaurante-makkila",
+    name: "RESTAURANTE MAKKILA",
+    category: "COMERCIAL",
+    location: "Madrid",
+    coverImage: "assets/proyectos/RESTAURANTE MAKKILA/IMG_7497.jpg",
+    gallery: [
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7491.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7493.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7494.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7498.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7502.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7503.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7506.jpg"
+    ]
+  },
+  {
+    slug: "reforma-vivienda-salamanca-05",
+    name: "REFORMA VIVIENDA SALAMANCA 05",
+    category: "REFORMAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9014.JPG",
+    gallery: [
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9004.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9008.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9011.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9016.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9017.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9018.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9019.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9021.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9022.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9027.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9028.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9034.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9036.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9039.JPG"
+    ]
+  },
+  {
+    slug: "archivo-historico-nacional",
+    name: "ARCHIVO HISTÓRICO NACIONAL",
+    category: "OBRAS VARIAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_1184.JPG",
+    gallery: [
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/DSCN2503.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/DSCN2546.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0106.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0108.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0297.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0302.JPG"
     ]
   },
   {
     slug: "rehabilitacion-edificio-de-viviendas-chamberi",
     name: "REHABILITACIÓN EDIFICIO DE VIVIENDAS CHAMBERÍ",
     category: "OBRAS EN EJECUCIÓN",
-    photosFolder: "assets/proyectos/47_REHABILITACIÓN EDIFICIO DE VIVIENDAS CHAMBERÍ",
+    photosFolder: "assets/proyectos/(EN EJECUCIÓN) REHABILITACIÓN EDIFICIO DE VIVIENDAS CHAMBERÍ",
     pendingPhotos: true
   },
   {
     slug: "restaurante-anxoita-claudio-coello",
     name: "RESTAURANTE ANXOITA CLAUDIO COELLO",
-    photosFolder: "assets/proyectos/46_RESTAURANTE ANXOITA CLAUDIO COELLO",
+    photosFolder: "assets/proyectos/RESTAURANTE ANXOITA CLAUDIO COELLO",
     pendingPhotos: true
   },
   {
@@ -1152,316 +1239,16 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     ]
   },
   {
-    slug: "archivo-historico-nacional",
-    name: "ARCHIVO HISTÓRICO NACIONAL",
-    category: "OBRAS VARIAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_1184.JPG",
-    gallery: [
-      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/DSCN2503.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/DSCN2546.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0106.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0108.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0297.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0302.JPG"
-    ]
-  },
-  {
-    slug: "archivo-historico-de-segovia",
-    name: "ARCHIVO HISTÓRICO DE SEGOVIA",
-    category: "OBRAS VARIAS",
-    location: "Segovia",
-    coverImage: "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/IMG_5115.JPG",
-    gallery: [
-      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2798.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2834.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2850.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2878.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2924.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2936.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2958.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2970.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2981.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN2995.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/DSCN3115.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO SEGOVIA/IMG_6257.JPG"
-    ]
-  },
-  {
-    slug: "colegio-la-presentacion",
-    name: "COLEGIO LA PRESENTACIÓN",
-    category: "OBRAS VARIAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/COLEGIO LA PRESENTACIÓN/IMG_6607.JPG",
-    gallery: [
-      "assets/proyectos/COLEGIO LA PRESENTACIÓN/IMG_6620.JPG",
-      "assets/proyectos/COLEGIO LA PRESENTACIÓN/IMG_6622.JPG",
-      "assets/proyectos/COLEGIO LA PRESENTACIÓN/IMG_6816.JPG",
-      "assets/proyectos/COLEGIO LA PRESENTACIÓN/IMG_6818.JPG",
-      "assets/proyectos/COLEGIO LA PRESENTACIÓN/IMG_6820.JPG",
-      "assets/proyectos/COLEGIO LA PRESENTACIÓN/IMG_6839.JPG"
-    ]
-  },
-  {
-    slug: "oficinas-chamberi",
-    name: "OFICINAS CHAMBERÍ",
-    category: "OFICINAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4703.JPG",
-    gallery: [
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133235.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133245.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133308.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133438.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133458.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133502.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133526.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133550.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133636.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133746.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133758.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133811.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230105_133819.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230113_101545.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230113_101601.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_20230113_101616.jpg",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4702.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4704.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4705.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4706.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4707.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4708.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4709.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4710.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4711.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4712.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4713.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4714.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4715.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4716.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4717.JPG"
-    ]
-  },
-  {
-    slug: "oficinas-teatro-la-latina",
-    name: "OFICINAS TEATRO LA LATINA",
-    category: "OFICINAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/OFICINAS TEATRO LA LATINA/IMG_0331.JPG",
-    gallery: [
-      "assets/proyectos/OFICINAS TEATRO LA LATINA/IMG_0304.JPG",
-      "assets/proyectos/OFICINAS TEATRO LA LATINA/IMG_0317.JPG",
-      "assets/proyectos/OFICINAS TEATRO LA LATINA/IMG_0333.JPG",
-      "assets/proyectos/OFICINAS TEATRO LA LATINA/IMG_0334.JPG"
-    ]
-  },
-  {
-    slug: "rehabilitacion-estructural-edificio-piamonte",
-    name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE",
-    category: "OBRAS VARIAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/PIAMONTE 18/IMG_2380.JPG",
-    gallery: [
-      "assets/proyectos/PIAMONTE 18/IMG_0950.JPG",
-      "assets/proyectos/PIAMONTE 18/IMG_1843.JPG",
-      "assets/proyectos/PIAMONTE 18/IMG_1884.JPG",
-      "assets/proyectos/PIAMONTE 18/IMG_1885.JPG",
-      "assets/proyectos/PIAMONTE 18/IMG_2001.JPG",
-      "assets/proyectos/PIAMONTE 18/IMG_2034.JPG",
-      "assets/proyectos/PIAMONTE 18/IMG_2118.JPG",
-      "assets/proyectos/PIAMONTE 18/IMG_2122.JPG",
-      "assets/proyectos/PIAMONTE 18/IMG_2163.JPG",
-      "assets/proyectos/PIAMONTE 18/IMG_2276.JPG",
-      "assets/proyectos/PIAMONTE 18/IMG_2312.JPG",
-      "assets/proyectos/PIAMONTE 18/IMG_2365.JPG"
-    ]
-  },
-  {
-    slug: "reforma-vivienda-salamanca-03",
-    name: "REFORMA VIVIENDA SALAMANCA 03",
-    category: "REFORMAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221102091202.jpg",
-    gallery: [
-      "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221026090222.jpg",
-      "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221026090417.jpg",
-      "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221026090642.jpg",
-      "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221026090711.jpg",
-      "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221026091003.jpg",
-      "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221028190959.jpg",
-      "assets/proyectos/REFORMA V IVIENDA SALAMANCA 03/IMG20221102091113.jpg"
-    ]
-  },
-  {
-    slug: "reforma-vivienda-chamartin-03",
-    name: "REFORMA VIVIENDA CHAMARTÍN 03",
-    category: "REFORMAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 03/IMG_9024.JPG",
-    gallery: [
-      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 03/IMG_9019.JPG",
-      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 03/IMG_9021.JPG",
-      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 03/IMG_9025.JPG",
-      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 03/IMG_9029.JPG",
-      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 03/IMG_9035.JPG",
-      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN 03/IMG_9039.JPG"
-    ]
-  },
-  {
-    slug: "reforma-vivienda-chamberi",
-    name: "REFORMA VIVIENDA CHAMBERÍ",
-    category: "REFORMAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7750.JPG",
-    gallery: [
-      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_1282.JPG",
-      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7727.JPG",
-      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7732.JPG",
-      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7735.JPG",
-      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7744.JPG",
-      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7753.JPG",
-      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7757.JPG",
-      "assets/proyectos/REFORMA VIVIENDA CHAMBERÍ/IMG_7758.JPG"
-    ]
-  },
-  {
-    slug: "reforma-vivienda-salamanca-04",
-    name: "REFORMA VIVIENDA SALAMANCA 04",
-    category: "REFORMAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.43_f737a768.jpg",
-    gallery: [
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.43_a022f048.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.44_67634f61.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.44_88ba2323.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.44_b2748138.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.44_b8c9e650.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.45_49176b1c.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.45_4aa93447.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.46_088a0e2c.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.46_4714f9ba.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.46_621970b9.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.46_e7a5f31f.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.47_08271631.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.47_592365ef.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.47_79a5208b.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.47_f262e1b6.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.48_6895b1f6.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.48_6f2dfc99.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 02/Imagen de WhatsApp 2025-01-22 a las 10.43.48_7c2c7b2e.jpg"
-    ]
-  },
-  {
-    slug: "restaurante-makkila",
-    name: "RESTAURANTE MAKKILA",
-    category: "COMERCIAL",
-    location: "Madrid",
-    coverImage: "assets/proyectos/RESTAURANTE MAKKILA/IMG_7497.jpg",
-    gallery: [
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7491.jpg",
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7493.jpg",
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7494.jpg",
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7498.jpg",
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7502.jpg",
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7503.jpg",
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7506.jpg"
-    ]
-  },
-  {
-    slug: "rehabilitacion-estructural-edificio-san-bernardino",
-    name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO",
-    category: "OBRAS VARIAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/SAN BERNARDINO/IMG_4642.JPG",
-    gallery: [
-      "assets/proyectos/SAN BERNARDINO/IMG_3974.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_3975.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_3982.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_3985.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_3992.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4015.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4025.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4027.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4192.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4195.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4197.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4258.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4334.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4341.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4371.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4522.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4545.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4552.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4601.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4604.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4644.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4651.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4704.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4705.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4707.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4720.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4723.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4724.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4941.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4945.JPG",
-      "assets/proyectos/SAN BERNARDINO/IMG_4946.JPG"
-    ]
-  },
-  {
-    slug: "viviendas-en-altura-valmojado",
-    name: "VIVIENDAS EN ALTURA VALMOJADO",
-    category: "OBRA NUEVA",
-    location: "Toledo",
-    coverImage: "assets/proyectos/VALMOJADO/00_portada.jpg",
-    gallery: [
-      "assets/proyectos/VALMOJADO/IMG_7452.jpg",
-      "assets/proyectos/VALMOJADO/IMG_7505.jpg",
-      "assets/proyectos/VALMOJADO/PICT9980.JPG",
-      "assets/proyectos/VALMOJADO/PICT9997.JPG",
-      "assets/proyectos/VALMOJADO/PICT9999.JPG",
-      "assets/proyectos/VALMOJADO/valmojado 013.jpg",
-      "assets/proyectos/VALMOJADO/valmojado 021.jpg",
-      "assets/proyectos/VALMOJADO/valmojado 065.jpg",
-      "assets/proyectos/VALMOJADO/valmojado 076.jpg"
-    ]
-  },
-  {
-    slug: "reforma-vivienda-salamanca-05",
-    name: "REFORMA VIVIENDA SALAMANCA 05",
-    category: "REFORMAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9014.JPG",
-    gallery: [
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9004.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9008.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9010.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9011.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9016.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9017.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9018.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9019.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9020.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9021.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9022.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9027.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9028.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9034.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9035.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9036.JPG",
-      "assets/proyectos/VIVIENDA SALAMANCA 03/IMG_9039.JPG"
-    ]
-  },
-  {
     slug: "vivienda-unifamiliar-parla",
     name: "VIVIENDA UNIFAMILIAR PARLA",
     category: "OBRA NUEVA",
     location: "Parla, Madrid",
-    coverImage: "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1983.JPG",
+    coverImage: "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/00_portada.JPG",
     gallery: [
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1983.JPG",
       "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1984.JPG",
       "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1986.JPG",
       "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1989.JPG",
-      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1990.JPG",
       "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1992.JPG",
       "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1994.JPG",
       "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1999.JPG",
@@ -1469,27 +1256,130 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     ]
   },
   {
+    slug: "archivo-historico-de-segovia",
+    name: "ARCHIVO HISTÓRICO DE SEGOVIA",
+    category: "OBRAS VARIAS",
+    location: "Segovia",
+    coverImage: "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/IMG_5115.JPG",
+    gallery: [
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2798.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2834.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2850.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2878.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2924.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2936.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2958.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2970.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2981.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2995.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN3115.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/IMG_6257.JPG"
+    ]
+  },
+  {
+    slug: "rehabilitacion-estructural-edificio-piamonte",
+    name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE",
+    category: "OBRAS VARIAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2380.JPG",
+    gallery: [
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_0950.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_1843.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_1884.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_1885.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2001.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2034.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2118.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2122.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2163.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2276.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2312.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/IMG_2365.JPG"
+    ]
+  },
+  {
+    slug: "reforma-vivienda-salamanca-03",
+    name: "REFORMA VIVIENDA SALAMANCA 03",
+    category: "REFORMAS",
+    location: "Madrid",
+    pendingPhotos: true
+  },
+  {
+    slug: "reforma-vivienda-chamartin-03",
+    name: "REFORMA VIVIENDA CHAMARTÍN 03",
+    category: "REFORMAS",
+    location: "Madrid",
+    pendingPhotos: true
+  },
+  {
+    slug: "rehabilitacion-estructural-edificio-san-bernardino",
+    name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO",
+    category: "OBRAS VARIAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4642.JPG",
+    gallery: [
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_3974.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_3975.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_3982.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_3985.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_3992.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4015.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4025.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4027.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4192.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4195.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4197.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4258.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4334.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4341.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4371.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4522.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4545.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4552.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4601.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4604.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4644.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4651.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4704.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4705.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4707.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4720.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4723.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4724.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4941.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4945.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4946.JPG"
+    ]
+  },
+  {
     slug: "ejecucion-cuatro-viviendas-en-aravaca",
     name: "EJECUCIÓN CUATRO VIVIENDAS EN ARAVACA",
     category: "OBRAS EN EJECUCIÓN",
     location: "Aravaca, Madrid",
-    photosFolder: "assets/proyectos/(EN EJECUCIÓN) WALMAN",
-    pendingPhotos: true
+    coverImage: "assets/proyectos/(EN EJECUCIÓN) EJECUCIÓN CUATRO VIVIENDAS EN ARAVACA/WhatsApp Image 2026-11-30 at 14.58.08.jpeg",
+    gallery: [
+      "assets/proyectos/(EN EJECUCIÓN) EJECUCIÓN CUATRO VIVIENDAS EN ARAVACA/WhatsApp Image 2026-11-19 at 07.58.26 (4).jpeg"
+    ]
   },
   {
     slug: "reforma-vivienda-el-viso-02",
-    name: "REFORMA VIVIENDA EL VISO 02",
+    name: "REFORMA VIVIENDA RETIRO 02",
     category: "REFORMAS",
     location: "Madrid",
-    photosFolder: "assets/proyectos/REFORMA VIVIENDA EL VISO 02",
-    pendingPhotos: true
+    coverImage: "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img02.jpg",
+    gallery: [
+      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img01.jpg",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img03.jpg",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img04.jpg",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img05.jpg",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img06.jpg"
+    ]
   },
   {
     slug: "reforma-vivienda-unifamiliar-chamartin",
     name: "REFORMA VIVIENDA UNIFAMILIAR CHAMARTÍN",
     category: "REFORMAS",
     location: "Madrid",
-    photosFolder: "assets/proyectos/REFORMA VIVIENDA UNIFAMILIAR CHAMARTÍN",
     pendingPhotos: true
   },
 ];
@@ -1656,7 +1546,7 @@ function usesOngoingCardCover(project, showOngoingPhotos) {
 function projectCard(project, showOngoingPhotos = false) {
   const cover = usesOngoingCardCover(project, showOngoingPhotos)
     ? null
-    : project.uncroppedCardImage ?? project.coverImage;
+    : (showOngoingPhotos ? project.ongoingGallery?.[0] : null) ?? project.uncroppedCardImage ?? project.coverImage;
   return `
     <a
       href="${projectDetailUrl(project, showOngoingPhotos)}"
@@ -1851,7 +1741,7 @@ async function renderProjectDetail() {
   let gallery = project.gallery ?? [];
 
   if (showOngoingPhotos && project.ongoingGallery) {
-    gallery = project.ongoingGallery;
+    [cover, ...gallery] = project.ongoingGallery;
   } else if (showOngoingPhotos) {
     [cover, ...gallery] = await loadOngoingProjectImages(project);
   } else if (project.photosFolder) {
