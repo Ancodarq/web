@@ -842,21 +842,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     ]
   },
   {
-    slug: "museo-cerralbo",
-    name: "REHABILITACIÓN FACHADA MUSEO CERRALBO",
-    category: "OBRAS VARIAS",
-    description: "Restauración de fachadas, ornamentos y elementos decorativos, balaustradas, portadas, guardapolvos, carpinterías de madera y cubiertas.",
-    coverImage: "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 1 - ANCODARQ.JPG",
-    gallery: [
-      "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 2 - ANCODARQ.JPG",
-      "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 3 - ANCODARQ.JPG",
-      "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 4 - ANCODARQ.JPG",
-      "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 5 - ANCODARQ.JPG",
-      "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 6 - ANCODARQ.jpg",
-      "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 7 - ANCODARQ.jpg"
-    ]
-  },
-  {
     slug: "reforma-edificio-salamanca",
     name: "REFORMA EDIFICIO SALAMANCA",
     category: "REFORMAS",
@@ -902,6 +887,224 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3942.JPG",
       "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3967.JPG",
       "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/PUERTO_SANTA_MARIA_-_1_-_ANCODARQ_corregida.jpg"
+    ]
+  },
+  {
+    slug: "viviendas-en-altura-valmojado",
+    name: "VIVIENDAS EN VALMOJADO",
+    category: "OBRA NUEVA",
+    location: "Toledo",
+    coverImage: "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/00_PORTADA.jpg",
+    gallery: [
+      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/01.jpg",
+      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/PICT9999.JPG",
+      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/valmojado 013.jpg",
+      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/valmojado 065.jpg",
+      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/valmojado 076.jpg"
+    ]
+  },
+  {
+    slug: "oficinas-chamberi",
+    name: "OFICINAS CHAMBERÍ",
+    category: "OFICINAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/OFICINAS CHAMBERÍ/00_PORTADA.png",
+    gallery: [
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4702.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4706.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4707.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4712.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4713.JPG",
+      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4714.JPG"
+    ]
+  },
+  {
+    slug: "vivienda-unifamiliar-parla",
+    name: "VIVIENDA UNIFAMILIAR PARLA",
+    category: "OBRA NUEVA",
+    location: "Parla, Madrid",
+    coverImage: "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/00_portada.JPG",
+    gallery: [
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1983.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1984.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1986.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1989.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1992.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1994.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1999.JPG",
+      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_2004.JPG"
+    ]
+  },
+  {
+    slug: "reforma-vivienda-retiro-03",
+    name: "REFORMA VIVIENDA RETIRO",
+    category: "REFORMAS",
+    coverImage: "assets/proyectos/VIVIENDA RETIRO 03/00_portada.jpg",
+    gallery: [
+      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img01.jpg",
+      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img03.jpg",
+      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img04.jpg",
+      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img05.jpg",
+      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img06.jpg"
+    ]
+  },
+  {
+    slug: "restaurante-makkila",
+    name: "RESTAURANTE MAKKILA",
+    category: "COMERCIAL",
+    location: "Madrid",
+    coverImage: "assets/proyectos/RESTAURANTE MAKKILA/IMG_7497.jpg",
+    gallery: [
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7491.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7493.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7494.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7498.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7502.jpg",
+      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7503.jpg"
+    ]
+  },
+  {
+    slug: "reforma-vivienda-el-viso-02",
+    name: "REFORMA VIVIENDA RETIRO",
+    category: "REFORMAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img02.jpg",
+    gallery: [
+      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img01.jpg",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img03.jpg",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img04.jpg",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img05.jpg",
+      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img06.jpg"
+    ]
+  },
+  {
+    slug: "reforma-vivienda-salamanca-05",
+    name: "REFORMA VIVIENDA SALAMANCA",
+    category: "REFORMAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9014.JPG",
+    gallery: [
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9004.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9008.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9011.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9016.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9018.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9022.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9027.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9028.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9036.JPG"
+    ]
+  },
+  {
+    slug: "iglesia-san-marcos",
+    name: "IGLESIA SAN MARCOS",
+    category: "OBRAS VARIAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 1 - ANCODARQ.jpg",
+    gallery: [
+      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 2 - ANCODARQ.JPG",
+      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 3 - ANCODARQ.JPG",
+      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 4 - ANCODARQ.JPG",
+      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 5 - ANCODARQ.JPG",
+      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 6 - ANCODARQ.jpg"
+    ]
+  },
+  {
+    slug: "museo-cerralbo",
+    name: "REHABILITACIÓN FACHADA MUSEO CERRALBO",
+    category: "OBRAS VARIAS",
+    description: "Restauración de fachadas, ornamentos y elementos decorativos, balaustradas, portadas, guardapolvos, carpinterías de madera y cubiertas.",
+    coverImage: "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 1 - ANCODARQ.JPG",
+    gallery: [
+      "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 2 - ANCODARQ.JPG",
+      "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 3 - ANCODARQ.JPG",
+      "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 4 - ANCODARQ.JPG",
+      "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 5 - ANCODARQ.JPG",
+      "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 6 - ANCODARQ.jpg",
+      "assets/proyectos/MUSEO CERRALBO/MUSEO CERRALBO - 7 - ANCODARQ.jpg"
+    ]
+  },
+  {
+    slug: "museo-america",
+    name: "REHABILITACIÓN DE CUBIERTA Y FACHADAS MUSEO AMÉRICA",
+    category: "OBRAS VARIAS",
+    location: "Madrid",
+    description: "Rehabilitación integral de las cubiertas planas del patio central con renovación de la evacuación de pluviales mediante canalones y bajantes de cobre. Restauración de cornisas e impostas mediante reconstrucción volumétrica y moldeado de las mismas.",
+    coverImage: "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 1 - ANCODARQ.jpg",
+    gallery: [
+      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 2 - ANCODARQ.jpg",
+      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 3 - ANCODARQ.JPG",
+      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 5 - ANCODARQ.JPG",
+      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 6 - ANCODARQ.JPG",
+      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 7 - ANCODARQ.JPG"
+    ]
+  },
+  {
+    slug: "archivo-historico-nacional",
+    name: "ARCHIVO HISTÓRICO NACIONAL",
+    category: "OBRAS VARIAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_1184.JPG",
+    gallery: [
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/DSCN2503.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0106.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0108.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0297.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0302.JPG"
+    ]
+  },
+  {
+    slug: "archivo-historico-de-segovia",
+    name: "ARCHIVO HISTÓRICO DE SEGOVIA",
+    category: "OBRAS VARIAS",
+    location: "Segovia",
+    coverImage: "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/00_PORTADA.JPG",
+    gallery: [
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2798.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2834.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2850.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2878.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2981.JPG",
+      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2995.JPG"
+    ]
+  },
+  {
+    slug: "rehabilitacion-estructural-edificio-piamonte",
+    name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE",
+    category: "OBRAS VARIAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/00_PORTADA.JPG",
+    gallery: [
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/01.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/02.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/03.JPG"
+    ]
+  },
+  {
+    slug: "rehabilitacion-estructural-edificio-san-bernardino",
+    name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO",
+    category: "OBRAS VARIAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4644.JPG",
+    gallery: [
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_3975.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4192.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4195.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4197.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4371.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4644.JPG"
+    ]
+  },
+  {
+    slug: "plaza-calle-orense",
+    name: "PLAZA CALLE ORENSE",
+    categories: ["OBRA PÚBLICA", "OBRAS VARIAS"],
+    coverImage: "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 1 - ANCODARQ.JPG",
+    gallery: [
+      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 2 - ANCODARQ.JPG",
+      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 3 - ANCODARQ.JPG",
+      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 4 - ANCODARQ.JPG",
+      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 5 - ANCODARQ.JPG"
     ]
   },
   {
@@ -1016,34 +1219,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     ]
   },
   {
-    slug: "iglesia-san-marcos",
-    name: "IGLESIA SAN MARCOS",
-    category: "OBRAS VARIAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 1 - ANCODARQ.jpg",
-    gallery: [
-      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 2 - ANCODARQ.JPG",
-      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 3 - ANCODARQ.JPG",
-      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 4 - ANCODARQ.JPG",
-      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 5 - ANCODARQ.JPG",
-      "assets/proyectos/IGLESIA SAN MARCOS/IGLESIA SAN MARCOS - 6 - ANCODARQ.jpg"
-    ]
-  },
-  {
-    slug: "viviendas-en-altura-valmojado",
-    name: "VIVIENDAS EN VALMOJADO",
-    category: "OBRA NUEVA",
-    location: "Toledo",
-    coverImage: "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/00_PORTADA.jpg",
-    gallery: [
-      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/01.jpg",
-      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/PICT9999.JPG",
-      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/valmojado 013.jpg",
-      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/valmojado 065.jpg",
-      "assets/proyectos/VIVIENDAS EN ALTURA VALMOJADO/valmojado 076.jpg"
-    ]
-  },
-  {
     slug: "biblioteca-publica-del-estado",
     name: "BIBLIOTECA PÚBLICA DEL ESTADO",
     category: "OBRAS VARIAS",
@@ -1058,85 +1233,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     ]
   },
   {
-    slug: "oficinas-chamberi",
-    name: "OFICINAS CHAMBERÍ",
-    category: "OFICINAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/OFICINAS CHAMBERÍ/00_PORTADA.png",
-    gallery: [
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4702.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4706.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4707.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4712.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4713.JPG",
-      "assets/proyectos/OFICINAS CHAMBERÍ/IMG_4714.JPG"
-    ]
-  },
-  {
-    slug: "restaurante-makkila",
-    name: "RESTAURANTE MAKKILA",
-    category: "COMERCIAL",
-    location: "Madrid",
-    coverImage: "assets/proyectos/RESTAURANTE MAKKILA/IMG_7497.jpg",
-    gallery: [
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7491.jpg",
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7493.jpg",
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7494.jpg",
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7498.jpg",
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7502.jpg",
-      "assets/proyectos/RESTAURANTE MAKKILA/IMG_7503.jpg"
-    ]
-  },
-  {
-    slug: "reforma-vivienda-salamanca-05",
-    name: "REFORMA VIVIENDA SALAMANCA",
-    category: "REFORMAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9014.JPG",
-    gallery: [
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9004.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9008.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9011.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9016.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9018.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9022.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9027.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9028.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SALAMANCA 05/IMG_9036.JPG"
-    ]
-  },
-  {
-    slug: "archivo-historico-nacional",
-    name: "ARCHIVO HISTÓRICO NACIONAL",
-    category: "OBRAS VARIAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_1184.JPG",
-    gallery: [
-      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/DSCN2503.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0106.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0108.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0297.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO NACIONAL/IMG_0302.JPG"
-    ]
-  },
-  {
     slug: "rehabilitacion-edificio-de-viviendas-chamberi",
     name: "REHABILITACIÓN EDIFICIO DE VIVIENDAS CHAMBERÍ",
     category: "OBRAS EN EJECUCIÓN",
     photosFolder: "assets/proyectos/(EN EJECUCIÓN) REHABILITACIÓN EDIFICIO DE VIVIENDAS CHAMBERÍ",
     pendingPhotos: true
-  },
-  {
-    slug: "plaza-calle-orense",
-    name: "PLAZA CALLE ORENSE",
-    categories: ["OBRA PÚBLICA", "OBRAS VARIAS"],
-    coverImage: "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 1 - ANCODARQ.JPG",
-    gallery: [
-      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 2 - ANCODARQ.JPG",
-      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 3 - ANCODARQ.JPG",
-      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 4 - ANCODARQ.JPG",
-      "assets/proyectos/PLAZA CALLE ORENSE/PLAZA CALLE ORENSE - 5 - ANCODARQ.JPG"
-    ]
   },
   {
     slug: "guadalquivir",
@@ -1148,63 +1249,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/(EN EJECUCIÓN) GUADALQUIVIR/IMG_20250903_091659.jpg",
       "assets/proyectos/(EN EJECUCIÓN) GUADALQUIVIR/IMG_20251001_151812.jpg",
       "assets/proyectos/(EN EJECUCIÓN) GUADALQUIVIR/IMG_20251021_122813.jpg"
-    ]
-  },
-  {
-    slug: "vivienda-unifamiliar-parla",
-    name: "VIVIENDA UNIFAMILIAR PARLA",
-    category: "OBRA NUEVA",
-    location: "Parla, Madrid",
-    coverImage: "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/00_portada.JPG",
-    gallery: [
-      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1983.JPG",
-      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1984.JPG",
-      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1986.JPG",
-      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1989.JPG",
-      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1992.JPG",
-      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1994.JPG",
-      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_1999.JPG",
-      "assets/proyectos/VIVIENDA UNIFAMILIAR PARLA/IMG_2004.JPG"
-    ]
-  },
-  {
-    slug: "archivo-historico-de-segovia",
-    name: "ARCHIVO HISTÓRICO DE SEGOVIA",
-    category: "OBRAS VARIAS",
-    location: "Segovia",
-    coverImage: "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/00_PORTADA.JPG",
-    gallery: [
-      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2798.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2834.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2850.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2878.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2981.JPG",
-      "assets/proyectos/ARCHIVO HISTÓRICO DE SEGOVIA/DSCN2995.JPG"
-    ]
-  },
-  {
-    slug: "reforma-vivienda-retiro-03",
-    name: "REFORMA VIVIENDA RETIRO",
-    category: "REFORMAS",
-    coverImage: "assets/proyectos/VIVIENDA RETIRO 03/00_portada.jpg",
-    gallery: [
-      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img01.jpg",
-      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img03.jpg",
-      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img04.jpg",
-      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img05.jpg",
-      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img06.jpg"
-    ]
-  },
-  {
-    slug: "rehabilitacion-estructural-edificio-piamonte",
-    name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE",
-    category: "OBRAS VARIAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/00_PORTADA.JPG",
-    gallery: [
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/01.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/02.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/03.JPG"
     ]
   },
   {
@@ -1222,21 +1266,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     pendingPhotos: true
   },
   {
-    slug: "rehabilitacion-estructural-edificio-san-bernardino",
-    name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO",
-    category: "OBRAS VARIAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4644.JPG",
-    gallery: [
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_3975.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4192.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4195.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4197.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4371.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4644.JPG"
-    ]
-  },
-  {
     slug: "ejecucion-cuatro-viviendas-en-aravaca",
     name: "EJECUCIÓN CUATRO VIVIENDAS EN ARAVACA",
     category: "OBRAS EN EJECUCIÓN",
@@ -1244,20 +1273,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     coverImage: "assets/proyectos/(EN EJECUCIÓN) EJECUCIÓN CUATRO VIVIENDAS EN ARAVACA/WhatsApp Image 2026-11-30 at 14.58.08.jpeg",
     gallery: [
       "assets/proyectos/(EN EJECUCIÓN) EJECUCIÓN CUATRO VIVIENDAS EN ARAVACA/WhatsApp Image 2026-11-19 at 07.58.26 (4).jpeg"
-    ]
-  },
-  {
-    slug: "reforma-vivienda-el-viso-02",
-    name: "REFORMA VIVIENDA RETIRO",
-    category: "REFORMAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img02.jpg",
-    gallery: [
-      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img01.jpg",
-      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img03.jpg",
-      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img04.jpg",
-      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img05.jpg",
-      "assets/proyectos/REFORMA VIVIENDA RETIRO 02/pag20_img06.jpg"
     ]
   },
   {
@@ -1314,21 +1329,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/ANIMALARIO ALGETE/56_07.jpg"
     ]
   },
-  {
-    slug: "museo-america",
-    name: "REHABILITACIÓN DE CUBIERTA Y FACHADAS MUSEO AMÉRICA",
-    category: "OBRAS VARIAS",
-    location: "Madrid",
-    description: "Rehabilitación integral de las cubiertas planas del patio central con renovación de la evacuación de pluviales mediante canalones y bajantes de cobre. Restauración de cornisas e impostas mediante reconstrucción volumétrica y moldeado de las mismas.",
-    coverImage: "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 1 - ANCODARQ.jpg",
-    gallery: [
-      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 2 - ANCODARQ.jpg",
-      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 3 - ANCODARQ.JPG",
-      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 5 - ANCODARQ.JPG",
-      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 6 - ANCODARQ.JPG",
-      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 7 - ANCODARQ.JPG"
-    ]
-  },
 ];
 
 // Orden de aparición en el home y en la galería general.
@@ -1376,7 +1376,7 @@ const PROJECT_DISPLAY_ORDER = [
   "rehabilitacion-fachadas-castellana-42",
   "gourmet-la-pedrera",
   "reforma-oficinas-sw",
-  "museo-cerralbo",
+  "restaurante-castellana",
   "reforma-vivienda-pio-xii",
   "reforma-edificio-chamberi"
 ];
