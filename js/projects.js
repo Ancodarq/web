@@ -1277,6 +1277,19 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     ]
   },
   {
+    slug: "reforma-vivienda-retiro-03",
+    name: "REFORMA VIVIENDA RETIRO 03",
+    category: "REFORMAS",
+    coverImage: "assets/proyectos/VIVIENDA RETIRO 03/00_portada.jpg",
+    gallery: [
+      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img01.jpg",
+      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img03.jpg",
+      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img04.jpg",
+      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img05.jpg",
+      "assets/proyectos/VIVIENDA RETIRO 03/pag21_img06.jpg"
+    ]
+  },
+  {
     slug: "rehabilitacion-estructural-edificio-piamonte",
     name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE",
     category: "OBRAS VARIAS",
@@ -1316,7 +1329,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO",
     category: "OBRAS VARIAS",
     location: "Madrid",
-    coverImage: "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4642.JPG",
+    coverImage: "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4545.JPG",
     gallery: [
       "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_3974.JPG",
       "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_3975.JPG",
@@ -1334,7 +1347,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4341.JPG",
       "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4371.JPG",
       "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4522.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4545.JPG",
       "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4552.JPG",
       "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4601.JPG",
       "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO SAN BERNARDINO/IMG_4604.JPG",
@@ -1381,6 +1393,19 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     category: "REFORMAS",
     location: "Madrid",
     pendingPhotos: true
+  },
+  {
+    slug: "montaje-especial",
+    name: "MONTAJE ESPECIAL",
+    category: "OBRAS VARIAS",
+    coverImage: "assets/proyectos/MONTAJE ESPECIAL/pag76_img03.jpg",
+    gallery: [
+      "assets/proyectos/MONTAJE ESPECIAL/pag76_img01.jpg",
+      "assets/proyectos/MONTAJE ESPECIAL/pag76_img02.jpg",
+      "assets/proyectos/MONTAJE ESPECIAL/pag76_img04.jpg",
+      "assets/proyectos/MONTAJE ESPECIAL/pag76_img05.jpg",
+      "assets/proyectos/MONTAJE ESPECIAL/pag76_img06.jpg"
+    ]
   },
 ];
 
