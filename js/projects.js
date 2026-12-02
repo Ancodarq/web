@@ -730,40 +730,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     ]
   },
   {
-    slug: "academia-policia",
-    name: "ACADEMIA POLICÍA",
-    categories: ["OBRA PÚBLICA", "OBRAS VARIAS"],
-    location: "Madrid",
-    year: "",
-    coverImage: "assets/proyectos/ACADEMIA POLICÍA/55_01.jpg",
-    description: "Rehabilitación integral de naves destinadas a talleres y ejecución de trabajos de urbanización del entorno de la Academia de Policía de Madrid.",
-    hideStudio: true,
-    gallery: [
-      "assets/proyectos/ACADEMIA POLICÍA/55_02.jpg",
-      "assets/proyectos/ACADEMIA POLICÍA/55_04.jpg",
-      "assets/proyectos/ACADEMIA POLICÍA/55_05.jpg",
-      "assets/proyectos/ACADEMIA POLICÍA/55_06.jpg",
-      "assets/proyectos/ACADEMIA POLICÍA/55_07.jpg"
-    ]
-  },
-  {
-    slug: "animalario-algete",
-    name: "ANIMALARIO ALGETE",
-    categories: ["OBRA PÚBLICA", "OBRAS VARIAS"],
-    location: "Algete, Madrid",
-    year: "",
-    architect: "José Luis Moreno",
-    coverImage: "assets/proyectos/ANIMALARIO ALGETE/56_01.jpg",
-    description: "Ejecución de una edificación de nueva planta destinada a animalario y laboratorio de control de sanidad animal.",
-    gallery: [
-      "assets/proyectos/ANIMALARIO ALGETE/56_02.jpg",
-      "assets/proyectos/ANIMALARIO ALGETE/56_03.jpg",
-      "assets/proyectos/ANIMALARIO ALGETE/56_04.jpg",
-      "assets/proyectos/ANIMALARIO ALGETE/56_05.jpg",
-      "assets/proyectos/ANIMALARIO ALGETE/56_07.jpg"
-    ]
-  },
-  {
     slug: "reforma-piso-salamanca-02",
     name: "REFORMA VIVIENDA SALAMANCA",
     category: "REFORMAS",
@@ -873,21 +839,6 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_8977-2.JPG",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_9009-2.JPG",
       "assets/proyectos/REHABILITACIÓN RESIDENCIA CHAMARTÍN/DSC_9027.JPG"
-    ]
-  },
-  {
-    slug: "museo-america",
-    name: "REHABILITACIÓN DE CUBIERTA Y FACHADAS MUSEO AMÉRICA",
-    category: "OBRAS VARIAS",
-    location: "Madrid",
-    description: "Rehabilitación integral de las cubiertas planas del patio central con renovación de la evacuación de pluviales mediante canalones y bajantes de cobre. Restauración de cornisas e impostas mediante reconstrucción volumétrica y moldeado de las mismas.",
-    coverImage: "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 1 - ANCODARQ.jpg",
-    gallery: [
-      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 2 - ANCODARQ.jpg",
-      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 3 - ANCODARQ.JPG",
-      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 5 - ANCODARQ.JPG",
-      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 6 - ANCODARQ.JPG",
-      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 7 - ANCODARQ.JPG"
     ]
   },
   {
@@ -1001,6 +952,23 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     pendingPhotos: true
   },
   {
+    slug: "reforma-vivienda-chamartin-04",
+    name: "REFORMA VIVIENDA CHAMARTÍN",
+    category: "REFORMAS",
+    location: "Madrid",
+    coverImage: "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.17.jpeg",
+    gallery: [
+      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.17 (1).jpeg",
+      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.18 (1).jpeg",
+      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.18 (2).jpeg",
+      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.18 (3).jpeg",
+      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.18 (4).jpeg",
+      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.18 (5).jpeg",
+      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.18 (6).jpeg",
+      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.18.jpeg"
+    ]
+  },
+  {
     slug: "reforma-vivienda-aravaca",
     name: "REFORMA VIVIENDA ARAVACA",
     category: "REFORMAS",
@@ -1029,7 +997,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
   {
     slug: "quirofanos-leon",
     name: "QUIRÓFANOS LEÓN",
-    category: "OBRAS EN EJECUCIÓN",
+    category: "OBRAS VARIAS",
     location: "León",
     coverImage: "assets/proyectos/(EN EJECUCIÓN) QUIRÓFANOS LEÓN/WhatsApp Image 2026-11-27 at 09.52.26 (1).jpeg",
     gallery: [
@@ -1040,7 +1008,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
   {
     slug: "reforma-liceo",
     name: "REFORMA LICEO EUROPEO LA MORALEJA",
-    category: "OBRAS EN EJECUCIÓN",
+    category: "OBRAS VARIAS",
     location: "La Moraleja, Madrid",
     coverImage: "assets/proyectos/(EN EJECUCIÓN) REFORMA LICEO EUROPEO LA MORALEJA/WhatsApp Image 2026-11-27 at 09.52.28 (2).jpeg",
     gallery: [
@@ -1173,7 +1141,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
   {
     slug: "guadalquivir",
     name: "REHABILITACIÓN ESTRUCTURAL DE FACHADA EL VISO",
-    category: "OBRAS EN EJECUCIÓN",
+    category: "OBRAS VARIAS",
     location: "Madrid",
     coverImage: "assets/proyectos/(EN EJECUCIÓN) GUADALQUIVIR/IMG_20251022_121950.jpg",
     gallery: [
@@ -1312,6 +1280,55 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/MONTAJE ESPECIAL/pag76_img06.jpg"
     ]
   },
+  {
+    slug: "academia-policia",
+    name: "ACADEMIA POLICÍA",
+    categories: ["OBRA PÚBLICA", "OBRAS VARIAS"],
+    location: "Madrid",
+    year: "",
+    coverImage: "assets/proyectos/ACADEMIA POLICÍA/55_01.jpg",
+    description: "Rehabilitación integral de naves destinadas a talleres y ejecución de trabajos de urbanización del entorno de la Academia de Policía de Madrid.",
+    hideStudio: true,
+    gallery: [
+      "assets/proyectos/ACADEMIA POLICÍA/55_02.jpg",
+      "assets/proyectos/ACADEMIA POLICÍA/55_04.jpg",
+      "assets/proyectos/ACADEMIA POLICÍA/55_05.jpg",
+      "assets/proyectos/ACADEMIA POLICÍA/55_06.jpg",
+      "assets/proyectos/ACADEMIA POLICÍA/55_07.jpg"
+    ]
+  },
+  {
+    slug: "animalario-algete",
+    name: "ANIMALARIO ALGETE",
+    categories: ["OBRA PÚBLICA", "OBRAS VARIAS"],
+    location: "Algete, Madrid",
+    year: "",
+    architect: "José Luis Moreno",
+    coverImage: "assets/proyectos/ANIMALARIO ALGETE/56_01.jpg",
+    description: "Ejecución de una edificación de nueva planta destinada a animalario y laboratorio de control de sanidad animal.",
+    gallery: [
+      "assets/proyectos/ANIMALARIO ALGETE/56_02.jpg",
+      "assets/proyectos/ANIMALARIO ALGETE/56_03.jpg",
+      "assets/proyectos/ANIMALARIO ALGETE/56_04.jpg",
+      "assets/proyectos/ANIMALARIO ALGETE/56_05.jpg",
+      "assets/proyectos/ANIMALARIO ALGETE/56_07.jpg"
+    ]
+  },
+  {
+    slug: "museo-america",
+    name: "REHABILITACIÓN DE CUBIERTA Y FACHADAS MUSEO AMÉRICA",
+    category: "OBRAS VARIAS",
+    location: "Madrid",
+    description: "Rehabilitación integral de las cubiertas planas del patio central con renovación de la evacuación de pluviales mediante canalones y bajantes de cobre. Restauración de cornisas e impostas mediante reconstrucción volumétrica y moldeado de las mismas.",
+    coverImage: "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 1 - ANCODARQ.jpg",
+    gallery: [
+      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 2 - ANCODARQ.jpg",
+      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 3 - ANCODARQ.JPG",
+      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 5 - ANCODARQ.JPG",
+      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 6 - ANCODARQ.JPG",
+      "assets/proyectos/MUSEO AMÉRICA/MUSEO AMÉRICA - 7 - ANCODARQ.JPG"
+    ]
+  },
 ];
 
 // Orden de aparición en el home y en la galería general.
@@ -1327,23 +1344,23 @@ const PROJECT_DISPLAY_ORDER = [
   "vivienda-odonnell",
   "vinitus-alcala",
   "vivienda-unifamiliar-la-finca",
-  "oficinas-torre-omu-madrid",
+  "oficinas-manoteras",
   "vivienda-unifamiliar-los-alamos-de-bularas",
   "edificio-prefabricado-construccion-metalica-oficinas-laboratorios",
-  "oficinas-manoteras",
+  "restaurante-espectaculo-barrio-las-cortes",
   "vivienda-unifamiliar-cotos-de-monterrey",
   "sala-vip-teatro-nuevo-alcala",
   "vivienda-unifamiliar-villaviciosa-de-odon",
   "consultas-recepcion-y-quirofano-en-hospital-oftalmologico",
   "reforma-vivienda-soto-de-la-moraleja",
-  "restaurante-espectaculo-barrio-las-cortes",
-  "oficinas-grupo-oesia",
+  "oficinas-torre-omu-madrid",
+  "obras-varias-mercado-maravillas",
   "teatro-nuevo-apolo",
   "reforma-piso-salamanca",
   "restaurante-vinitus",
   "terraza-isla-del-sur",
   "vivienda-unifamiliar-puerta-del-hierro",
-  "obras-varias-mercado-maravillas",
+  "oficinas-grupo-oesia",
   "reforma-piso-recoletos",
   "oficinas-oesia-zaragoza",
   "teatro-la-latina",
@@ -1351,16 +1368,14 @@ const PROJECT_DISPLAY_ORDER = [
   "centro-medico-clinique-la-prairie",
   "reforma-edificio-chamartin",
   "reforma-piso-salamanca-02",
-  "academia-policia",
+  "vivienda-unifamiliar-pozuelo",
   "reforma-vivienda-chamartin",
   "rehabilitacion-residencia-chamartin",
-  "animalario-algete",
+  "reforma-vivienda-unifamiliar-montealina",
   "reforma-piso-chamartin-02",
   "rehabilitacion-fachadas-castellana-42",
-  "reforma-vivienda-unifamiliar-montealina",
-  "vivienda-unifamiliar-pozuelo",
   "gourmet-la-pedrera",
-  "museo-america",
+  "reforma-oficinas-sw",
   "museo-cerralbo",
   "reforma-vivienda-pio-xii",
   "reforma-edificio-chamberi"
