@@ -686,7 +686,8 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/pasillo-madera-vidrio.png",
       "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/IMG_1076.JPG",
       "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/IMG_1077.JPG",
-      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/IMG_1078.JPG"
+      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/IMG_1078.JPG",
+      "assets/proyectos/REFORMA VIVIENDA CHAMARTÍN/WhatsApp Image 2026-11-16 at 15.57.12.jpeg"
     ]
   },
   {
@@ -749,20 +750,19 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     ]
   },
   {
-    slug: "rehabilitacion-fachadas-castellana-42",
-    name: "REHABILITACIÓN FACHADAS EDIFICIO CASTELLANA",
-    categories: ["REHABILITACIÓN EDIFICIOS", "OBRAS VARIAS"],
-    location: "Madrid",
-    year: "",
-    coverImage: "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_01.jpg",
-    uncroppedCardImage: "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_07.jpg",
-    description: "Rehabilitación y consolidación de fachadas en edificio de oficinas comprendiendo la eliminación de los aplacados en mal estado y la totalidad de los anclajes de las fachadas con nuevos anclajes mecánicos de acero inoxidable y placa de reparto.",
+    slug: "reforma-vivienda-santa-maria-cadiz",
+    name: "REFORMA VIVIENDA EL PUERTO DE SANTA MARÍA",
+    category: "REFORMAS",
+    location: "Cádiz",
+    studioClient: "Estudio Belén Ferrándiz",
+    coverImage: "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/DWCX8512_corregida.jpg",
     gallery: [
-      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_03.jpg",
-      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_04.jpg",
-      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_05.jpg",
-      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_06.jpg",
-      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_07.jpg"
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3921_sin_cable.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3926_corregida.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3938_corregida.jpg",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3942.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3967.JPG",
+      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/PUERTO_SANTA_MARIA_-_1_-_ANCODARQ_corregida.jpg"
     ]
   },
   {
@@ -874,19 +874,20 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     ]
   },
   {
-    slug: "reforma-vivienda-santa-maria-cadiz",
-    name: "REFORMA VIVIENDA EL PUERTO DE SANTA MARÍA",
-    category: "REFORMAS",
-    location: "Cádiz",
-    studioClient: "Estudio Belén Ferrándiz",
-    coverImage: "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/DWCX8512_corregida.jpg",
+    slug: "rehabilitacion-fachadas-castellana-42",
+    name: "REHABILITACIÓN FACHADAS EDIFICIO CASTELLANA",
+    categories: ["REHABILITACIÓN EDIFICIOS", "OBRAS VARIAS"],
+    location: "Madrid",
+    year: "",
+    coverImage: "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_01.jpg",
+    uncroppedCardImage: "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_07.jpg",
+    description: "Rehabilitación y consolidación de fachadas en edificio de oficinas comprendiendo la eliminación de los aplacados en mal estado y la totalidad de los anclajes de las fachadas con nuevos anclajes mecánicos de acero inoxidable y placa de reparto.",
     gallery: [
-      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3921_sin_cable.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3926_corregida.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3938_corregida.jpg",
-      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3942.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/IMG_3967.JPG",
-      "assets/proyectos/REFORMA VIVIENDA SANTA MARÍA/PUERTO_SANTA_MARIA_-_1_-_ANCODARQ_corregida.jpg"
+      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_03.jpg",
+      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_04.jpg",
+      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_05.jpg",
+      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_06.jpg",
+      "assets/proyectos/REHABILITACIÓN FACHADAS CASTELLANA 42/59_07.jpg"
     ]
   },
   {
@@ -1069,15 +1070,17 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     ]
   },
   {
-    slug: "rehabilitacion-estructural-edificio-piamonte",
-    name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE",
+    slug: "biblioteca-publica-del-estado",
+    name: "BIBLIOTECA PÚBLICA DEL ESTADO",
     category: "OBRAS VARIAS",
-    location: "Madrid",
-    coverImage: "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/00_PORTADA.JPG",
+    location: "Logroño, La Rioja",
+    coverImage: "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 1 - ANCODARQ.JPG",
     gallery: [
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/01.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/02.JPG",
-      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/03.JPG"
+      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 2 - ANCODARQ.JPG",
+      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 3 - ANCODARQ.JPG",
+      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 4 - ANCODARQ.JPG",
+      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 5 - ANCODARQ.JPG",
+      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 6 - ANCODARQ.JPG"
     ]
   },
   {
@@ -1120,13 +1123,7 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
       "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_09.jpeg",
       "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_10.jpeg",
       "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_13.jpeg",
-      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_15.jpeg",
-      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_16.jpeg",
-      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_17.jpeg",
-      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_20.jpeg",
-      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_21.jpeg",
-      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_24.jpeg",
-      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_25.jpeg"
+      "assets/proyectos/RESTAURANTE CASTELLANA/Castellana_94_15.jpeg"
     ]
   },
   {
@@ -1151,25 +1148,19 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     slug: "reforma-vivienda-chamartin-02",
     name: "REFORMA VIVIENDA CHAMARTÍN",
     category: "OBRAS EN EJECUCIÓN",
-    photosFolder: "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA CHAMARTÍN 02",
-    pendingPhotos: true
+    coverImage: "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA CHAMARTÍN 02/00_PORTADA.jpeg",
+    gallery: [
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA CHAMARTÍN 02/01.jpeg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA CHAMARTÍN 02/02.jpeg",
+      "assets/proyectos/(EN EJECUCIÓN) REFORMA VIVIENDA CHAMARTÍN 02/03.jpeg"
+    ]
   },
   {
     slug: "reforma-vivienda-chamartin-04",
     name: "REFORMA VIVIENDA CHAMARTÍN",
     category: "OBRAS EN EJECUCIÓN",
     location: "Madrid",
-    coverImage: "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.17.jpeg",
-    gallery: [
-      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.17 (1).jpeg",
-      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.18 (1).jpeg",
-      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.18 (2).jpeg",
-      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.18 (3).jpeg",
-      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.18 (4).jpeg",
-      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.18 (5).jpeg",
-      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.18 (6).jpeg",
-      "assets/proyectos/48_PH77/WhatsApp Image 2026-12-02 at 16.08.18.jpeg"
-    ]
+    pendingPhotos: true
   },
   {
     slug: "reforma-vivienda-aravaca",
@@ -1202,10 +1193,11 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     name: "QUIRÓFANOS LEÓN",
     category: "OBRAS VARIAS",
     location: "León",
-    coverImage: "assets/proyectos/(EN EJECUCIÓN) QUIRÓFANOS LEÓN/WhatsApp Image 2026-11-27 at 09.52.26 (1).jpeg",
+    coverImage: "assets/proyectos/QUIRÓFANOS LEÓN/00_portada.jpg",
     gallery: [
-      "assets/proyectos/(EN EJECUCIÓN) QUIRÓFANOS LEÓN/WhatsApp Image 2026-11-27 at 09.52.27 (1).jpeg",
-      "assets/proyectos/(EN EJECUCIÓN) QUIRÓFANOS LEÓN/WhatsApp Image 2026-11-27 at 09.52.27.jpeg"
+      "assets/proyectos/QUIRÓFANOS LEÓN/01.jpeg",
+      "assets/proyectos/QUIRÓFANOS LEÓN/02.jpeg",
+      "assets/proyectos/QUIRÓFANOS LEÓN/03.jpeg"
     ]
   },
   {
@@ -1213,23 +1205,22 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     name: "REFORMA LICEO EUROPEO LA MORALEJA",
     category: "OBRAS VARIAS",
     location: "La Moraleja, Madrid",
-    coverImage: "assets/proyectos/(EN EJECUCIÓN) REFORMA LICEO EUROPEO LA MORALEJA/WhatsApp Image 2026-11-27 at 09.52.28 (2).jpeg",
+    coverImage: "assets/proyectos/REFORMA LICEO EUROPEO LA MORALEJA/00_PORTADA.jpg",
     gallery: [
-      "assets/proyectos/(EN EJECUCIÓN) REFORMA LICEO EUROPEO LA MORALEJA/WhatsApp Image 2026-11-27 at 09.52.28.jpeg"
+      "assets/proyectos/REFORMA LICEO EUROPEO LA MORALEJA/01.jpeg",
+      "assets/proyectos/REFORMA LICEO EUROPEO LA MORALEJA/02.jpeg"
     ]
   },
   {
-    slug: "biblioteca-publica-del-estado",
-    name: "BIBLIOTECA PÚBLICA DEL ESTADO",
+    slug: "rehabilitacion-estructural-edificio-piamonte",
+    name: "REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE",
     category: "OBRAS VARIAS",
-    location: "Logroño, La Rioja",
-    coverImage: "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 1 - ANCODARQ.JPG",
+    location: "Madrid",
+    coverImage: "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/00_PORTADA.JPG",
     gallery: [
-      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 2 - ANCODARQ.JPG",
-      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 3 - ANCODARQ.JPG",
-      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 4 - ANCODARQ.JPG",
-      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 5 - ANCODARQ.JPG",
-      "assets/proyectos/BIBLIOTECA PÚBLICA DEL ESTADO/BIBLIOTECA PÚBLICA ESTADO - 6 - ANCODARQ.JPG"
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/01.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/02.JPG",
+      "assets/proyectos/REHABILITACIÓN ESTRUCTURAL EDIFICIO PIAMONTE/03.JPG"
     ]
   },
   {
@@ -1244,11 +1235,12 @@ name: "VIVIENDA UNIFAMILIAR VILLAVICIOSA DE ODÓN",
     name: "REHABILITACIÓN ESTRUCTURAL DE FACHADA EL VISO",
     category: "OBRAS VARIAS",
     location: "Madrid",
-    coverImage: "assets/proyectos/(EN EJECUCIÓN) GUADALQUIVIR/IMG_20251022_121950.jpg",
+    coverImage: "assets/proyectos/GUADALQUIVIR/00_PORTADA.png",
     gallery: [
-      "assets/proyectos/(EN EJECUCIÓN) GUADALQUIVIR/IMG_20250903_091659.jpg",
-      "assets/proyectos/(EN EJECUCIÓN) GUADALQUIVIR/IMG_20251001_151812.jpg",
-      "assets/proyectos/(EN EJECUCIÓN) GUADALQUIVIR/IMG_20251021_122813.jpg"
+      "assets/proyectos/GUADALQUIVIR/IMG_20250903_091659.jpg",
+      "assets/proyectos/GUADALQUIVIR/IMG_20251001_151812.jpg",
+      "assets/proyectos/GUADALQUIVIR/IMG_20251021_122813.jpg",
+      "assets/proyectos/GUADALQUIVIR/IMG_20251022_121950.jpg"
     ]
   },
   {
@@ -1360,7 +1352,7 @@ const PROJECT_DISPLAY_ORDER = [
   "rehabilitacion-residencia-chamartin",
   "reforma-vivienda-unifamiliar-montealina",
   "reforma-piso-chamartin-02",
-  "rehabilitacion-fachadas-castellana-42",
+  "reforma-vivienda-santa-maria-cadiz",
   "gourmet-la-pedrera",
   "reforma-oficinas-sw",
   "restaurante-castellana",
@@ -1381,16 +1373,44 @@ const ORDERED_PROJECTS_DATA = [
 // ======================================================
 
 const ONGOING_CATEGORY = "OBRAS EN EJECUCIÓN";
+const PROJECT_FILTERS = [
+  "TODOS", "OBRA NUEVA", "REFORMAS", "COMERCIAL", "OFICINAS", "OBRAS VARIAS", ONGOING_CATEGORY
+];
 
 function projectCategories(project) {
   return project.categories ?? [project.category];
 }
 
-function projectDetailUrl(project, showOngoingPhotos) {
-  const context = showOngoingPhotos && (project.ongoingPhotos || project.ongoingGallery)
-    ? "&fotos=obra-en-ejecucion"
-    : "";
-  return siteUrl(`proyectos/detalle.html?slug=${project.slug}${context}`);
+function projectFilter(params) {
+  const filter = params.get("categoria");
+  if (PROJECT_FILTERS.includes(filter)) return filter;
+  return params.get("fotos") === "obra-en-ejecucion" ? ONGOING_CATEGORY : "TODOS";
+}
+
+function projectsInFilter(filter) {
+  return ORDERED_PROJECTS_DATA.filter(project => {
+    const categories = projectCategories(project);
+    if (filter === ONGOING_CATEGORY) return categories.includes(ONGOING_CATEGORY) && !project.hideFromOngoingList;
+    if (categories.includes(ONGOING_CATEGORY)) {
+      if (project.ongoingGallery && categories.includes("REFORMAS")) {
+        return filter === "TODOS" || filter === "REFORMAS";
+      }
+      return Boolean(project.ongoingPhotos && categories.includes("OBRA NUEVA") &&
+        (filter === "TODOS" || filter === "OBRA NUEVA"));
+    }
+    return filter === "TODOS" || categories.includes(filter);
+  });
+}
+
+function projectDetailUrl(project, filter, origin) {
+  const url = new URL(siteUrl("proyectos/detalle.html"));
+  url.searchParams.set("slug", project.slug);
+  if (filter) url.searchParams.set("categoria", filter);
+  if (origin) url.searchParams.set("desde", origin);
+  if (filter === ONGOING_CATEGORY && (project.ongoingPhotos || project.ongoingGallery)) {
+    url.searchParams.set("fotos", "obra-en-ejecucion");
+  }
+  return url.href;
 }
 
 async function loadOngoingPhotos(project) {
@@ -1474,13 +1494,15 @@ function usesOngoingCardCover(project, showOngoingPhotos) {
   return showOngoingPhotos && project.ongoingPhotos && (project.useOngoingCover || !projectCategories(project).includes("OBRA NUEVA"));
 }
 
-function projectCard(project, showOngoingPhotos = false) {
+function projectCard(project, filter) {
+  const showOngoingPhotos = filter === ONGOING_CATEGORY;
   const cover = usesOngoingCardCover(project, showOngoingPhotos)
     ? null
     : (showOngoingPhotos ? project.ongoingGallery?.[0] : null) ?? project.uncroppedCardImage ?? project.coverImage;
   return `
     <a
-      href="${projectDetailUrl(project, showOngoingPhotos)}"
+      href="${projectDetailUrl(project, filter, filter ? project.slug : undefined)}"
+      ${filter ? `id="proyecto-${project.slug}"` : ""}
       data-project-slug="${project.slug}"
       class="project-link group block"
     >
@@ -1542,25 +1564,15 @@ function renderHomeProjects() {
 // GALERÍA GENERAL DE PROYECTOS
 // ======================================================
 
-let activeFilter = "TODOS";
-
 function renderProjectsGallery() {
   const filterCont = document.getElementById("categories-filter");
   const gridCont = document.getElementById("proyectos-gallery-grid");
 
   if (!filterCont || !gridCont) return;
 
-  const cats = [
-    "TODOS",
-    "OBRA NUEVA",
-    "REFORMAS",
-    "COMERCIAL",
-    "OFICINAS",
-    "OBRAS VARIAS",
-    ONGOING_CATEGORY
-  ];
+  const activeFilter = projectFilter(new URLSearchParams(window.location.search));
 
-  filterCont.innerHTML = cats.map(c => `
+  filterCont.innerHTML = PROJECT_FILTERS.map(c => `
     <button
       type="button"
       data-cat="${c}"
@@ -1578,29 +1590,23 @@ function renderProjectsGallery() {
 
   filterCont.querySelectorAll(".project-filter").forEach(btn => {
     btn.addEventListener("click", () => {
-      activeFilter = btn.dataset.cat;
+      const filter = btn.dataset.cat;
+      if (filter === activeFilter) return;
+      const url = new URL(window.location.href);
+      url.searchParams.set("categoria", filter);
+      url.hash = "";
+      history.pushState(null, "", url);
       renderProjectsGallery();
       Array.from(filterCont.querySelectorAll(".project-filter"))
-        .find(candidate => candidate.dataset.cat === activeFilter)?.focus({ preventScroll: true });
+        .find(candidate => candidate.dataset.cat === filter)?.focus({ preventScroll: true });
     });
   });
 
   const showOngoingPhotos = activeFilter === ONGOING_CATEGORY;
-  const filtered = ORDERED_PROJECTS_DATA.filter(project => {
-    const categories = projectCategories(project);
-    if (showOngoingPhotos) return categories.includes(ONGOING_CATEGORY) && !project.hideFromOngoingList;
-    if (categories.includes(ONGOING_CATEGORY)) {
-      if (project.ongoingGallery && categories.includes("REFORMAS")) {
-        return activeFilter === "TODOS" || activeFilter === "REFORMAS";
-      }
-      return Boolean(project.ongoingPhotos && categories.includes("OBRA NUEVA") &&
-        (activeFilter === "TODOS" || activeFilter === "OBRA NUEVA"));
-    }
-    return activeFilter === "TODOS" || categories.includes(activeFilter);
-  });
+  const filtered = projectsInFilter(activeFilter);
 
   gridCont.innerHTML = filtered.length
-    ? filtered.map(p => projectCard(p, showOngoingPhotos)).join("")
+    ? filtered.map(p => projectCard(p, activeFilter)).join("")
     : '<p class="projects-empty" role="status">No hay proyectos disponibles en esta categoría.</p>';
 
   filtered.forEach(async (project, index) => {
@@ -1637,12 +1643,13 @@ let previousBodyOverflow = "";
 let lightboxScrollPosition = 0;
 let previousBodyPosition = null;
 
-function projectAdjacentNavigation(project, showOngoingPhotos) {
-  const index = ORDERED_PROJECTS_DATA.findIndex(candidate => candidate.slug === project.slug);
-  const previous = ORDERED_PROJECTS_DATA[index - 1];
-  const next = ORDERED_PROJECTS_DATA[index + 1];
+function projectAdjacentNavigation(project, filtered, filter, origin) {
+  const index = filtered.indexOf(project);
+  if (index < 0 || filtered.length < 2) return "";
+  const previous = filtered[index - 1];
+  const next = filtered[index + 1];
   const link = (item, direction, label) => item
-    ? `<a class="project-${direction}" rel="${direction === "previous" ? "prev" : "next"}" href="${projectDetailUrl(item, showOngoingPhotos)}"><span>${label}</span><span>${item.name}</span></a>`
+    ? `<a class="project-${direction}" rel="${direction === "previous" ? "prev" : "next"}" href="${projectDetailUrl(item, filter, origin)}"><span>${label}</span><span>${item.name}</span></a>`
     : "";
   return `<nav class="project-adjacent-nav" aria-label="Navegación entre proyectos">
     ${link(previous, "previous", "← PROYECTO ANTERIOR")}
@@ -1656,6 +1663,16 @@ async function renderProjectDetail() {
 
   const params = new URLSearchParams(window.location.search);
   const slug = params.get("slug");
+  const filter = projectFilter(params);
+  const filtered = projectsInFilter(filter);
+  const origin = filtered.find(candidate => candidate.slug === params.get("desde"))?.slug;
+  const backLink = document.getElementById("project-back-link");
+  if (backLink) {
+    const url = new URL(backLink.href);
+    url.searchParams.set("categoria", filter);
+    if (origin) url.hash = `proyecto-${origin}`;
+    backLink.href = url.href;
+  }
 
   const project = ORDERED_PROJECTS_DATA.find(p => p.slug === slug);
 
@@ -1665,16 +1682,16 @@ async function renderProjectDetail() {
     return;
   }
 
-  const showOngoingPhotos = Boolean(
-    (project.ongoingPhotos || project.ongoingGallery) && params.get("fotos") === "obra-en-ejecucion"
-  );
+  const showOngoingPhotos = filter === ONGOING_CATEGORY && (project.ongoingPhotos || project.ongoingGallery);
   let cover = project.coverImage;
   let gallery = project.gallery ?? [];
 
   if (showOngoingPhotos && project.ongoingGallery) {
     [cover, ...gallery] = project.ongoingGallery;
   } else if (showOngoingPhotos) {
-    [cover, ...gallery] = await loadOngoingProjectImages(project);
+    const [ongoingCover, ...ongoingGallery] = await loadOngoingProjectImages(project);
+    cover = ongoingCover ?? cover;
+    gallery = ongoingGallery;
   } else if (project.photosFolder) {
     const files = await loadProjectPhotos(project);
     if (project.ongoingGallery) cover = null;
@@ -1746,7 +1763,7 @@ async function renderProjectDetail() {
         </button>
       `).join("")}
     </div>
-    ${projectAdjacentNavigation(project, showOngoingPhotos)}
+    ${projectAdjacentNavigation(project, filtered, filter, origin)}
   `;
 }
 
@@ -1974,4 +1991,11 @@ document.addEventListener("DOMContentLoaded", () => {
   renderHomeProjects();
   renderProjectsGallery();
   renderProjectDetail();
+
+  const originCard = document.getElementById(window.location.hash.slice(1));
+  if (originCard?.matches("#proyectos-gallery-grid .project-link")) {
+    requestAnimationFrame(() => originCard.scrollIntoView({ block: "center" }));
+  }
 });
+
+window.addEventListener("popstate", renderProjectsGallery);
