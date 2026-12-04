@@ -390,7 +390,7 @@ main h1, main h2, .project-adjacent-nav a {
     margin-bottom: 28px;
   }
 
-  .about-page .about-page-layout > div:last-child > div {
+  .about-page .about-page-content > div {
     font-size: 16px;
     line-height: 1.85;
   }
@@ -428,34 +428,9 @@ main h1, main h2, .project-adjacent-nav a {
   }
 }
 
-@media (max-width: 1023px) {
-  .about-page .about-page-layout {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .about-page .about-page-layout > div {
-    grid-column: auto;
-  }
-}
-
 /* El texto termina en el borde derecho del carrusel, dentro de la retícula actual. */
 html:has(.about-page-main) {
   scrollbar-gutter: stable;
-}
-
-:is(#home-about, .about-page) {
-  container-type: inline-size;
-}
-
-:is(#home-about .about-content, .about-page .about-page-content) {
-  min-width: 0;
-  margin-inline-end: var(--hero-gutter-extra);
-}
-
-@media (min-width: 1101px) {
-  :is(#home-about .about-content, .about-page .about-page-content) {
-    margin-inline-end: calc((var(--hero-gutter-ratio) - var(--site-gutter-ratio)) * 1cqi);
-  }
 }
 
 /* Composición editorial exclusiva de Nosotros en la portada. */
@@ -540,20 +515,19 @@ body .section-label {
   color: #1a1a1a;
 }
 
-#home-about .about-layout {
+:is(#home-about .about-layout, .about-page .about-page-layout) {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: clamp(28px, 4vw, 64px);
-  align-items: stretch;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 28px;
 }
 
-#home-about .about-photo {
+:is(#home-about .about-photo, .about-page .about-page-photo) {
   position: relative;
-  min-height: 440px;
+  aspect-ratio: 4 / 3;
   overflow: hidden;
 }
 
-#home-about .about-photo img {
+:is(#home-about .about-photo, .about-page .about-page-photo) img {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -660,28 +634,6 @@ body .section-label {
     margin-bottom: var(--section-heading-gap);
   }
 
-  #home-about .about-layout {
-    gap: clamp(28px, 3vw, 48px);
-  }
-
-  #home-about .about-photo {
-    min-height: 0;
-    aspect-ratio: 3 / 2;
-  }
-
-  #home-about .about-layout[data-measuring-photo] .about-content {
-    margin-inline-end: 0;
-  }
-
-  #home-about .about-layout[data-measuring-photo] .about-certifications {
-    display: none;
-  }
-
-  #home-about .about-layout:not([data-measuring-photo]) .about-photo {
-    width: var(--about-photo-width, auto);
-    height: var(--about-photo-height, auto);
-  }
-
   #home-about .about-copy {
     font-size: var(--copy-size);
     line-height: var(--copy-leading);
@@ -701,8 +653,30 @@ body .section-label {
     gap: 8px;
   }
 
-  .about-document-links {
+  :is(#home-about, .about-page) .about-document-links {
     display: contents;
+  }
+
+  :is(#home-about .about-layout, .about-page .about-page-layout) {
+    grid-template-columns: minmax(0, 1fr) minmax(min-content, calc(34rem + 12vw));
+    gap: clamp(28px, 3vw, 48px);
+  }
+
+  :is(#home-about .about-photo, .about-page .about-page-photo) {
+    aspect-ratio: auto;
+  }
+
+  :is(#home-about .about-certifications, .about-page .about-page-certifications) {
+    flex-wrap: nowrap;
+    white-space: nowrap;
+  }
+
+  :is(#home-about, .about-page) .about-document-links a {
+    max-width: none;
+  }
+
+  .about-page .about-page-certifications {
+    margin-top: 16px;
   }
 
   #home-about .about-certifications-mark img {
@@ -711,16 +685,6 @@ body .section-label {
 }
 
 @media (max-width: 1023px) {
-  #home-about .about-layout {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 28px;
-  }
-
-  #home-about .about-photo {
-    min-height: 0;
-    aspect-ratio: 4 / 3;
-  }
-
   #home-about .about-copy {
     font-size: 16px;
   }
@@ -1321,32 +1285,7 @@ body {
 /* Composición compacta de Nosotros: geometría local, tipografía compartida. */
 
 @media (min-width: 1280px) and (min-height: 680px) {
-  .about-page-main { --about-available-height: calc(100dvh - var(--site-header-height)); }
-
   .about-page-main #nosotros-title { max-width: none; }
-
-  .about-page-main .about-page-layout {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: clamp(28px, 3vw, 48px);
-  }
-
-  .about-page-main .about-page-layout > div {
-    grid-column: auto;
-  }
-
-  .about-page-main .about-page-photo {
-    height: clamp(320px, calc(var(--about-available-height) - 132px), 560px);
-    aspect-ratio: auto;
-  }
-
-  .about-page-main .about-page-photo img {
-    object-fit: cover;
-    object-position: 48% center;
-  }
-
-  .about-page-main .about-page-certifications {
-    margin-top: 16px;
-  }
 
   .about-page-main .about-page-certifications a {
     margin-top: 0;
